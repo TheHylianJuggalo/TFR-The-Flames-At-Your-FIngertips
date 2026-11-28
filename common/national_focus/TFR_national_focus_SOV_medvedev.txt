@@ -749,7 +749,15 @@ focus_tree = {
 				
 				random_list = {
 					50 = {
-							
+						if = {
+							limit = {
+								has_game_rule = {
+									rule = Reformist_UR_Elections
+									option = Lukashenko_UR
+								}
+							}
+							country_event = { id = russia.406 }
+						}
 					}
 					50 = {
 						country_event = { id = russia.406 }
@@ -4347,6 +4355,20 @@ focus_tree = {
 		x = 0
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				NOT = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Lukashenko_UR
+						option = Platoshkin
+						option = Prilepin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_people_russia_chosen }		
 		mutually_exclusive = { focus = SOV_med_red_dawn }
@@ -4365,6 +4387,20 @@ focus_tree = {
 		x = 2
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				NOT = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Konovalov
+						option = Grudinin
+						option = Delyagin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_people_russia_chosen }		
 		mutually_exclusive = { focus = SOV_pink_sunset }
@@ -4481,6 +4517,21 @@ focus_tree = {
 		x = -2
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				NOT = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Patrushev
+						option = Sobyanin
+						option = Mishustin
+						option = Belousov
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_united_russia_chosen }	
 		mutually_exclusive = { focus = SOV_people_program }
@@ -4501,6 +4552,20 @@ focus_tree = {
 		x = 0
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				NOT = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Volodin
+						option = Shoygu
+						option = Naryshkin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_united_russia_chosen }	
 		mutually_exclusive = { focus = SOV_medvedev_path }
