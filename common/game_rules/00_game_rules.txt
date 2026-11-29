@@ -2747,27 +2747,27 @@ UKR_election_24 = {#Ukraine 2024 Election 乌克兰2024年大选
 	}
 }
 
-UKR_govt_collapse = {
-	name = "UKR_govt_collapse"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "UKR_Collapse_DESC"
-	}
-	option = {
-		name = UKR_Collapse_guaranteed
-		text = "UKR_Collapse_guaranteed_TXT"
-		desc = "UKR_Collapse_guaranteed_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = UKR_Collapse_disabled
-		text = "UKR_Collapse_disabled_TXT"
-		desc = "UKR_Collapse_disabled_DESC"
-		allow_achievements = yes
-	}
-}
+#UKR_govt_collapse = {
+#	name = "UKR_govt_collapse"
+#	group = "RULE_GROUP_EUROPE"
+#	default = {
+#		name = DEFAULT
+#		text = "RULE_OPTION_DEFAULT"
+#		desc = "UKR_Collapse_DESC"
+#	}
+#	option = {
+#		name = UKR_Collapse_guaranteed
+#		text = "UKR_Collapse_guaranteed_TXT"
+#		desc = "UKR_Collapse_guaranteed_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = UKR_Collapse_disabled
+#		text = "UKR_Collapse_disabled_TXT"
+#		desc = "UKR_Collapse_disabled_DESC"
+#		allow_achievements = yes
+#	}
+#}
 
 The_MOL_2020_election = {#Moldova 2020 Election 摩尔多瓦2020年大选
 	name = "The_MOL_2020_election"
@@ -3904,33 +3904,33 @@ Medvedev_Successor = {
 	}
 }
 
-Operation_Heir = {
-	name = "Operation_Heir"
-	group = "RULE_GROUP_EUROPE_SOV"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "Operation_Heir_TXT"
-	}
-	option = {
-		name = Besedina
-		text = "Besedina_TXT"
-		desc = "Besedina_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Kisiev
-		text = "Kisiev_TXT"
-		desc = "Kisiev_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Katz
-		text = "Katz_TXT"
-		desc = "Katz_DESC"
-		allow_achievements = yes
-	}
-}
+# Operation_Heir = {
+#	name = "Operation_Heir"
+#	group = "RULE_GROUP_EUROPE_SOV"
+#	default = {
+#		name = DEFAULT
+#		text = "RULE_OPTION_DEFAULT"
+#		desc = "Operation_Heir_TXT"
+#	}
+#	option = {
+#		name = Besedina
+#		text = "Besedina_TXT"
+#		desc = "Besedina_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = Kisiev
+#		text = "Kisiev_TXT"
+#		desc = "Kisiev_DESC"
+#		allow_achievements = yes
+#	}
+#	option = {
+#		name = Katz
+#		text = "Katz_TXT"
+#		desc = "Katz_DESC"
+#		allow_achievements = yes
+#	}
+#}
 
 TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF = {
 	name = "TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF"

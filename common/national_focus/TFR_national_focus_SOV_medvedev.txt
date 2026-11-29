@@ -685,6 +685,18 @@ focus_tree = {
 		x = 1
 		y = 1
 		cost = 4
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Medvedev_Successor
+                        option = Lukashenko_Successor
+                    }
+                }
+            }
+        }
 		
 		mutually_exclusive = { focus = SOV_send_military_equipment }
 		prerequisite = { focus = SOV_lukashenko_our_man }
@@ -856,6 +868,22 @@ focus_tree = {
 		x = -1
 		y = 1
 		cost = 4
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Lukashenko_UR
+                    }
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Surkov
+					}
+                }
+            }
+        }
 		
 		mutually_exclusive = { focus = SOV_send_humanitarian_aid }
 		prerequisite = { focus = SOV_lukashenko_our_man }
@@ -2541,6 +2569,18 @@ focus_tree = {
 		x = 43
 		y = 0
 		cost = 5
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Medvedev_Successor
+                        option = Surkov
+                    }
+                }
+            }
+        }
 		allow_branch = {
 			NOT = { has_global_flag = nato_nato_won_nato_war }
 			NOT = { has_global_flag = SOV_first_nato_war_victory }
@@ -2765,6 +2805,18 @@ focus_tree = {
 		x = 35
 		y = 0
 		cost = 5
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Medvedev_Successor
+                        option = Lukashenko_Successor
+                    }
+                }
+            }
+        }
 		allow_branch = {
 			NOT = { has_global_flag = nato_nato_won_nato_war }
 			NOT = { has_global_flag = SOV_first_nato_war_victory }
@@ -4229,6 +4281,28 @@ focus_tree = {
 				}
 				add_ideas = SOV_union_state2
 			}
+			if = {
+				limit = {
+					has_game_rule = Medvedev_Successor
+					option = Surkov
+				}
+				swap_ideas = {
+					remove_idea = SOV_Mishustin
+					add_idea = SOV_Kurenkov
+				}
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Nadezhdin
+					}
+				}
+				swap_ideas = {
+					remove_idea = SOV_Mishustin
+					add_idea = SOV_Nadezhdin
+				}
+			}
 		}
 	}
 	focus = {
@@ -4359,7 +4433,7 @@ focus_tree = {
 			factor = 100
 			modifier = {
 				factor = 0
-				NOT = {
+				OR = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Lukashenko_UR
@@ -4391,7 +4465,7 @@ focus_tree = {
 			factor = 100
 			modifier = {
 				factor = 0
-				NOT = {
+				OR = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Konovalov
@@ -4521,7 +4595,7 @@ focus_tree = {
 			factor = 100
 			modifier = {
 				factor = 0
-				NOT = {
+				OR = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Patrushev
@@ -4556,7 +4630,7 @@ focus_tree = {
 			factor = 100
 			modifier = {
 				factor = 0
-				NOT = {
+				OR = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Volodin

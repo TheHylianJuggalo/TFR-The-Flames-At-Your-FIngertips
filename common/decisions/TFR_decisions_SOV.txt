@@ -17740,6 +17740,13 @@ SOV_duma_category = {
 		}
 		ai_will_do = {
 			base = 35
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = Medvedev_Successor
+					option = Nadezhdin
+				}
+			}
 		}
 		complete_effect = {
 			set_country_flag = SOV_suppress_liberal_dissent_flag
@@ -17785,6 +17792,13 @@ SOV_duma_category = {
 		}
 		ai_will_do = {
 			base = 35
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					rule = Medvedev_Successor
+					option = Nadezhdin
+				}
+			}
 		}
 		complete_effect = {
 			set_country_flag = SOV_cooperate_with_liberals_onf_flag
