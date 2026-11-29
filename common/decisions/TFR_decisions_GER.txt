@@ -22269,7 +22269,7 @@ GER_NATO_war_category = {
 			}
 			NOT = {
 				has_game_rule = {
-					rule = 1EW_Instant_Capitulation
+					rule = firstEW_Instant_Capitulation
 					option = 1EW_Instant_Capitulation_disabled
 				}
 			}
