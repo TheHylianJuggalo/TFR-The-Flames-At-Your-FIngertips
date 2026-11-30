@@ -19556,17 +19556,34 @@ country_event = {
         ai_chance = {
             factor = 1
             modifier = {
-                factor = 0
-                OR = {
-                    has_game_rule = {
-                        rule = Reformist_UR_Elections
-                        option = Lukashenko_UR
-                        option = Platoshkin
-                        option = Prilepin
-                        option = Konovalov
-                        option = Grudinin
-                        option = Delyagin
-                    }
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Patrushev
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Sobyanin
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Mishustin
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Belousov
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Volodin
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Shoygu
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Naryshkin
                 }
             }
         }
@@ -19577,18 +19594,30 @@ country_event = {
         ai_chance = {
             factor = 1
             modifier = {
-                factor = 0
-                OR = {
-                    has_game_rule = {
-                        rule = Reformist_UR_Elections
-                        option = Patrushev
-                        option = Sobyanin
-                        option = Mishustin
-                        option = Belousov
-                        option = Volodin
-                        option = Shoygu
-                        option = Naryshkin
-                    }
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Lukashenko_UR
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Platoshkin
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Prilepin
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Konovalov
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Grudinin
+                }
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Delyagin
                 }
             }
         }

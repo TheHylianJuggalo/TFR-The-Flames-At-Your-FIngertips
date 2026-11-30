@@ -4299,15 +4299,17 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					has_game_rule = Medvedev_Successor
-					option = Surkov
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Surkov
+					}
 				}
 				swap_ideas = {
 					remove_idea = SOV_Mishustin
 					add_idea = SOV_Kurenkov
 				}
 			}
-			if = {
+			else_if = {
 				limit = {
 					has_game_rule = {
 						rule = Medvedev_Successor
@@ -4319,7 +4321,7 @@ focus_tree = {
 					add_idea = SOV_Nadezhdin
 				}
 			}
-			if = {
+			else_if = {
 				limit = {
 					has_game_rule = {
 						rule = Medvedev_Successor
@@ -4465,7 +4467,13 @@ focus_tree = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Lukashenko_UR
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Platoshkin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Prilepin
 					}
 				}
@@ -4497,7 +4505,13 @@ focus_tree = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Konovalov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Grudinin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Delyagin
 					}
 				}
@@ -4627,8 +4641,17 @@ focus_tree = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Patrushev
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Sobyanin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Mishustin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Belousov
 					}
 				}
@@ -4662,7 +4685,13 @@ focus_tree = {
 					has_game_rule = {
 						rule = Reformist_UR_Elections
 						option = Volodin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Shoygu
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
 						option = Naryshkin
 					}
 				}

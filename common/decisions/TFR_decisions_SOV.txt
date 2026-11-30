@@ -54194,10 +54194,15 @@ SOV_medvedev_elections_balance_category = {
 				has_game_rule = {
 					rule = Reformist_UR_Elections
 					option = Konovalov
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Grudinin
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Delyagin
 				}
-				has_completed_focus = SOV_pink_sunset
 			}
 		}
 		complete_effect = {
@@ -54229,11 +54234,19 @@ SOV_medvedev_elections_balance_category = {
 				has_game_rule = {
 					rule = Reformist_UR_Elections
 					option = Patrushev
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Sobyanin
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Mishustin
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Belousov
 				}
-				has_completed_focus = SOV_people_program
 			}
 		}
 		complete_effect = {
@@ -54265,10 +54278,15 @@ SOV_medvedev_elections_balance_category = {
 				has_game_rule = {
 					rule = Reformist_UR_Elections
 					option = Lukashenko_UR
-					option = Platoshkin
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Prilepin
 				}
-				has_completed_focus = SOV_med_red_dawn
+				has_game_rule = {
+					rule = Reformist_UR_Elections
+					option = Platoshkin
+				}
 			}
 		}
 		complete_effect = {
@@ -54300,10 +54318,15 @@ SOV_medvedev_elections_balance_category = {
 				has_game_rule = {
 					rule = Reformist_UR_Elections
 					option = Volodin
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Shoygu
+				}
+				has_game_rule = {
+					rule = Reformist_UR_Elections
 					option = Naryshkin
 				}
-				has_completed_focus = SOV_medvedev_path
 			}
 		}
 		complete_effect = {
