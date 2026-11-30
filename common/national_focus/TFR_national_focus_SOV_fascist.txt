@@ -6568,6 +6568,9 @@ focus_tree = {
 					has_game_rule = {
 						rule = Council_LDPR_Elections
 						option = Girkin
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Rogozin
 					}
 				}
@@ -6655,7 +6658,13 @@ focus_tree = {
 					has_game_rule = {
 						rule = Council_LDPR_Elections
 						option = Pushilin
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Yuneman
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Shevchenko
 					}
 				}
@@ -6750,9 +6759,21 @@ focus_tree = {
 					has_game_rule = {
 						rule = Council_LDPR_Elections
 						option = Pushilin
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Yuneman
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Girkin
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Rogozin
+					}
+					has_game_rule = {
+						rule = Council_LDPR_Elections
 						option = Shevchenko
 					}
 				}

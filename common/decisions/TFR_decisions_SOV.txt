@@ -54188,20 +54188,30 @@ SOV_medvedev_elections_balance_category = {
 			}
 		}
 		ai_will_do = {
-			factor = 0
+			factor = 100
 			modifier = {
-				factor = 100
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Konovalov
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Grudinin
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Delyagin
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Lukashenko_UR
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Platoshkin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Prilepin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
 				}
 			}
 		}
@@ -54210,7 +54220,7 @@ SOV_medvedev_elections_balance_category = {
 				id = SOV_medvedev_elections_balance
 				value = -0.45
 			}
-			country_event = { id = russia.454 days = 30 }
+			country_event = { id = russia.454 days = 45 }
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54228,24 +54238,30 @@ SOV_medvedev_elections_balance_category = {
 			}
 		}
 		ai_will_do = {
-			factor = 0
+			factor = 100
 			modifier = {
-				factor = 100
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Patrushev
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Sobyanin
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Mishustin
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Belousov
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Volodin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Shoygu
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Naryshkin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
 				}
 			}
 		}
@@ -54254,7 +54270,7 @@ SOV_medvedev_elections_balance_category = {
 				id = SOV_medvedev_elections_balance
 				value = 0.45
 			}
-			country_event = { id = russia.454 days = 30 }
+			country_event = { id = russia.454 days = 45 }
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54272,20 +54288,30 @@ SOV_medvedev_elections_balance_category = {
 			}
 		}
 		ai_will_do = {
-			factor = 0
+			factor = 100
 			modifier = {
-				factor = 100
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Lukashenko_UR
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Prilepin
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Platoshkin
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Konovalov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Grudinin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Delyagin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
 				}
 			}
 		}
@@ -54294,7 +54320,7 @@ SOV_medvedev_elections_balance_category = {
 				id = SOV_medvedev_elections_balance
 				value = -0.99
 			}
-			country_event = { id = russia.454 days = 30 }
+			country_event = { id = russia.454 days = 45 }
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54312,20 +54338,34 @@ SOV_medvedev_elections_balance_category = {
 			}
 		}
 		ai_will_do = {
-			factor = 0
+			factor = 100
 			modifier = {
-				factor = 100
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Volodin
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Shoygu
-				}
-				has_game_rule = {
-					rule = Reformist_UR_Elections
-					option = Naryshkin
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Patrushev
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Sobyanin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Mishustin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Belousov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
 				}
 			}
 		}
@@ -54334,7 +54374,7 @@ SOV_medvedev_elections_balance_category = {
 				id = SOV_medvedev_elections_balance
 				value = 0.99
 			}
-			country_event = { id = russia.454 days = 30 }
+			country_event = { id = russia.454 days = 45 }
 			set_country_flag = SOV_election_over
 		}
 	}

@@ -3838,12 +3838,12 @@ Reformist_UR_Elections = {
 		desc = "Mishustin_DESC"
 		allow_achievements = yes
 	}
-	option = {
-		name = Belousov
-		text = "Belousov_TXT"
-		desc = "Belousov_DESC"
-		allow_achievements = yes
-	}
+	#option = {
+	#	name = Belousov
+	#	text = "Belousov_TXT"
+	#	desc = "Belousov_DESC"
+	#	allow_achievements = yes
+	#}
 	option = {
 		name = Volodin
 		text = "Volodin_TXT"
