@@ -1422,6 +1422,18 @@ focus_tree = {
 		x = 3
 		y = 1
 		cost = 4
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Nadezhdin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_money_for_pensioners focus = SOV_celebrate_putins_legacy focus = SOV_centralize_power }
 		mutually_exclusive = { focus = SOV_loosen_media_restrictions }
@@ -2814,6 +2826,10 @@ focus_tree = {
                         rule = Medvedev_Successor
                         option = Lukashenko_Successor
                     }
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Nadezhdin
+					}
                 }
             }
         }
@@ -4301,6 +4317,18 @@ focus_tree = {
 				swap_ideas = {
 					remove_idea = SOV_Mishustin
 					add_idea = SOV_Nadezhdin
+				}
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Lukashenko_Successor
+					}
+				}
+				swap_ideas = {
+					remove_idea = SOV_Mishustin
+					add_idea = SOV_Lukashenko
 				}
 			}
 		}

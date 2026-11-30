@@ -33163,6 +33163,16 @@ country_event = {
             has_completed_focus = SOV_empower_the_senate
             has_completed_focus = SOV_national_social_state
         }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Yuneman
+                }
+            }
+        }
         set_country_flag = SOV_yuneman_won
         set_country_flag = SOV_slutsky_reforms_complete_flag
         set_country_flag = SOV_conservative_economics_flag
@@ -33209,6 +33219,16 @@ country_event = {
             has_completed_focus = SOV_transform_oligarchy
             has_stability < 0.5
             has_country_flag = SOV_shevchenko_left_alone_flag
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Shevchenko
+                }
+            }
         }
         set_country_flag = SOV_rpss_won
         set_country_flag = SOV_slutsky_reforms_complete_flag
@@ -33266,6 +33286,16 @@ country_event = {
         trigger = {
             has_completed_focus = SOV_national_presidency
         }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Girkin
+                }
+            }
+        }
         set_country_flag = SOV_slutsky_reforms_complete_flag
         set_politics = {
             ruling_party = fascist
@@ -33310,6 +33340,16 @@ country_event = {
         trigger = {
             has_completed_focus = SOV_national_presidency
         }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Rogozin
+                }
+            }
+        }
         set_country_flag = SOV_slutsky_reforms_complete_flag
         set_country_flag = SOV_rogozin_won
         set_politics = {
@@ -33351,6 +33391,16 @@ country_event = {
         name = russia.763.z
         trigger = {
             has_completed_focus = SOV_empower_the_senate
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Pushilin
+                }
+            }
         }
         hidden_effect = {
             retire_ideology_leader = authoritarian_democrat
@@ -44076,6 +44126,16 @@ country_event = {
     }
     option = {
         name = russia.2011.a
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Shevchenko
+                }
+            }
+        }
         add_popularity = {
             ideology = social_democrat
             popularity = 0.05
