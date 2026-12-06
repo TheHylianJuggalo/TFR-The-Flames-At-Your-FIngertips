@@ -1,0 +1,65 @@
+# TFR No Surrender - The Riyadh Disaster
+#
+# TFR's original Riyadh nuke roll lives in TFR_on_actions_ZZZ.txt. It targets
+# Damascus (state 1032) even though it is labelled as the Riyadh Disaster. We
+# suppress the original roll by setting its JAH_nuke guard at startup, then
+# reimplement all three modes here so the strike lands on Riyadh's VP province.
+#
+# on_startup is global. on_state_control_changed uses ROOT = new controller of
+# the state, FROM = old controller, and FROM.FROM = the state ID.
+
+on_actions = {
+	on_startup = {
+		effect = {
+			set_global_flag = JAH_nuke
+		}
+	}
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_global_flag = TFRNS_Riyadh_Disaster_fired }
+					# A forced NATO victory overrides the withdrawal disaster.
+					NOT = {
+						has_game_rule = {
+							rule = TFRNS_Operation_Crescent_Moon
+							option = TFRNS_Operation_Crescent_Moon_NATO
+						}
+					}
+					has_global_flag = nato_nato_won_nato_war
+					FROM.FROM = { state = 1126 }
+					OR = {
+						FROM = { OR = { tag = ARR tag = JAH } }
+						ROOT = { OR = { tag = ARR tag = JAH } }
+					}
+					ARR = { has_cosmetic_tag = ARR_khalid }
+				}
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = TFRNS_Riyadh_Disaster
+							option = TFRNS_Riyadh_Disaster_ALWAYS
+						}
+					}
+					TFRNS_riyadh_disaster_detonate = yes
+				}
+				else_if = {
+					limit = {
+						has_game_rule = {
+							rule = TFRNS_Riyadh_Disaster
+							option = TFRNS_Riyadh_Disaster_NEVER
+						}
+					}
+					# The disaster is disabled; leave the fired flag unset so no
+					# later Riyadh flip can be mistaken for a consumed disaster.
+				}
+				else = {
+					random_list = {
+						60 = { }
+						40 = { TFRNS_riyadh_disaster_detonate = yes }
+					}
+				}
+			}
+		}
+	}
+}

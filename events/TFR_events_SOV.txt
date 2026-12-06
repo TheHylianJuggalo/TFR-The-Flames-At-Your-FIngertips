@@ -28105,6 +28105,20 @@ country_event = {
                     has_government = social_democrat
                 }
             }
+            modifier = {
+                add = 100
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_YES
+                }
+            }
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_NO
+                }
+            }
         }
     }
 
@@ -28142,6 +28156,20 @@ country_event = {
                 AND = {
                     tag = TMS
                     has_government = nationalist
+                }
+            }
+            modifier = {
+                add = 100
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_NO
+                }
+            }
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_YES
                 }
             }
         }

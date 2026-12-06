@@ -3603,7 +3603,50 @@ country_event = {
 	}
 	option = {
 		name = germany.94.a
-		activate_mission = GER_crescent_moon_timer
+		# The Operation Crescent Moon rule can force either outcome as the
+		# intervention deadline begins. Default keeps TFR's deadline mission.
+		if = {
+			limit = {
+				has_game_rule = {
+					rule = TFRNS_Operation_Crescent_Moon
+					option = TFRNS_Operation_Crescent_Moon_NATO
+				}
+			}
+			hidden_effect = {
+				JAH = {
+					white_peace = GER
+					white_peace = FRA
+					white_peace = ENG
+				}
+				news_event = {
+					id = news.274
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				has_game_rule = {
+					rule = TFRNS_Operation_Crescent_Moon
+					option = TFRNS_Operation_Crescent_Moon_JAH
+				}
+			}
+			hidden_effect = {
+				JAH = {
+					annex_country = {
+						target = ARR
+					}
+					white_peace = GER
+					white_peace = FRA
+					white_peace = ENG
+				}
+				news_event = {
+					id = news.273
+				}
+			}
+		}
+		else = {
+			activate_mission = GER_crescent_moon_timer
+		}
 	}
 }
 

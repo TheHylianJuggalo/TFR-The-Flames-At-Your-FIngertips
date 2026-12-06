@@ -57,3 +57,33 @@ TFRNS_give_israel_six_nukes_if_needed = {
 		if = { limit = { num_of_nukes = 5 } add_nuclear_bombs = 1 }
 	}
 }
+
+TFRNS_apply_arab_israeli_stalemate_to_owned_states = {
+	every_owned_state = {
+		limit = { NOT = { has_state_flag = TFRNS_Arab_Israeli_Stalemate_State } }
+		set_state_flag = TFRNS_Arab_Israeli_Stalemate_State
+		add_dynamic_modifier = { modifier = TFRNS_Arab_Israeli_Peoples_War }
+	}
+}
+
+# Applies the stalemate modifier only when Syria is actually in the war.
+# The belligerents are Israel and every country currently at war with Israel,
+# so countries that enter the war later are picked up by the weekly check.
+TFRNS_apply_arab_israeli_stalemate_to_belligerents = {
+	if = {
+		limit = { has_war_with = SYR }
+		TFRNS_apply_arab_israeli_stalemate_to_owned_states = yes
+		every_country = {
+			limit = { has_war_with = ISR }
+			TFRNS_apply_arab_israeli_stalemate_to_owned_states = yes
+		}
+	}
+}
+
+TFRNS_remove_arab_israeli_stalemate_states = {
+	every_state = {
+		limit = { has_state_flag = TFRNS_Arab_Israeli_Stalemate_State }
+		remove_dynamic_modifier = { modifier = TFRNS_Arab_Israeli_Peoples_War }
+		clr_state_flag = TFRNS_Arab_Israeli_Stalemate_State
+	}
+}

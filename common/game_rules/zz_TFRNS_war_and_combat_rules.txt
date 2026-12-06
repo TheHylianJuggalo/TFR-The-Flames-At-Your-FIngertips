@@ -1,0 +1,1563 @@
+# TFR No Surrender - War and Combat Settings
+#
+# These rules are collected in one file so their display order in the new
+# "War and Combat Settings" group is stable: Total War first, then the war
+# rules in the requested order. The definitions are moved here from
+# 00_game_rules.txt and the zzz_TFRNS_* rule files; the group and the
+# requested default descriptions are changed as needed.
+
+TFRNS_Total_War = {
+	name = "TFRNS_Total_War"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_war_hawk
+	default = {
+		name = TFRNS_Total_War_OFF
+		text = "TFRNS_Total_War_OFF_TXT"
+		desc = "TFRNS_Total_War_OFF_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Total_War_ON
+		text = "TFRNS_Total_War_ON_TXT"
+		desc = "TFRNS_Total_War_ON_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_AFG_TAL_War_Winner = {
+	name = "TFRNS_AFG_TAL_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_army_support
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_AFG_TAL_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_AFG_TAL_War_Winner_AFG
+		text = "TFRNS_AFG_TAL_War_Winner_AFG_TXT"
+		desc = "TFRNS_AFG_TAL_War_Winner_AFG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_AFG_TAL_War_Winner_TAL
+		text = "TFRNS_AFG_TAL_War_Winner_TAL_TXT"
+		desc = "TFRNS_AFG_TAL_War_Winner_TAL_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_SOM_civil_war = {
+	name = "The_SOM_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Somali_Civil_War_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SOM_win
+		text = "SOM_win_TXT"
+		desc = "SOM_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SHB_win
+		text = "SHB_win_TXT"
+		desc = "SHB_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+CAR_civil_war = {
+	name = "CAR_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CAR_war
+		text = "CAR_war_TXT"
+		desc = "CAR_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CPC_war
+		text = "CPC_war_TXT"
+		desc = "CPC_war_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+LBA_HRL_civil_war = {
+	name = "LBA_HRL_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Libyan_Civil_War_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = LBA_war
+		text = "LBA_war_TXT"
+		desc = "LBA_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = HRL_war
+		text = "HRL_war_TXT"
+		desc = "HRL_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	# Stalemate option retained from the original TFR Libyan Civil War rule.
+	option = {
+		name = TFRNS_LBA_HRL_civil_war_STALEMATE
+		text = "TFRNS_Stalemate_TXT"
+		desc = "TFRNS_LBA_HRL_civil_war_STALEMATE_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_YEM_civil_war = {
+	name = "The_YEM_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = YEM_win
+		text = "YEM_win_TXT"
+		desc = "YEM_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = HOU_win
+		text = "HOU_win_TXT"
+		desc = "HOU_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = AAS_win
+		text = "AAS_win_TXT"
+		desc = "AAS_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_ETH_TDF_war = {
+	name = "The_ETH_TDF_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Ethiopian_Civil_War_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_ETH_TDF_war_1
+		text = "The_ETH_TDF_war_1_TXT"
+		desc = "The_ETH_TDF_war_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_ETH_TDF_war_2
+		text = "The_ETH_TDF_war_2_TXT"
+		desc = "The_ETH_TDF_war_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_SAU_civil_war = {
+	name = "The_SAU_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Saudi_Civil_War_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SAU_win
+		text = "SAU_win_TXT"
+		desc = "SAU_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ROC_win
+		text = "ROC_win_TXT"
+		desc = "ROC_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ARR_win
+		text = "ARR_win_TXT"
+		desc = "ARR_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SAR_win
+		text = "SAR_win_TXT"
+		desc = "SAR_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = JAH_win
+		text = "JAH_win_TXT"
+		desc = "JAH_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+TFRNS_Saudi_Russian_Support = {#Russian Support - Saudi Civil War
+	name = "TFRNS_Saudi_Russian_Support"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Saudi_Russian_Support_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_Russian_Support_GOV
+		text = "TFRNS_Saudi_Russian_Support_GOV_TXT"
+		desc = "TFRNS_Saudi_Russian_Support_GOV_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_Russian_Support_HEZ
+		text = "TFRNS_Saudi_Russian_Support_HEZ_TXT"
+		desc = "TFRNS_Saudi_Russian_Support_HEZ_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Saudi_French_Support = {#French Support - Saudi Civil War
+	name = "TFRNS_Saudi_French_Support"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Saudi_French_Support_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_French_Support_ARR
+		text = "TFRNS_Saudi_French_Support_ARR_TXT"
+		desc = "TFRNS_Saudi_French_Support_ARR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_French_Support_SAU
+		text = "TFRNS_Saudi_French_Support_SAU_TXT"
+		desc = "TFRNS_Saudi_French_Support_SAU_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Saudi_Chinese_Support = {#Chinese Support - Saudi Civil War
+	name = "TFRNS_Saudi_Chinese_Support"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Saudi_Chinese_Support_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_Chinese_Support_SAU
+		text = "TFRNS_Saudi_Chinese_Support_SAU_TXT"
+		desc = "TFRNS_Saudi_Chinese_Support_SAU_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_Chinese_Support_ROC
+		text = "TFRNS_Saudi_Chinese_Support_ROC_TXT"
+		desc = "TFRNS_Saudi_Chinese_Support_ROC_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Saudi_Chinese_Support_ARR
+		text = "TFRNS_Saudi_Chinese_Support_ARR_TXT"
+		desc = "TFRNS_Saudi_Chinese_Support_ARR_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Operation Crescent Moon decides the outcome of TFR's NATO intervention in
+# Saudi Arabia. The flags in the title are the two opposing sides, and the
+# options force the corresponding result when the intervention begins.
+TFRNS_Operation_Crescent_Moon = {
+	name = "TFRNS_Operation_Crescent_Moon"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_war_hawk
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Operation_Crescent_Moon_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Operation_Crescent_Moon_NATO
+		text = "TFRNS_Operation_Crescent_Moon_NATO_TXT"
+		desc = "TFRNS_Operation_Crescent_Moon_NATO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Operation_Crescent_Moon_JAH
+		text = "TFRNS_Operation_Crescent_Moon_JAH_TXT"
+		desc = "TFRNS_Operation_Crescent_Moon_JAH_DESC"
+		allow_achievements = yes
+	}
+}
+
+# TFR's Saudi intervention has a one-off Riyadh control-flip roll that forces a
+# NATO withdrawal and fires a nuclear strike. The vanilla roll is 40%, and its
+# launch_nuke effect actually targets Damascus (state 1032) instead of Riyadh.
+# This rule replaces the roll with 100%, keeps 0% available, and the submod's
+# reimplementation always targets Riyadh's victory province (13790).
+TFRNS_Riyadh_Disaster = {
+	name = "TFRNS_Riyadh_Disaster"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Riyadh_Disaster_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Riyadh_Disaster_ALWAYS
+		text = "TFRNS_Riyadh_Disaster_ALWAYS_TXT"
+		desc = "TFRNS_Riyadh_Disaster_ALWAYS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Riyadh_Disaster_NEVER
+		text = "TFRNS_Riyadh_Disaster_NEVER_TXT"
+		desc = "TFRNS_Riyadh_Disaster_NEVER_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_COG_civil_war = {
+	name = "The_COG_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Congo_War_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = COG_civil_war
+		text = "COG_civil_war_TXT"
+		desc = "COG_civil_war_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = BDK_civil_war
+		text = "BDK_civil_war_TXT"
+		desc = "BDK_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = DRO_civil_war
+		text = "DRO_civil_war_TXT"
+		desc = "DRO_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = NDC_civil_war
+		text = "NDC_civil_war_TXT"
+		desc = "NDC_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = M23_civil_war
+		text = "M23_civil_war_TXT"
+		desc = "M23_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = MMK_civil_war
+		text = "MMK_civil_war_TXT"
+		desc = "MMK_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = RCO_civil_war
+		text = "RCO_civil_war_TXT"
+		desc = "RCO_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = RCG_civil_war
+		text = "RCG_civil_war_TXT"
+		desc = "RCG_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CAR_civil_war
+		text = "CAR_civil_war_TXT"
+		desc = "CAR_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CPC_civil_war
+		text = "CPC_civil_war_TXT"
+		desc = "CPC_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Myanmar_Civil_War_Winner = {
+	name = "TFRNS_Myanmar_Civil_War_Winner"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Myanmar_Civil_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Myanmar_Civil_War_Winner_PRC
+		text = "TFRNS_Myanmar_Civil_War_Winner_PRC_TXT"
+		desc = "TFRNS_Myanmar_Civil_War_Winner_PRC_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Myanmar_Civil_War_Winner_BRM
+		text = "TFRNS_Myanmar_Civil_War_Winner_BRM_TXT"
+		desc = "TFRNS_Myanmar_Civil_War_Winner_BRM_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Myanmar_Civil_War_Winner_PDF
+		text = "TFRNS_Myanmar_Civil_War_Winner_PDF_TXT"
+		desc = "TFRNS_Myanmar_Civil_War_Winner_PDF_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Additional war winner rules moved here from their original groups, in the requested order.
+
+The_SYR_civil_war = {#Syrian Civil War Winner 叙利亚内战赢家
+	name = "The_SYR_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_SYR_civil_war_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SYR_win
+		text = "SYR_win_TXT"
+		desc = "SYR_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ROJ_win
+		text = "ROJ_win_TXT"
+		desc = "ROJ_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = HTS_win
+		text = "HTS_win_TXT"
+		desc = "HTS_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FSA_win
+		text = "FSA_win_TXT"
+		desc = "FSA_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_USA_civil_war_winner = {#美国内战赢家
+	name = "The_USA_civil_war_winner"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = USB_win
+		text = "USB_win_TXT"
+		desc = "USB_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = USC_win
+		text = "USC_win_TXT"
+		desc = "USC_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = APA_win
+		text = "APA_win_TXT"
+		desc = "APA_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = NSM_win
+		text = "NSM_win_TXT"
+		desc = "NSM_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = PTF_win
+		text = "PTF_win_TXT"
+		desc = "PTF_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ATW_win
+		text = "ATW_win_TXT"
+		desc = "ATW_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_IAI_Terrorism = {#萨赫勒省暴乱
+	name = "The_IAI_Terrorism"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_IAI_Terrorism_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_QUASHED
+		text = "The_IAI_Terrorism_QUASHED_TXT"
+		desc = "The_IAI_Terrorism_QUASHED_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_MLI_win
+		text = "The_IAI_Terrorism_MLI_win_TXT"
+		desc = "The_IAI_Terrorism_MLI_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_VOL_win
+		text = "The_IAI_Terrorism_VOL_win_TXT"
+		desc = "The_IAI_Terrorism_VOL_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_NGR_win
+		text = "The_IAI_Terrorism_NGR_win_TXT"
+		desc = "The_IAI_Terrorism_NGR_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_IVO_win
+		text = "The_IAI_Terrorism_IVO_win_TXT"
+		desc = "The_IAI_Terrorism_IVO_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_IAI_win
+		text = "The_IAI_Terrorism_IAI_win_TXT"
+		desc = "The_IAI_Terrorism_IAI_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IAI_Terrorism_MLT_win
+		text = "The_IAI_Terrorism_MLT_win_TXT"
+		desc = "The_IAI_Terrorism_MLT_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_AQI_Terrorism = {#西非省暴乱
+	name = "The_AQI_Terrorism"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_AQI_Terrorism_NGA_win
+		text = "The_AQI_Terrorism_NGA_win_TXT"
+		desc = "The_AQI_Terrorism_NGA_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_AQI_Terrorism_AQI_win
+		text = "The_AQI_Terrorism_AQI_win_TXT"
+		desc = "The_AQI_Terrorism_AQI_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_AQI_Terrorism_CMR_win
+		text = "The_AQI_Terrorism_CMR_win_TXT"
+		desc = "The_AQI_Terrorism_CMR_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Maghreb_War_Winner = {
+	name = "TFRNS_Maghreb_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_army_support
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Maghreb_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Maghreb_War_Winner_MOR
+		text = "TFRNS_Maghreb_War_Winner_MOR_TXT"
+		desc = "TFRNS_Maghreb_War_Winner_MOR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Maghreb_War_Winner_ALG
+		text = "TFRNS_Maghreb_War_Winner_ALG_TXT"
+		desc = "TFRNS_Maghreb_War_Winner_ALG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Maghreb_War_Winner_STALEMATE
+		text = "TFRNS_Stalemate_TXT"
+		desc = "TFRNS_Maghreb_War_Winner_STALEMATE_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Algeria_Civil_War_Winner = {
+	name = "TFRNS_Algeria_Civil_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Algeria_Civil_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Algeria_Civil_War_Winner_ALG
+		text = "TFRNS_Algeria_Civil_War_Winner_ALG_TXT"
+		desc = "TFRNS_Algeria_Civil_War_Winner_ALG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Algeria_Civil_War_Winner_AG1
+		text = "TFRNS_Algeria_Civil_War_Winner_AG1_TXT"
+		desc = "TFRNS_Algeria_Civil_War_Winner_AG1_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Algeria_Civil_War_Winner_AG2
+		text = "TFRNS_Algeria_Civil_War_Winner_AG2_TXT"
+		desc = "TFRNS_Algeria_Civil_War_Winner_AG2_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Algeria_Civil_War_Winner_FRA
+		text = "TFRNS_Algeria_Civil_War_Winner_FRA_TXT"
+		desc = "TFRNS_Algeria_Civil_War_Winner_FRA_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Combined Haftar/Gaddafi invasion outcome rule. Replaces the old
+# TFRNS_HRL_Gaddafi_Invasion_Outcome and TFRNS_HRL_Haftar_Invasion_Outcome.
+TFRNS_Libya_Skirmish_in_the_Maghreb = {
+	name = "TFRNS_Libya_Skirmish_in_the_Maghreb"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_army_support
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Libya_Skirmish_in_the_Maghreb_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Libya_Skirmish_in_the_Maghreb_Libya_Wins
+		text = "TFRNS_HRL_Invasion_HRL_Wins_TXT"
+		desc = "TFRNS_Libya_Skirmish_in_the_Maghreb_Libya_Wins_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Libya_Skirmish_in_the_Maghreb_Repelled
+		text = "TFRNS_HRL_Invasion_Repelled_TXT"
+		desc = "TFRNS_Libya_Skirmish_in_the_Maghreb_Repelled_DESC"
+		allow_achievements = yes
+	}
+}
+
+SIA_vs_ETI = {#Thai Civil War 泰国内战
+	name = "SIA_vs_ETI"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SIA_Fuck_EIT
+		text = "SIA_Fuck_EIT_TXT"
+		desc = "SIA_Fuck_EIT_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = EIT_Fuck_SIA
+		text = "EIT_Fuck_SIA_TXT"
+		desc = "EIT_Fuck_SIA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+SIA_vs_BRU = {#Pattani Independence War 北大年独立战争
+	name = "SIA_vs_BRU"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "SIA_vs_BRU_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SIA_vs_BRU_1
+		text = "SIA_vs_BRU_1_TXT"
+		desc = "SIA_vs_BRU_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SIA_vs_BRU_2
+		text = "SIA_vs_BRU_2_TXT"
+		desc = "SIA_vs_BRU_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+SER_KOS_war = {#Serbia-Kosovo War 塞尔维亚-科索沃战争
+	name = "SER_KOS_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SER_war
+		text = "SER_war_TXT"
+		desc = "SER_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = KOS_war
+		text = "KOS_war_TXT"
+		desc = "KOS_war_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_SAF_civil_war = {#南非内战
+	name = "The_SAF_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_SAF_civil_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SWZ_win
+		text = "SWZ_win_TXT"
+		desc = "SWZ_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = EFF_win
+		text = "EFF_win_TXT"
+		desc = "EFF_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SAF_win
+		text = "SAF_win_TXT"
+		desc = "SAF_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CFF_win
+		text = "CFF_win_TXT"
+		desc = "CFF_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = LES_win
+		text = "LES_win_TXT"
+		desc = "LES_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+# Additional rules moved here from their original groups, in the requested order.
+
+TFRNS_SAF_Chinese_Support = {
+	name = "TFRNS_SAF_Chinese_Support"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_SAF_Chinese_Support_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SAF_Chinese_Support_EFF
+		text = "TFRNS_SAF_Chinese_Support_EFF_TXT"
+		desc = "TFRNS_SAF_Chinese_Support_EFF_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SAF_Chinese_Support_SWZ
+		text = "TFRNS_SAF_Chinese_Support_SWZ_TXT"
+		desc = "TFRNS_SAF_Chinese_Support_SWZ_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SAF_Chinese_Support_SAF
+		text = "TFRNS_SAF_Chinese_Support_SAF_TXT"
+		desc = "TFRNS_SAF_Chinese_Support_SAF_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_Central_American_War_Winner = {#Central American War Winner 中美洲战争赢家
+ 	name = "The_Central_American_War_Winner"
+ 	required_dlc = "Waking the Tiger"
+ 	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+ 	default = {
+ 		name = DEFAULT
+ 		text = "RULE_OPTION_DEFAULT"
+ 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+ 	}
+ 	option = {
+ 		name = united_provinces_of_central_america_win
+ 		text = "united_provinces_of_central_america_win_TXT"
+ 		desc = "united_provinces_of_central_america_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = federal_republic_of_central_america_win
+ 		text = "federal_republic_of_central_america_win_TXT"
+ 		desc = "federal_republic_of_central_america_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ }
+
+ The_MEX_civil_war = {#Mexico Civil War Winner 墨西哥内战
+ 	name = "The_MEX_civil_war"
+ 	required_dlc = "Waking the Tiger"
+ 	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+ 	default = {
+ 		name = DEFAULT
+ 		text = "RULE_OPTION_DEFAULT"
+ 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+ 	}
+ 	option = {
+ 		name = MEX_win
+ 		text = "MEX_win_TXT"
+ 		desc = "MEX_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = CAS_win
+ 		text = "CAS_win_TXT"
+ 		desc = "CAS_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = SIN_win
+ 		text = "SIN_win_TXT"
+ 		desc = "SIN_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = CDJ_win
+ 		text = "CDJ_win_TXT"
+ 		desc = "CDJ_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = LFM_win
+ 		text = "LFM_win_TXT"
+ 		desc = "LFM_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = GUC_win
+ 		text = "GUC_win_TXT"
+ 		desc = "GUC_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = ZAP_win
+ 		text = "ZAP_win_TXT"
+ 		desc = "ZAP_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ }
+
+The_COL_civil_war = {#Colombian Civil War 哥伦比亚内战
+ 	name = "The_COL_civil_war"
+ 	required_dlc = "Waking the Tiger"
+ 	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+ 	default = {
+ 		name = DEFAULT
+ 		text = "RULE_OPTION_DEFAULT"
+ 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+ 	}
+ 	option = {
+ 		name = COL_win
+ 		text = "COL_win_TXT"
+ 		desc = "COL_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = FRC_win
+ 		text = "FRC_win_TXT"
+ 		desc = "FRC_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = ELN_win
+ 		text = "ELN_win_TXT"
+ 		desc = "ELN_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ 	option = {
+ 		name = CLS_win
+ 		text = "CLS_win_TXT"
+ 		desc = "CLS_win_TXT_DESC"
+ 		allow_achievements = yes
+ 	}
+ }
+
+Taiwan_strait = {#Taiwan War 台海战争
+	name = "Taiwan_strait"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "Taiwan_strait_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = PRC_win_Taiwan
+		text = "PRC_win_Taiwan_TXT"
+		desc = "PRC_win_Taiwan_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CHI_win_Taiwan
+		text = "CHI_win_Taiwan_TXT"
+		desc = "CHI_win_Taiwan_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Xinjiang_Insurgency = {
+	name = "TFRNS_Xinjiang_Insurgency"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Xinjiang_Insurgency_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Xinjiang_Insurgency_CRUSHED
+		text = "TFRNS_Xinjiang_Insurgency_CRUSHED_TXT"
+		desc = "TFRNS_Xinjiang_Insurgency_CRUSHED_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Xinjiang_Insurgency_UNCONTROLLED
+		text = "TFRNS_Xinjiang_Insurgency_UNCONTROLLED_TXT"
+		desc = "TFRNS_Xinjiang_Insurgency_UNCONTROLLED_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_IRQ_civil_war = {#Iraqi Civil War Winner 伊拉克内战
+	name = "The_IRQ_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = IRQ_win
+		text = "IRQ_win_TXT"
+		desc = "IRQ_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = BUK_win
+		text = "BUK_win_TXT"
+		desc = "BUK_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = ABK_win
+		text = "ABK_win_TXT"
+		desc = "ABK_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FIA_win
+		text = "FIA_win_TXT"
+		desc = "FIA_win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_IRQ_PER_war = {#Iran-Iraq War Winner 两伊战争
+	name = "The_IRQ_PER_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_IRQ_PER_war_TXT_DESC"
+	}
+	option = {
+		name = The_IRQ_PER_war_1
+		text = "The_IRQ_PER_war_1_TXT"
+		desc = "The_IRQ_PER_war_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_IRQ_PER_war_2
+		text = "The_IRQ_PER_war_2_TXT"
+		desc = "The_IRQ_PER_war_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+SUD_civil_war = {#苏丹内战
+	name = "SUD_civil_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "SUD_civil_war_TXT_DESC"
+	}
+	option = {
+		name = SUD_war
+		text = "SUD_war_TXT"
+		desc = "SUD_war_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = RSF_war
+		text = "RSF_war_TXT"
+		desc = "RSF_war_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_RAJ_PAK_war = {#Indo-Pakistani War Winner 印巴战争赢家
+	name = "The_RAJ_PAK_war"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_RAJ_PAK_war_RAJ_win
+		text = "The_RAJ_PAK_war_RAJ_win_TXT"
+		desc = "The_RAJ_PAK_war_RAJ_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_RAJ_PAK_war_PAK_win
+		text = "The_RAJ_PAK_war_PAK_win_TXT"
+		desc = "The_RAJ_PAK_war_PAK_win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_RAJ_PAK_war_STALEMATE
+		text = "TFRNS_Stalemate_TXT"
+		desc = "The_RAJ_PAK_war_STALEMATE_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Third_African_War_Outcome = {
+	name = "TFRNS_Third_African_War_Outcome"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_army_support
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Third_African_War_Outcome_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Third_African_War_Outcome_EAP
+		text = "TFRNS_Third_African_War_Outcome_EAP_TXT"
+		desc = "TFRNS_Third_African_War_Outcome_EAP_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Third_African_War_Outcome_NRC
+		text = "TFRNS_Third_African_War_Outcome_NRC_TXT"
+		desc = "TFRNS_Third_African_War_Outcome_NRC_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Third_African_War_Outcome_STALEMATE
+		text = "TFRNS_Stalemate_TXT"
+		desc = "TFRNS_Third_African_War_Outcome_STALEMATE_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Russian_Operation_Ultimatums = {
+	name = "TFRNS_Russian_Operation_Ultimatums"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Russian_Operation_Ultimatums_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Russian_Operation_Ultimatums_FOLD
+		text = "TFRNS_Russian_Operation_Ultimatums_FOLD_TXT"
+		desc = "TFRNS_Russian_Operation_Ultimatums_FOLD_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Russian_Operation_Ultimatums_STAND_FIRM
+		text = "TFRNS_Russian_Operation_Ultimatums_STAND_FIRM_TXT"
+		desc = "TFRNS_Russian_Operation_Ultimatums_STAND_FIRM_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Getting_the_Gang_Back_Together = {
+	name = "TFRNS_Getting_the_Gang_Back_Together"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Getting_the_Gang_Back_Together_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Getting_the_Gang_Back_Together_YES
+		text = "TFRNS_Getting_the_Gang_Back_Together_YES_TXT"
+		desc = "TFRNS_Getting_the_Gang_Back_Together_YES_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Getting_the_Gang_Back_Together_NO
+		text = "TFRNS_Getting_the_Gang_Back_Together_NO_TXT"
+		desc = "TFRNS_Getting_the_Gang_Back_Together_NO_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_The_Bear_Roars = {
+	name = "TFRNS_The_Bear_Roars"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_The_Bear_Roars_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_The_Bear_Roars_YES
+		text = "TFRNS_The_Bear_Roars_YES_TXT"
+		desc = "TFRNS_The_Bear_Roars_YES_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_The_Bear_Roars_NO
+		text = "TFRNS_The_Bear_Roars_NO_TXT"
+		desc = "TFRNS_The_Bear_Roars_NO_DESC"
+		allow_achievements = yes
+	}
+}
+
+NATO_ai_behavior = {#European War Outcome 欧陆战争结局
+	name = "NATO_AI_BEHAVIOR"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = NATO_VICTORY
+		text = "RULE_OPTION_NATO_VICTORY"
+		desc = "RULE_OPTION_NATO_VICTORY_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CSTO_VICTORY
+		text = "RULE_OPTION_CSTO_VICTORY"
+		desc = "RULE_OPTION_CSTO_VICTORY_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Sahel_War_Winner = {
+	name = "TFRNS_Sahel_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_army_support
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Sahel_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Sahel_War_Winner_ECOMOG
+		text = "TFRNS_Sahel_War_Winner_ECOMOG_TXT"
+		desc = "TFRNS_Sahel_War_Winner_ECOMOG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Sahel_War_Winner_SAHEL
+		text = "TFRNS_Sahel_War_Winner_SAHEL_TXT"
+		desc = "TFRNS_Sahel_War_Winner_SAHEL_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_GNA_Sahel_Side = {
+	name = "TFRNS_GNA_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_GNA_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_GNA_Sahel_Side_SOV
+		text = "TFRNS_GNA_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_GNA_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_GNA_Sahel_Side_FRA
+		text = "TFRNS_GNA_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_GNA_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_TOG_Sahel_Side = {
+	name = "TFRNS_TOG_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_TOG_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_TOG_Sahel_Side_SOV
+		text = "TFRNS_TOG_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_TOG_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_TOG_Sahel_Side_FRA
+		text = "TFRNS_TOG_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_TOG_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_DAH_Sahel_Side = {
+	name = "TFRNS_DAH_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_DAH_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_DAH_Sahel_Side_SOV
+		text = "TFRNS_DAH_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_DAH_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_DAH_Sahel_Side_FRA
+		text = "TFRNS_DAH_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_DAH_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_GHA_Sahel_Side = {
+	name = "TFRNS_GHA_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_GHA_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_GHA_Sahel_Side_SOV
+		text = "TFRNS_GHA_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_GHA_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_GHA_Sahel_Side_FRA
+		text = "TFRNS_GHA_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_GHA_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_SIE_Sahel_Side = {
+	name = "TFRNS_SIE_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_SIE_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SIE_Sahel_Side_SOV
+		text = "TFRNS_SIE_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_SIE_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SIE_Sahel_Side_FRA
+		text = "TFRNS_SIE_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_SIE_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_LIB_Sahel_Side = {
+	name = "TFRNS_LIB_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_LIB_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_LIB_Sahel_Side_SOV
+		text = "TFRNS_LIB_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_LIB_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_LIB_Sahel_Side_FRA
+		text = "TFRNS_LIB_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_LIB_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_CHA_Sahel_Side = {
+	name = "TFRNS_CHA_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_CHA_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_CHA_Sahel_Side_SOV
+		text = "TFRNS_CHA_Sahel_Side_SOV_TXT"
+		desc = "TFRNS_CHA_Sahel_Side_SOV_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_CHA_Sahel_Side_NEUTRAL
+		text = "TFRNS_CHA_Sahel_Side_NEUTRAL_TXT"
+		desc = "TFRNS_CHA_Sahel_Side_NEUTRAL_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_MRT_Sahel_Side = {
+	name = "TFRNS_MRT_Sahel_Side"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_MRT_Sahel_Side_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_MRT_Sahel_Side_FRA
+		text = "TFRNS_MRT_Sahel_Side_FRA_TXT"
+		desc = "TFRNS_MRT_Sahel_Side_FRA_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_MRT_Sahel_Side_NEUTRAL
+		text = "TFRNS_MRT_Sahel_Side_NEUTRAL_TXT"
+		desc = "TFRNS_MRT_Sahel_Side_NEUTRAL_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+ SEN_2024_election = {#塞内加尔2024年大选
+	name = "SEN_2024_election"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = SEN_2024_election_1
+		text = "SEN_2024_election_1_TXT"
+		desc = "SEN_2024_election_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SEN_2024_election_2
+		text = "SEN_2024_election_2_TXT"
+		desc = "SEN_2024_election_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+ GNB_2024_election = {#几内亚-比绍2024年大选
+	name = "GNB_2024_election"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = GNB_2024_election_1
+		text = "GNB_2024_election_1_TXT"
+		desc = "GNB_2024_election_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = GNB_2024_election_2
+		text = "GNB_2024_election_2_TXT"
+		desc = "GNB_2024_election_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Arab_Israeli_War_Outcome = {
+	name = "TFRNS_Arab_Israeli_War_Outcome"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_army_support
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Arab_Israeli_War_Outcome_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Arab_Israeli_War_Outcome_ISR
+		text = "TFRNS_Arab_Israeli_War_Outcome_ISR_TXT"
+		desc = "TFRNS_Arab_Israeli_War_Outcome_ISR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Arab_Israeli_War_Outcome_ARAB
+		text = "TFRNS_Arab_Israeli_War_Outcome_ARAB_TXT"
+		desc = "TFRNS_Arab_Israeli_War_Outcome_ARAB_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Arab_Israeli_War_Outcome_STALEMATE
+		text = "TFRNS_Stalemate_TXT"
+		desc = "TFRNS_Arab_Israeli_War_Outcome_STALEMATE_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Arab_Israeli_War_Outcome_SAMPSON
+		text = "TFRNS_Arab_Israeli_War_Outcome_SAMPSON_TXT"
+		desc = "TFRNS_Arab_Israeli_War_Outcome_SAMPSON_DESC"
+		allow_achievements = yes
+	}
+}

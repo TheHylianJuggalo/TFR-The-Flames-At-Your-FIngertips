@@ -2679,6 +2679,20 @@ spriteType = {
     legacy_lazy_load = no
 }
 
+#AFG 阿富汗
+spriteType = {
+    name = "GFX_AFG_Ashraf_Ghani_political"
+    texturefile = "gfx/Leaders/AFG/Ashraf Ghani.png"
+    legacy_lazy_load = no
+}
+
+#TAL 塔利班
+spriteType = {
+    name = "GFX_TAL_Hibatullah_Akhundzada_political"
+    texturefile = "gfx/Leaders/TAL/Hibatullah Akhundzada.png"
+    legacy_lazy_load = no
+}
+
 
 
 

@@ -13186,8 +13186,16 @@ country_event = {
 	is_triggered_only = yes
 	trigger = {
 		tag = USB
-		NOT = {
-			has_completed_focus = USB_nationalize_the_war_effort
+		# Under the Caligula rule the corporate coup is part of the intended
+		# collapse, so nationalizing the war effort must not block it.
+		OR = {
+			NOT = {
+				has_completed_focus = USB_nationalize_the_war_effort
+			}
+			has_game_rule = {
+				rule = The_Biden_Resign
+				option = The_Biden_Resign_Caligula
+			}
 		}
 	}
 	immediate = {
