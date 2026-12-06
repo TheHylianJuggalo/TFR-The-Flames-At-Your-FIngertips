@@ -685,6 +685,18 @@ focus_tree = {
 		x = 1
 		y = 1
 		cost = 4
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Medvedev_Successor
+                        option = Lukashenko_Successor
+                    }
+                }
+            }
+        }
 		
 		mutually_exclusive = { focus = SOV_send_military_equipment }
 		prerequisite = { focus = SOV_lukashenko_our_man }
@@ -749,7 +761,15 @@ focus_tree = {
 				
 				random_list = {
 					50 = {
-							
+						if = {
+							limit = {
+								has_game_rule = {
+									rule = Reformist_UR_Elections
+									option = Lukashenko_UR
+								}
+							}
+							country_event = { id = russia.406 }
+						}
 					}
 					50 = {
 						country_event = { id = russia.406 }
@@ -848,6 +868,22 @@ focus_tree = {
 		x = -1
 		y = 1
 		cost = 4
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Lukashenko_UR
+                    }
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Surkov
+					}
+                }
+            }
+        }
 		
 		mutually_exclusive = { focus = SOV_send_humanitarian_aid }
 		prerequisite = { focus = SOV_lukashenko_our_man }
@@ -1386,6 +1422,18 @@ focus_tree = {
 		x = 3
 		y = 1
 		cost = 4
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Nadezhdin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_money_for_pensioners focus = SOV_celebrate_putins_legacy focus = SOV_centralize_power }
 		mutually_exclusive = { focus = SOV_loosen_media_restrictions }
@@ -2533,6 +2581,18 @@ focus_tree = {
 		x = 43
 		y = 0
 		cost = 5
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Medvedev_Successor
+                        option = Surkov
+                    }
+                }
+            }
+        }
 		allow_branch = {
 			NOT = { has_global_flag = nato_nato_won_nato_war }
 			NOT = { has_global_flag = SOV_first_nato_war_victory }
@@ -2757,6 +2817,22 @@ focus_tree = {
 		x = 35
 		y = 0
 		cost = 5
+		ai_will_do = {
+            factor = 100
+            modifier = {
+                factor = 0
+                OR = {
+                    has_game_rule = {
+                        rule = Medvedev_Successor
+                        option = Lukashenko_Successor
+                    }
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Nadezhdin
+					}
+                }
+            }
+        }
 		allow_branch = {
 			NOT = { has_global_flag = nato_nato_won_nato_war }
 			NOT = { has_global_flag = SOV_first_nato_war_victory }
@@ -4221,6 +4297,42 @@ focus_tree = {
 				}
 				add_ideas = SOV_union_state2
 			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Surkov
+					}
+				}
+				swap_ideas = {
+					remove_idea = SOV_Mishustin
+					add_idea = SOV_Kurenkov
+				}
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Nadezhdin
+					}
+				}
+				swap_ideas = {
+					remove_idea = SOV_Mishustin
+					add_idea = SOV_Nadezhdin
+				}
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = Medvedev_Successor
+						option = Lukashenko_Successor
+					}
+				}
+				swap_ideas = {
+					remove_idea = SOV_Mishustin
+					add_idea = SOV_Lukashenko
+				}
+			}
 		}
 	}
 	focus = {
@@ -4347,6 +4459,26 @@ focus_tree = {
 		x = 0
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Lukashenko_UR
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Platoshkin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Prilepin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_people_russia_chosen }		
 		mutually_exclusive = { focus = SOV_med_red_dawn }
@@ -4365,6 +4497,26 @@ focus_tree = {
 		x = 2
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Konovalov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Grudinin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Delyagin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_people_russia_chosen }		
 		mutually_exclusive = { focus = SOV_pink_sunset }
@@ -4481,6 +4633,30 @@ focus_tree = {
 		x = -2
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Patrushev
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Sobyanin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Mishustin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Belousov
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_united_russia_chosen }	
 		mutually_exclusive = { focus = SOV_people_program }
@@ -4501,6 +4677,26 @@ focus_tree = {
 		x = 0
 		y = 1
 		cost = 3
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Volodin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Shoygu
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Naryshkin
+					}
+				}
+			}
+		}
 		
 		prerequisite = { focus = SOV_united_russia_chosen }	
 		mutually_exclusive = { focus = SOV_medvedev_path }

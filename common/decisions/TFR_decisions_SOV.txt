@@ -17740,6 +17740,16 @@ SOV_duma_category = {
 		}
 		ai_will_do = {
 			base = 35
+<<<<<<< Updated upstream
+=======
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = Medvedev_Successor
+					option = Nadezhdin
+				}
+			}
+>>>>>>> Stashed changes
 		}
 		complete_effect = {
 			set_country_flag = SOV_suppress_liberal_dissent_flag
@@ -17785,6 +17795,16 @@ SOV_duma_category = {
 		}
 		ai_will_do = {
 			base = 35
+<<<<<<< Updated upstream
+=======
+			modifier = {
+				factor = 100
+				has_game_rule = {
+					rule = Medvedev_Successor
+					option = Nadezhdin
+				}
+			}
+>>>>>>> Stashed changes
 		}
 		complete_effect = {
 			set_country_flag = SOV_cooperate_with_liberals_onf_flag
@@ -27833,12 +27853,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_kiev = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -27928,12 +27951,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_warsaw = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28009,12 +28035,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_bucharest = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28090,12 +28119,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_budapest = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28171,12 +28203,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_berlin = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28221,12 +28256,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_milan = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28271,12 +28309,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_paris = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28321,12 +28362,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_london = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -28371,12 +28415,15 @@ SOV_second_NATO_war_category = {
 	SOV_tatical_nuke_moscow = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			has_country_flag = activated_nuke_arsenal
 		}
 		cost = 50
@@ -54227,12 +54274,47 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
+<<<<<<< Updated upstream
+=======
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Lukashenko_UR
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Platoshkin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Prilepin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
+				}
+			}
+		}
+>>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = -0.45
 			}
+<<<<<<< Updated upstream
 			country_event = { id = russia.454 days = 30 }
+=======
+			country_event = { id = russia.454 days = 45 }
+>>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54249,12 +54331,47 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
+<<<<<<< Updated upstream
+=======
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Volodin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Shoygu
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Naryshkin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
+				}
+			}
+		}
+>>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = 0.45
 			}
+<<<<<<< Updated upstream
 			country_event = { id = russia.454 days = 30 }
+=======
+			country_event = { id = russia.454 days = 45 }
+>>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54271,12 +54388,47 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
+<<<<<<< Updated upstream
+=======
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Konovalov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Grudinin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Delyagin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
+				}
+			}
+		}
+>>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = -0.99
 			}
+<<<<<<< Updated upstream
 			country_event = { id = russia.454 days = 30 }
+=======
+			country_event = { id = russia.454 days = 45 }
+>>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54293,12 +54445,51 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
+<<<<<<< Updated upstream
+=======
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Patrushev
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Sobyanin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Mishustin
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Belousov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Davankov
+					}
+					has_game_rule = {
+						rule = Reformist_UR_Elections
+						option = Alikhanov
+					}
+				}
+			}
+		}
+>>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = 0.99
 			}
+<<<<<<< Updated upstream
 			country_event = { id = russia.454 days = 30 }
+=======
+			country_event = { id = russia.454 days = 45 }
+>>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}

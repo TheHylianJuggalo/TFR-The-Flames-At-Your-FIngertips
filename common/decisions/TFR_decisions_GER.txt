@@ -22267,6 +22267,15 @@ GER_NATO_war_category = {
 				has_war = no
 				is_in_faction = no
 			}
+<<<<<<< Updated upstream
+=======
+			NOT = {
+				has_game_rule = {
+					rule = firstEW_Instant_Capitulation
+					option = 1EW_Instant_Capitulation_disabled
+				}
+			}
+>>>>>>> Stashed changes
 		}
 		icon = GFX_SOV_decision_vdv_training
 		fire_only_once = yes
@@ -22763,6 +22772,7 @@ GER_second_NATO_war_category = {
 		available = {
 			has_country_flag = GER_nuclearized
 			has_country_flag = activated_nuke_arsenal
+<<<<<<< Updated upstream
 			NOT = { has_global_flag = TFRNS_GER_Day_X_Nuclear_Launched }
 			NOT = {
 				has_game_rule = {
@@ -22779,18 +22789,26 @@ GER_second_NATO_war_category = {
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+		}
+		visible = {
+			has_completed_focus = GER_the_final_option
+>>>>>>> Stashed changes
 		}
 		cost = 100
 		days_remove = 5
 		fire_only_once = yes
 		visible = {
 			tag = GER
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 		}
 		cancel_if_not_visible = yes
 		complete_effect = {
@@ -22799,6 +22817,7 @@ GER_second_NATO_war_category = {
 		remove_effect = {
 			hidden_effect = {
 				country_event = nato.10
+<<<<<<< Updated upstream
 				set_global_flag = TFRNS_GER_Day_X_Nuclear_Launched
 				launch_nuke = { province = 1339 controller = SOV use_nuke = yes }
 				launch_nuke = { province = 3151 controller = SOV use_nuke = yes }
@@ -22808,6 +22827,48 @@ GER_second_NATO_war_category = {
 				launch_nuke = { province = 525 controller = SOV use_nuke = yes }
 				launch_nuke = { province = 3544 controller = SOV use_nuke = yes }
 				launch_nuke = { province = 11542 controller = SOV use_nuke = yes }
+=======
+				launch_nuke = {
+					province = 1339
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 3151
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 3529
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 3151
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 3686
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 525
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 3544
+					controller = SOV
+					use_nuke = yes
+				}
+				launch_nuke = {
+					province = 11542
+					controller = SOV
+					use_nuke = yes
+				}
+>>>>>>> Stashed changes
 			}
 		}
 	}
@@ -23476,12 +23537,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_minsk = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			num_planes_stationed_in_regions = {
 				value > 200
@@ -23522,12 +23586,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_riga = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			num_planes_stationed_in_regions = {
 				value > 200
@@ -23569,12 +23636,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_kiev = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			num_planes_stationed_in_regions = {
 				value > 200
@@ -23616,12 +23686,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_leningrad = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			OR = {
 				num_planes_stationed_in_regions = {
@@ -23671,12 +23744,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_moscow = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			if = {
 				limit = {
 					NOT = {
@@ -23741,12 +23817,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_sevastopol = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			OR = {
 				num_planes_stationed_in_regions = {
@@ -23796,12 +23875,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_volgograd = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			num_planes_stationed_in_regions = {
 				value > 300
@@ -23843,12 +23925,15 @@ GER_second_NATO_war_category = {
 	GER_tactical_nuke_kharkov = {
 		icon = GFX_decision_generic_deploy_nukes
 		available = {
+<<<<<<< Updated upstream
 			NOT = {
 				has_game_rule = {
 					rule = TFRNS_European_Nuclear_Launches
 					option = TFRNS_European_Nuclear_Launches_NO_LAUNCH
 				}
 			}
+=======
+>>>>>>> Stashed changes
 			num_of_nukes > 1
 			num_planes_stationed_in_regions = {
 				value > 300
