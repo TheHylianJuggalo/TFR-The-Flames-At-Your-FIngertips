@@ -87,7 +87,7 @@ TFRNS_remove_mushroom_buff_if_no_other_campaign_owns_it = {
 					has_country_flag = TFRNS_Source_HRL_Haftar
 					has_country_flag = TFRNS_Source_HRL_Gaddafi
 					has_country_flag = TFRNS_Source_Third_African_War
-					has_country_flag = TFRNS_Source_Final_Solution
+					has_country_flag = TFRNS_Source_Aryan_Liberation
 					has_country_flag = TFRNS_Source_Arab_Israeli
 					has_country_flag = TFRNS_Source_AFG_TAL
 					has_country_flag = TFRNS_Source_British_CW
@@ -97,6 +97,7 @@ TFRNS_remove_mushroom_buff_if_no_other_campaign_owns_it = {
 					has_country_flag = TFRNS_Source_French_Regionalist_War
 					has_country_flag = TFRNS_Source_Xinjiang_Insurgency
 					has_country_flag = TFRNS_Source_Sahel_War
+					has_country_flag = TFRNS_Source_Syrian_CW
 				}
 			}
 		}
@@ -133,3 +134,14 @@ TFRNS_release_afg_tal_buff = {
 		TFRNS_remove_mushroom_buff_if_no_other_campaign_owns_it = yes
 	}
 }
+
+# Releases the Syrian Civil War FSA buff from the current country. The Mushroom
+# buff is only actually removed when no other campaign still claims it.
+TFRNS_release_syrian_cw_buff = {
+	if = {
+		limit = { has_country_flag = TFRNS_Source_Syrian_CW }
+		clr_country_flag = TFRNS_Source_Syrian_CW
+		TFRNS_remove_mushroom_buff_if_no_other_campaign_owns_it = yes
+	}
+}
+

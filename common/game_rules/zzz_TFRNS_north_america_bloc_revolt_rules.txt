@@ -1,0 +1,60 @@
+# TFR No Surrender - North America rules
+#
+# Joining a Global Bloc locks the reunited American government into one of the
+# two existing TFR foreign-influence decisions. All of TFR's original
+# availability gates (all cores, democratic government, no reconstruction,
+# faction leader at peace) are preserved by the decision override.
+TFRNS_Joining_a_Global_Bloc = {
+	name = "TFRNS_Joining_a_Global_Bloc"
+	group = "RULE_GROUP_North_America"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Joining_a_Global_Bloc_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Joining_a_Global_Bloc_NATO
+		text = "TFRNS_Joining_a_Global_Bloc_NATO_TXT"
+		desc = "TFRNS_Joining_a_Global_Bloc_NATO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Joining_a_Global_Bloc_PDTO
+		text = "TFRNS_Joining_a_Global_Bloc_PDTO_TXT"
+		desc = "TFRNS_Joining_a_Global_Bloc_PDTO_DESC"
+		allow_achievements = yes
+	}
+}
+
+# The Jacobin and Octoberist focuses activate APA_anarchist_uprising_mission.
+# Completing that mission fires apla.62 (revolt avoided); timing out fires
+# apla.61 (the Portland revolt). SPIRAL locks the mission out so it must time
+# out, while QUASHED forces it to complete immediately. The AI election override
+# restricts non-default games to the two focuses that actually activate it.
+# NEEDS TESTING - temporarily disabled so players cannot see or change this rule.
+# It is commented out, not deleted; re-enable it after it has been tested.
+# TFRNS_Anarchist_Revolt = {
+# 	name = "TFRNS_Anarchist_Revolt"
+# 	group = "RULE_GROUP_North_America"
+# 	icon = GFX_decision_generic_civil_war
+# 	default = {
+# 		name = DEFAULT
+# 		text = "RULE_OPTION_DEFAULT"
+# 		desc = "TFRNS_Anarchist_Revolt_DEFAULT_DESC"
+# 		allow_achievements = yes
+# 	}
+# 	option = {
+# 		name = TFRNS_Anarchist_Revolt_SPIRAL
+# 		text = "TFRNS_Anarchist_Revolt_SPIRAL_TXT"
+# 		desc = "TFRNS_Anarchist_Revolt_SPIRAL_DESC"
+# 		allow_achievements = yes
+# 	}
+# 	option = {
+# 		name = TFRNS_Anarchist_Revolt_QUASHED
+# 		text = "TFRNS_Anarchist_Revolt_QUASHED_TXT"
+# 		desc = "TFRNS_Anarchist_Revolt_QUASHED_DESC"
+# 		allow_achievements = yes
+# 	}
+# }

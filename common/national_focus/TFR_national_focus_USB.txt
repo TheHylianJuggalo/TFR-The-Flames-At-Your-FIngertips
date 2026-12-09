@@ -3045,6 +3045,13 @@ focus_tree = {
 		continue_if_invalid = yes
 		ai_will_do = {
 			base = 20
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		available = {
 		}
@@ -3095,6 +3102,13 @@ focus_tree = {
 		continue_if_invalid = yes
 		ai_will_do = {
 			base = 20
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		available = {
 		}
@@ -3137,6 +3151,13 @@ focus_tree = {
 		continue_if_invalid = yes
 		ai_will_do = {
 			base = 20
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		available = {
 		}
@@ -3202,6 +3223,13 @@ focus_tree = {
 		continue_if_invalid = yes
 		ai_will_do = {
 			base = 20
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		available = {
 		}
@@ -3732,6 +3760,13 @@ focus_tree = {
 		continue_if_invalid = yes
 		ai_will_do = {
 			base = 20
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		available = {
 			has_idea = USB_lower_corporate_influence_idea
@@ -10053,18 +10088,60 @@ focus_tree = {
 					}
 				}
 				set_country_flag = USB_rebirth_flag
+				# Caligula congress setup: all three major parties at full support,
+				# with the liberal party holding all congressional influence.
+				set_variable = {
+					var = USB_support_pro_var
+					value = 1
+				}
+				set_variable = {
+					var = USB_support_neo_var
+					value = 1
+				}
+				set_variable = {
+					var = USB_support_con_var
+					value = 1
+				}
+				set_variable = {
+					var = USB_influence_pro_var
+					value = 0
+				}
+				set_variable = {
+					var = USB_influence_neo_var
+					value = 1
+				}
+				set_variable = {
+					var = USB_influence_con_var
+					value = 0
+				}
+				set_variable = {
+					var = USB_influence_ino_var
+					value = 0
+				}
+				hidden_effect = {
+					remove_ideas = USB_lower_pro_support_idea
+					remove_ideas = USB_low_pro_support_idea
+					remove_ideas = USB_medium_pro_support_idea
+					remove_ideas = USB_high_pro_support_idea
+					remove_ideas = USB_higher_pro_support_idea
+					remove_ideas = USB_lower_neo_support_idea
+					remove_ideas = USB_low_neo_support_idea
+					remove_ideas = USB_medium_neo_support_idea
+					remove_ideas = USB_high_neo_support_idea
+					remove_ideas = USB_higher_neo_support_idea
+					remove_ideas = USB_lower_con_support_idea
+					remove_ideas = USB_low_con_support_idea
+					remove_ideas = USB_medium_con_support_idea
+					remove_ideas = USB_high_con_support_idea
+					remove_ideas = USB_higher_con_support_idea
+					add_ideas = USB_higher_pro_support_idea
+					add_ideas = USB_higher_neo_support_idea
+					add_ideas = USB_higher_con_support_idea
+				}
+				USB_congress_support_change = yes
 				remove_power_balance = {
 					id = USB_trust_bop
 				}
-			}
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = The_Biden_Resign
-						option = The_Biden_Resign_Caligula
-					}
-				}
-				activate_mission = USB_biden_health_timer_mission
 			}
 			focus_unlock = yes
 			if = {
@@ -10127,6 +10204,13 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		prerequisite = {
 			focus = USB_rebirth
@@ -10161,6 +10245,13 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		prerequisite = {
 			focus = USB_rebirth
@@ -10273,6 +10364,13 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		prerequisite = {
 			focus = USB_voices_from_above
@@ -10791,6 +10889,13 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		prerequisite = {
 			focus = USB_accept_democracys_call

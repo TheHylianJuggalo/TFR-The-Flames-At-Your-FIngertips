@@ -1,8 +1,8 @@
 spriteTypes = {
 
-### Flags 国旗  ###
+### Flags σ¢╜µùù  ###
 
-#USB 拜登
+#USB µï£τÖ╗
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_USB_Caligula_ACW"
 	texturefile = "gfx/flags/small/USB_Caligula_ACW.tga"
@@ -15,14 +15,14 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#CHI Taiwan Special Administrative Region 台湾特别行政区
+#CHI Taiwan Special Administrative Region σÅ░µ╣╛τë╣σê½Φíîµö┐σî║
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_CHI_PRC_puppet"
 	texturefile = "gfx/flags/small/CHI_PRC_puppet.tga"
 	legacy_lazy_load = no
 }
 
-#SIA 泰国人民联盟
+#SIA µ│░σ¢╜Σ║║µ░æΦüöτ¢ƒ
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_ETI_anarchist"
 	texturefile = "gfx/flags/small/ETI_anarchist.tga"
@@ -35,14 +35,14 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#泰国军政府
+#µ│░σ¢╜σå¢µö┐σ║£
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_SIA_military_junta"
 	texturefile = "gfx/flags/small/SIA_military_junta.tga"
 	legacy_lazy_load = no
 }
 
-#BRU 北大年
+#BRU σîùσñºσ╣┤
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_BRU_jihadi"
 	texturefile = "gfx/flags/small/BRU_jihadi.tga"
@@ -55,47 +55,47 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#JAH 沙特征服军
+#JAH µ▓Öτë╣σ╛üµ£ìσå¢
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_JAH"
 	texturefile = "gfx/flags/small/JAH.tga"
 	legacy_lazy_load = no
 }
 
-#BUK 萨达姆回来了
+#BUK ΦÉ¿Φ╛╛σºåσ¢₧µ¥ÑΣ║å
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_BUK_iraq"
 	texturefile = "gfx/flags/small/BUK_iraq.tga"
 	legacy_lazy_load = no
 }
-#HTS Islamic Republic of Syria 叙利亚伊斯兰共和国
+#HTS Islamic Republic of Syria σÅÖσê⌐Σ║ÜΣ╝èµû»σà░σà▒σÆîσ¢╜
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_HTS_unified_moderate"
 	texturefile = "gfx/flags/small/HTS_unified_moderate.tga"
 	legacy_lazy_load = no
 }
-#Islamic Emirate of Syria 叙利亚伊斯兰酋长国
+#Islamic Emirate of Syria σÅÖσê⌐Σ║ÜΣ╝èµû»σà░ΘàïΘò┐σ¢╜
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_HTS_unified_jihadist"
 	texturefile = "gfx/flags/small/HTS_unified_jihadist.tga"
 	legacy_lazy_load = no
 }
 
-#IRQ 伊朗占领伊拉克
+#IRQ Σ╝èµ£ùσìáΘóåΣ╝èµïëσàï
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_IRQ_Iran_Occupation"
 	texturefile = "gfx/flags/small/IRQ_Iran_Occupation.tga"
 	legacy_lazy_load = no
 }
 
-#FRA 法国
-spriteType = {#French Revolutionary Republic 法兰西革命共和国
+#FRA µ│òσ¢╜
+spriteType = {#French Revolutionary Republic µ│òσà░ΦÑ┐Θ¥⌐σæ╜σà▒σÆîσ¢╜
 	name = "GFX_TFR_game_rule_flag_FRA_Revolutionary_French_State"
 	texturefile = "gfx/flags/small/FRA_Revolutionary_French_State.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#French Anarchist Collective 法兰西无政府主义集体
+spriteType = {#French Anarchist Collective µ│òσà░ΦÑ┐µùáµö┐σ║£Σ╕╗Σ╣ëΘ¢åΣ╜ô
 	name = "GFX_TFR_game_rule_flag_FPR_Anarchist_State"
 	texturefile = "gfx/flags/small/FPR_Anarchist_State.tga"
 	legacy_lazy_load = no
@@ -113,80 +113,80 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-spriteType = {#French Republic 法兰西共和国
+spriteType = {#French Republic µ│òσà░ΦÑ┐σà▒σÆîσ¢╜
 	name = "GFX_TFR_game_rule_flag_FAF_French_Republic"
 	texturefile = "gfx/flags/small/FAF_French_Republic.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#Kingdom of France 法兰西王国
+spriteType = {#Kingdom of France µ│òσà░ΦÑ┐τÄïσ¢╜
 	name = "GFX_TFR_game_rule_flag_FAF_Franco_Iberian_Kingdom"
 	texturefile = "gfx/flags/small/FAF_Franco_Iberian_Kingdom.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#French Social Republic 法兰西社会共和国
+spriteType = {#French Social Republic µ│òσà░ΦÑ┐τñ╛Σ╝Üσà▒σÆîσ¢╜
 	name = "GFX_TFR_game_rule_flag_FAF_French_Social_Republic"
 	texturefile = "gfx/flags/small/FAF_French_Social_Republic.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#Latin Empire 拉丁帝国
+spriteType = {#Latin Empire µïëΣ╕üσ╕¥σ¢╜
 	name = "GFX_TFR_game_rule_flag_FRA_Latin_Empire"
 	texturefile = "gfx/flags/small/FRA_Latin_Empire.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#French State 法兰西国
+spriteType = {#French State µ│òσà░ΦÑ┐σ¢╜
 	name = "GFX_TFR_game_rule_flag_FRA_French_State"
 	texturefile = "gfx/flags/small/FRA_French_State.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#Frankish National State 法兰克民族国
+spriteType = {#Frankish National State µ│òσà░σàïµ░æµùÅσ¢╜
 	name = "GFX_TFR_game_rule_flag_FRA_Frankish_State"
 	texturefile = "gfx/flags/small/FRA_Frankish_State.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#French Directorate 法兰西理事会
+spriteType = {#French Directorate µ│òσà░ΦÑ┐τÉåΣ║ïΣ╝Ü
 	name = "GFX_TFR_game_rule_flag_FAF_Kingdom_of_the_French_bonaparte"
 	texturefile = "gfx/flags/small/FAF_Kingdom_of_the_French_bonaparte.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#French Empire 法兰西帝国
+spriteType = {#French Empire µ│òσà░ΦÑ┐σ╕¥σ¢╜
 	name = "GFX_TFR_game_rule_flag_FRA_Latin_Empire_bonaparte"
 	texturefile = "gfx/flags/small/FRA_Latin_Empire_bonaparte.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#European Hegemony 欧洲霸权
+spriteType = {#European Hegemony µ¼ºµ┤▓Θ£╕µ¥â
 	name = "GFX_TFR_game_rule_flag_FRA_EVROPE"
 	texturefile = "gfx/flags/small/FRA_EVROPE.tga"
 	legacy_lazy_load = no
 }
 
-#SOV 俄罗斯
-spriteType = {#苏俄联邦
+#SOV Σ┐äτ╜ùµû»
+spriteType = {#ΦïÅΣ┐äΦüöΘéª
 	name = "GFX_TFR_game_rule_flag_SOV_rsfsr"
 	texturefile = "gfx/flags/small/SOV_rsfsr.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#苏联
+spriteType = {#ΦïÅΦüö
 	name = "GFX_TFR_game_rule_flag_USSR_SOV_communist"
 	texturefile = "gfx/flags/small/USSR_SOV_communist.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#Russian State 俄罗斯国 杜金初始状态
+spriteType = {#Russian State Σ┐äτ╜ùµû»σ¢╜ µ¥£Θçæσê¥σºïτè╢µÇü
 	name = "GFX_TFR_game_rule_flag_SOV_RussianState"
 	texturefile = "gfx/flags/small/SOV_RussianState.tga"
 	legacy_lazy_load = no
 }
 
-spriteType = {#Navalny 纳瓦利内
+spriteType = {#Navalny τ║│τôªσê⌐σåà
 	name = "GFX_TFR_game_rule_flag_SOV_navalny"
 	texturefile = "gfx/flags/small/SOV_navalny.tga"
 	legacy_lazy_load = no
@@ -240,7 +240,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CAC 卡斯卡迪亚
+#CAC σìíµû»σìíΦ┐¬Σ║Ü
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_CAC_fascist"
 	texturefile = "gfx/flags/small/CAC_fascist.tga"
@@ -259,7 +259,7 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#APA 美国人民解放军
+#APA τ╛Äσ¢╜Σ║║µ░æΦºúµö╛σå¢
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_APA_reunified_libertarian_socialist"
 	texturefile = "gfx/flags/small/APA_reunified_libertarian_socialist.tga"
@@ -302,14 +302,14 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#BLR 白俄罗斯
+#BLR τÖ╜Σ┐äτ╜ùµû»
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_BLR_social_democrat"
 	texturefile = "gfx/flags/small/BLR_social_democrat.tga"
 	legacy_lazy_load = no
 }
 
-#CAR 中非瓦格纳
+#CAR Σ╕¡Θ¥₧τôªµá╝τ║│
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_CAR_Wagner"
 	texturefile = "gfx/flags/small/CAR_Wagner.tga"
@@ -322,21 +322,21 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#主与耶稣基督的天国
+#Σ╕╗Σ╕ÄΦÇ╢τ¿úσƒ║τ¥úτÜäσñ⌐σ¢╜
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_CAR_koney"
 	texturefile = "gfx/flags/small/CAR_koney.tga"
 	legacy_lazy_load = no
 }
 
-#SAF 南非
+#SAF σìùΘ¥₧
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_SAF_nationalist"
 	texturefile = "gfx/flags/small/SAF_nationalist.tga"
 	legacy_lazy_load = no
 }
 
-#ITA 意大利
+#ITA µäÅσñºσê⌐
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_ITA_Kingdom_of_Italy"
 	texturefile = "gfx/flags/small/ITA_Kingdom_of_Italy.tga"
@@ -409,7 +409,7 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#CEN 中美洲
+#CEN Σ╕¡τ╛Äµ┤▓
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_CEN_communist"
 	texturefile = "gfx/flags/small/CEN_communist.tga"
@@ -422,7 +422,7 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#GER 德国
+#GER σ╛╖σ¢╜
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_GER_fascist"
 	texturefile = "gfx/flags/small/GER_fascist.tga"
@@ -459,21 +459,21 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#PAK 巴基斯坦
+#PAK σ╖┤σƒ║µû»σ¥ª
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_PAK_nationalist"
 	texturefile = "gfx/flags/small/PAK_nationalist.tga"
 	legacy_lazy_load = no
 }
 
-#AST 澳大利亚
+#AST µ╛│σñºσê⌐Σ║Ü
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_AST_patriot"
 	texturefile = "gfx/flags/small/AST_patriot.tga"
 	legacy_lazy_load = no
 }
 
-#PRC 中国
+#PRC Σ╕¡σ¢╜
 spriteType = {
 	name = "GFX_TFR_game_rule_flag_PRC_nick_land_cosmetic"
 	texturefile = "gfx/flags/small/PRC_nick_land_cosmetic.tga"
@@ -522,9 +522,9 @@ spriteType = {
 
 
 
-### Leader 国家领导人 ###
+### Leader σ¢╜σ«╢Θóåσ»╝Σ║║ ###
 
-#PRC 中国
+#PRC Σ╕¡σ¢╜
 spriteType = {
     name = "GFX_Wang_Yi"
     texturefile = "gfx/leaders/PRC/Wang_Yi.png"
@@ -700,7 +700,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#PRK 朝鲜
+#PRK µ£¥Θ▓£
 spriteType = {
     name = "GFX_PRK_kim_jong_un"
     texturefile = "gfx/leaders/PRK/PRK_kim_jong_un.png"
@@ -713,7 +713,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SIA 泰国
+#SIA µ│░σ¢╜
 spriteType = {
 	name = "GFX_SIA_yingluck_shinawatra"
 	texturefile = "gfx/leaders/SIA/SIA_yingluck_shinawatra.png"
@@ -762,14 +762,14 @@ spriteType = {
 	legacy_lazy_load = no
 }
 
-#BRU 北大年
+#BRU σîùσñºσ╣┤
 spriteType = {
 	name = "GFX_BRU_anas_abdulrahman"
 	texturefile = "gfx/leaders/BRU/BRU_anas_abdulrahman.png"
 	legacy_lazy_load = no
 }
 
-#MON 蒙古
+#MON ΦÆÖσÅñ
 spriteType = {
     name = "GFX_MON_Ukhnaagiin_Khurelsukh"
     texturefile = "gfx/leaders/MON/MON_Ukhnaagiin_Khurelsukh.png"
@@ -788,7 +788,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#KOR 韩国
+#KOR Θƒ⌐σ¢╜
 spriteType = {
     name = "GFX_KOR_yoon_seok_youl"
     texturefile = "gfx/leaders/KOR/KOR_yoon_seok_youl.png"
@@ -801,7 +801,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CHI 台湾
+#CHI σÅ░µ╣╛
 spriteType = {
     name = "GFX_CHI_han_kuo_yu"
     texturefile = "gfx/leaders/CHI/CHI_han_kuo_yu.png"
@@ -868,7 +868,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#PHI 菲律宾
+#PHI ΦÅ▓σ╛ïσ«╛
 spriteType = {
     name = "GFX_Bongbong_Marcos"
     texturefile = "gfx/leaders/PHI/Bongbong_Marcos.png"
@@ -887,7 +887,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#KAZ 哈萨克斯坦
+#KAZ σôêΦÉ¿σàïµû»σ¥ª
 spriteType = {
     name = "GFX_KAZ_kassym_jomart_tokayev"
     texturefile = "gfx/leaders/KAZ/KAZ_kassym_jomart_tokayev.png"
@@ -912,7 +912,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#HTS 沙姆解放组织
+#HTS µ▓ÖσºåΦºúµö╛τ╗äτ╗ç
 spriteType = {
     name = "GFX_Abu_Mohammad_al_Julani"
     texturefile = "gfx/leaders/HTS/Abu Mohammad al-Julani.png"
@@ -931,56 +931,56 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#ZAP 萨帕塔
+#ZAP ΦÉ¿σ╕òσíö
 spriteType = {
     name = "GFX_Subcomandante_Marcos"
     texturefile = "gfx/leaders/ZAP/Subcomandante Marcos.png"
     legacy_lazy_load = no
 }
 
-#MEX 墨西哥合众国
+#MEX σó¿ΦÑ┐σôÑσÉêΣ╝ùσ¢╜
 spriteType = {
     name = "GFX_Andres_Manuel_Lipez_Obrador"
-    texturefile = "gfx/leaders/MEX/Andrés Manuel López Obrador.png"
+    texturefile = "gfx/leaders/MEX/Andr├⌐s Manuel L├│pez Obrador.png"
     legacy_lazy_load = no
 }
 
-#CAS 新大卡萨斯
+#CAS µû░σñºσìíΦÉ¿µû»
 spriteType = {
     name = "GFX_Ulisses_Soares"
     texturefile = "gfx/leaders/CAS/Ulisses Soares.dds"
     legacy_lazy_load = no
 }
 
-#SIN 锡那罗亚卡特尔
+#SIN ΘöíΘéúτ╜ùΣ║Üσìíτë╣σ░ö
 spriteType = {
     name = "GFX_Ovidio_Guzman_Lopez"
-    texturefile = "gfx/leaders/SIN/Ovidio Guzmán López.png"
+    texturefile = "gfx/leaders/SIN/Ovidio Guzm├ín L├│pez.png"
     legacy_lazy_load = no
 }
 
-#CDJ 哈利斯科新时代卡特尔
+#CDJ σôêσê⌐µû»τºæµû░µù╢Σ╗úσìíτë╣σ░ö
 spriteType = {
     name = "GFX_Nemesio_Oseguera_Cervantes"
     texturefile = "gfx/leaders/CDJ/Nemesio Oseguera Cervantes.png"
     legacy_lazy_load = no
 }
 
-#LFM 抵抗运动
+#LFM µè╡µèùΦ┐Éσè¿
 spriteType = {
     name = "GFX_Servando_Gomez_Martinez"
     texturefile = "gfx/leaders/LFM/Servando Gomez Martinez.png"
     legacy_lazy_load = no
 }
 
-#GUC 海湾卡特尔
+#GUC µ╡╖µ╣╛σìíτë╣σ░ö
 spriteType = {
     name = "GFX_Luis_Alberto_Flores_Blanco"
     texturefile = "gfx/leaders/GUC/Luis Alberto Flores Blanco.png"
     legacy_lazy_load = no
 }
 
-#ARG 阿根廷
+#ARG Θÿ┐µá╣σ╗╖
 spriteType = {
     name = "GFX_Javier_Milei"
     texturefile = "gfx/leaders/ARG/Javier_Milei.png"
@@ -999,7 +999,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#PRU 秘鲁
+#PRU τºÿΘ▓ü
 spriteType = {
     name = "GFX_PRU_keiko_fujimori"
     texturefile = "gfx/leaders/PRU/PRU_keiko_fujimori.png"
@@ -1024,7 +1024,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CAC 卡斯卡迪亚
+#CAC σìíµû»σìíΦ┐¬Σ║Ü
 spriteType = {
     name = "GFX_CAC_provisional_government"
     texturefile = "gfx/leaders/CAC/CAC_provisional_government.png"
@@ -1055,7 +1055,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#APA 美国人民解放军 美人解
+#APA τ╛Äσ¢╜Σ║║µ░æΦºúµö╛σå¢ τ╛ÄΣ║║Φºú
 spriteType = {
     name = "GFX_APA_michael_prysner"
     texturefile = "gfx/leaders/APA/generals/APA_michael_prysner.png"
@@ -1086,7 +1086,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SOV 俄罗斯
+#SOV Σ┐äτ╜ùµû»
 spriteType = {
     name = "GFX_Alexei_Navalny"
     texturefile = "gfx/leaders/SOV/Alexei_Navalny.png"
@@ -1327,7 +1327,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#ATW 核武之师
+#ATW µá╕µ¡ªΣ╣ïσ╕ê
 spriteType = {
     name = "GFX_ATW_joshua_sutter"
     texturefile = "gfx/leaders/ATW/ATW_joshua_sutter.png"
@@ -1352,7 +1352,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#UKR 乌克兰
+#UKR Σ╣îσàïσà░
 spriteType = {
     name = "GFX_Volodymyr_Zelensky"
     texturefile = "gfx/leaders/UKR/Volodymyr Zelensky.png"
@@ -1365,7 +1365,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#MOL 摩尔多瓦
+#MOL µæ⌐σ░öσñÜτôª
 spriteType = {
     name = "GFX_Igor_Dodon"
     texturefile = "gfx/leaders/MOL/Igor_Dodon.dds"
@@ -1378,7 +1378,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#BLR 白俄罗斯
+#BLR τÖ╜Σ┐äτ╜ùµû»
 spriteType = {
     name = "GFX_Alexander_Lukashenko_military"
     texturefile = "gfx/leaders/BLR/Alexander_Lukashenko_military.png"
@@ -1391,7 +1391,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#FRA 法国
+#FRA µ│òσ¢╜
 spriteType = {
     name = "GFX_FRA_melenchon"
     texturefile = "gfx/leaders/FRA/FRA_melenchon.png"
@@ -1578,7 +1578,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SER 塞尔维亚
+#SER σí₧σ░öτ╗┤Σ║Ü
 spriteType = {
     name = "GFX_Aleksandar_Vulin"
     texturefile = "gfx/leaders/SER/Aleksandar_Vulin.png"
@@ -1609,7 +1609,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CRO 克罗地亚
+#CRO σàïτ╜ùσ£░Σ║Ü
 spriteType = {
     name = "GFX_CRO_zoran_milanovic"
     texturefile = "gfx/leaders/CRO/CRO_zoran_milanovic.png"
@@ -1628,21 +1628,21 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SOM 索马里
+#SOM τ┤óΘ⌐¼Θçî
 spriteType = {
     name = "GFX_SOM_mohamed_abdullahi_mohamed"
     texturefile = "gfx/leaders/SOM/SOM_mohamed_abdullahi_mohamed.png"
     legacy_lazy_load = no
 }
 
-#SHB 青年党
+#SHB Θ¥Æσ╣┤σàÜ
 spriteType = {
     name = "GFX_Ahmad_Umar"
     texturefile = "gfx/leaders/SHB/Ahmad Umar.png"
     legacy_lazy_load = no
 }
 
-#CAR 中非共和国
+#CAR Σ╕¡Θ¥₧σà▒σÆîσ¢╜
 spriteType = {
     name = "GFX_CAR_Gleb"
     texturefile = "gfx/leaders/CAR/CAR_Gleb.png"
@@ -1655,7 +1655,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CPC 争取变革爱国者联盟
+#CPC Σ║ëσÅûσÅÿΘ¥⌐τê▒σ¢╜ΦÇàΦüöτ¢ƒ
 spriteType = {
     name = "GFX_CPC_Francois_Bozize"
     texturefile = "gfx/leaders/CAR/CPC_Francois_Bozize.png"
@@ -1668,7 +1668,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#COG 刚果
+#COG σêÜµ₧£
 spriteType = {
     name = "GFX_COG_felix_tshisekedi"
     texturefile = "gfx/leaders/COG/COG_felix_tshisekedi.png"
@@ -1717,7 +1717,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SAF 南非
+#SAF σìùΘ¥₧
 spriteType = {
     name = "GFX_SAF_cyril_ramaphosa"
     texturefile = "gfx/leaders/SAF/SAF_cyril_ramaphosa.png"
@@ -1738,7 +1738,7 @@ spriteType = {
 
 spriteType = {
     name = "GFX_SAF_Steyn_von_Ronge"
-    texturefile = "gfx/leaders/SAF/SAF_Steyn_von_Rönge.png"
+    texturefile = "gfx/leaders/SAF/SAF_Steyn_von_R├╢nge.png"
     legacy_lazy_load = no
 }
 
@@ -1748,7 +1748,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SEN 塞内加尔
+#SEN σí₧σåàσèáσ░ö
 spriteType = {
     name = "GFX_Bassirou_Diomaye_Faye"
     texturefile = "gfx/leaders/NGA/Bassirou_Diomaye_Faye.png"
@@ -1761,7 +1761,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#GNB 几内亚比绍
+#GNB σçáσåàΣ║Üµ»öτ╗ì
 spriteType = {
     name = "GFX_Domingos_Simoes_Pereira"
     texturefile = "gfx/leaders/NGA/Domingos_Simoes_Pereira.png"
@@ -1774,28 +1774,28 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#AQI 西非省
+#AQI ΦÑ┐Θ¥₧τ£ü
 spriteType = {
     name = "GFX_Abu_Musab_al_Barnawi"
     texturefile = "gfx/leaders/NGA/Abu_Musab_al_Barnawi.png"
     legacy_lazy_load = no
 }
 
-#IAI 萨赫勒省
+#IAI ΦÉ¿Φ╡½σïÆτ£ü
 spriteType = {
     name = "GFX_Adnan_Abu_Walid_al_Sahrawi"
     texturefile = "gfx/leaders/NGA/Adnan_Abu_Walid_al_Sahrawi.png"
     legacy_lazy_load = no
 }
 
-#MLT 阿扎瓦德协调运动
+#MLT Θÿ┐µëÄτôªσ╛╖σìÅΦ░âΦ┐Éσè¿
 spriteType = {
     name = "GFX_Bilal_Ag_Acherif"
     texturefile = "gfx/leaders/MLT/Bilal Ag Acherif.png"
     legacy_lazy_load = no
 }
 
-#SUD 苏丹
+#SUD ΦïÅΣ╕╣
 spriteType = {
     name = "GFX_Abdel_Fattah_al_Burhan"
     texturefile = "gfx/leaders/SUD/Abdel_Fattah_al-Burhan.png"
@@ -1808,7 +1808,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#LBA 利比亚
+#LBA σê⌐µ»öΣ║Ü
 spriteType = {
     name = "GFX_Fayez_Al_Sarraj"
     texturefile = "gfx/leaders/LBA/Fayez_Al-Sarraj.png"
@@ -1821,7 +1821,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CHL 智利
+#CHL µÖ║σê⌐
 spriteType = {
     name = "GFX_CHL_gabriel_boric"
     texturefile = "gfx/leaders/CHL/CHL_gabriel_boric.png"
@@ -1834,7 +1834,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#BRA 巴西
+#BRA σ╖┤ΦÑ┐
 spriteType = {
     name = "GFX_BRA_Lula_da_Silva"
     texturefile = "gfx/leaders/BRA/BRA_Lula_da_Silva.png"
@@ -1847,7 +1847,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SUR 苏里南
+#SUR ΦïÅΘçîσìù
 spriteType = {
     name = "GFX_SUR_chan_santokhi"
     texturefile = "gfx/leaders/SUR/SUR_chan_santokhi.png"
@@ -1860,7 +1860,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#GYA 圭亚那
+#GYA σ£¡Σ║ÜΘéú
 spriteType = {
     name = "GFX_GYA_david_granger"
     texturefile = "gfx/leaders/GYA/GYA_david_granger.png"
@@ -1873,7 +1873,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#COL 哥伦比亚
+#COL σôÑΣ╝ªµ»öΣ║Ü
 spriteType = {
     name = "GFX_COL_Juan_Barragan"
     texturefile = "gfx/leaders/COL/COL_Juan_Barragan.png"
@@ -1898,7 +1898,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#USA 美国
+#USA τ╛Äσ¢╜
 spriteType = {
     name = "GFX_USA_joe_biden"
     texturefile = "gfx/leaders/USA/USA_joe_biden.png"
@@ -1917,7 +1917,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#SAU 沙特
+#SAU µ▓Öτë╣
 spriteType = {
     name = "GFX_Mohammed_bin_Salman"
     texturefile = "gfx/leaders/SAU/Mohammed bin Salman.png"
@@ -1948,21 +1948,21 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#ROJ 罗贾瓦
+#ROJ τ╜ùΦ┤╛τôª
 spriteType = {
     name = "GFX_Mansur_Selum"
     texturefile = "gfx/leaders/ROJ/Mansur_Selum.png"
     legacy_lazy_load = no
 }
 
-#SYR 叙利亚
+#SYR σÅÖσê⌐Σ║Ü
 spriteType = {
     name = "GFX_Bashar_Al_Assad_political"
     texturefile = "gfx/leaders/SYR/Bashar_Al_Assad_political.png"
     legacy_lazy_load = no
 }
 
-#IRQ 伊拉克
+#IRQ Σ╝èµïëσàï
 spriteType = {
     name = "GFX_Abdul_Rashid"
     texturefile = "gfx/leaders/IRQ/Abdul Rashid.png"
@@ -1999,7 +1999,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#YEM 也门
+#YEM Σ╣ƒΘù¿
 spriteType = {
     name = "GFX_YEM_abdrabbuh_mansur_hadi"
     texturefile = "gfx/leaders/YEM/YEM_abdrabbuh_mansur_hadi.png"
@@ -2018,7 +2018,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#KYR 吉尔吉斯坦
+#KYR σÉëσ░öσÉëµû»σ¥ª
 spriteType = {
     name = "GFX_Sadyr_Japarov"
     texturefile = "gfx/leaders/KYR/Sadyr Japarov.png"
@@ -2031,14 +2031,14 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#TDF 提格雷防卫军
+#TDF µÅÉµá╝Θ¢╖Θÿ▓σì½σå¢
 spriteType = {
     name = "GFX_Debretsion_Gebremichael"
     texturefile = "gfx/leaders/TDF/Debretsion Gebremichael.png"
     legacy_lazy_load = no
 }
 
-#ITA 意大利
+#ITA µäÅσñºσê⌐
 spriteType = {
     name = "GFX_Aimone"
     texturefile = "gfx/leaders/ITA/Aimone.png"
@@ -2184,7 +2184,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CEN ELS NIC 中美洲
+#CEN ELS NIC Σ╕¡τ╛Äµ┤▓
 spriteType = {
     name = "GFX_NIC_Daniel_Ortega_Bolivar"
     texturefile = "gfx/leaders/NIC/NIC_Daniel_Ortega_Bolivar.png"
@@ -2197,7 +2197,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#GER 德国
+#GER σ╛╖σ¢╜
 spriteType = {
     name = "GFX_Frank_Franz"
     texturefile = "gfx/leaders/GER/Frank_Franz.png"
@@ -2224,7 +2224,7 @@ spriteType = {
 
 spriteType = {
     name = "GFX_Radelsfuhrer"
-    texturefile = "gfx/leaders/GER/Rädelsführer.dds"
+    texturefile = "gfx/leaders/GER/R├ñdelsf├╝hrer.dds"
     legacy_lazy_load = no
 }
 
@@ -2242,7 +2242,7 @@ spriteType = {
 
 spriteType = {
     name = "GFX_GER_Radelsfuhrer_unmasked"
-    texturefile = "gfx/leaders/GER/GER_rädelsführer_unmasked.png"
+    texturefile = "gfx/leaders/GER/GER_r├ñdelsf├╝hrer_unmasked.png"
     legacy_lazy_load = no
 }
 
@@ -2276,14 +2276,14 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#PAK 巴基斯坦
+#PAK σ╖┤σƒ║µû»σ¥ª
 spriteType = {
     name = "GFX_PAK_Aurangzaib_Farooqi"
     texturefile = "gfx/leaders/PAK/PAK_Aurangzaib_Farooqi.png"
     legacy_lazy_load = no
 }
 
-#AST 澳大利亚
+#AST µ╛│σñºσê⌐Σ║Ü
 spriteType = {
     name = "GFX_Scott_Morrison"
     texturefile = "gfx/leaders/AST/Scott_Morrison.png"
@@ -2314,7 +2314,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#NZL 新西兰
+#NZL µû░ΦÑ┐σà░
 spriteType = {
     name = "GFX_Christopher_Luxon"
     texturefile = "gfx/leaders/NZL/Christopher_Luxon.png"
@@ -2339,7 +2339,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#TUR 土耳其
+#TUR σ£ƒΦÇ│σà╢
 spriteType = {
     name = "GFX_Kemal_Kilicdaroglu"
     texturefile = "gfx/leaders/TUR/Kemal_Kilicdaroglu.png"
@@ -2352,7 +2352,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#VIN 越南
+#VIN Φ╢èσìù
 spriteType = {
     name = "GFX_VIN_to_lam"
     texturefile = "gfx/leaders/VIN/VIN_to_lam.png"
@@ -2365,7 +2365,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#USB 拜登
+#USB µï£τÖ╗
 spriteType = {
     name = "GFX_USB_joe_biden"
     texturefile = "gfx/leaders/USB/USA_joe_biden.png"
@@ -2540,7 +2540,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#NSM 民社运动
+#NSM µ░æτñ╛Φ┐Éσè¿
 spriteType = {
     name = "GFX_NSM_burt_colucci"
     texturefile = "gfx/leaders/NSM/NSM_burt_colucci.png"
@@ -2553,7 +2553,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#PTF 爱国者阵线
+#PTF τê▒σ¢╜ΦÇàΘÿ╡τ║┐
 spriteType = {
     name = "GFX_PTF_thomas_rousseau_revolution"
     texturefile = "gfx/leaders/PTF/PTF_thomas_rousseau_revolution.png"
@@ -2596,7 +2596,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#PLD 波兰
+#PLD µ│óσà░
 spriteType = {
     name = "GFX_Andrzej_Duda"
     texturefile = "gfx/leaders/PLD/Andrzej_Duda.png"
@@ -2615,7 +2615,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#CAN 加拿大
+#CAN σèáµï┐σñº
 spriteType = {
     name = "GFX_CAN_julie_payette"
     texturefile = "gfx/leaders/CAN/CAN_julie_payette.png"
@@ -2634,7 +2634,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#IRE 爱尔兰
+#IRE τê▒σ░öσà░
 spriteType = {
     name = "GFX_Micheal_Higgens"
     texturefile = "gfx/leaders/IRE/Micheal_Higgens.png"
@@ -2659,7 +2659,7 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#ZAM 赞比亚
+#ZAM Φ╡₧µ»öΣ║Ü
 spriteType = {
     name = "GFX_ZAM_edgar_lungu"
     texturefile = "gfx/leaders/ZAm/ZAM_edgar_lungu.png"
@@ -2672,15 +2672,83 @@ spriteType = {
     legacy_lazy_load = no
 }
 
-#Fadian 发癫
+#Fadian σÅæτÖ½
 spriteType = {
     name = "GFX_Gao_Songdeng"
     texturefile = "gfx/event_pictures/KOR/KOR_april_fools_1.png"
     legacy_lazy_load = no
 }
 
+<<<<<<< Updated upstream
+#AFG 阿富汗
+=======
+#AFG Θÿ┐σ»îµ▒ù
+>>>>>>> Stashed changes
+spriteType = {
+    name = "GFX_AFG_Ashraf_Ghani_political"
+    texturefile = "gfx/Leaders/AFG/Ashraf Ghani.png"
+    legacy_lazy_load = no
+}
+<<<<<<< Updated upstream
 
+#TAL 塔利班
+spriteType = {
+    name = "GFX_TAL_Hibatullah_Akhundzada_political"
+    texturefile = "gfx/Leaders/TAL/Hibatullah Akhundzada.png"
+    legacy_lazy_load = no
+}
 
+=======
+>>>>>>> Stashed changes
 
+#TAL σíöσê⌐τÅ¡
+spriteType = {
+    name = "GFX_TAL_Hibatullah_Akhundzada_political"
+    texturefile = "gfx/Leaders/TAL/Hibatullah Akhundzada.png"
+    legacy_lazy_load = no
+}
+
+#new ones
+spriteType = {
+    name = "GFX_Elly_Schlein"
+    texturefile = "gfx/leaders/ITA/Elly Schlein.png"
+    legacy_lazy_load = no
+}
+
+spriteType = {
+    name = "GFX_Giorgia_Meloni"
+    texturefile = "gfx/leaders/ITA/Giorgia Meloni.png"
+    legacy_lazy_load = no
+}
+spriteType = {
+    name = "GFX_Walter_Baier"
+    texturefile = "gfx/leaders/BRS/Walter_Baier.dds"
+    legacy_lazy_load = no
+}
+spriteType = {
+    name = "GFX_Nicolas_Schmit"
+    texturefile = "gfx/leaders/BRS/Nicolas_Schmit.dds"
+    legacy_lazy_load = no
+}
+spriteType = {
+    name = "GFX_Bas_Eickhout"
+    texturefile = "gfx/leaders/BRS/Bas_Eickhout.dds"
+    legacy_lazy_load = no
+}
+spriteType = {
+    name = "GFX_Sandro_Gozi"
+    texturefile = "gfx/leaders/BRS/Sandro_Gozi.dds"
+    legacy_lazy_load = no
+}
+spriteType = {
+    name = "GFX_Ursula_Von_Der_Leyen"
+    texturefile = "gfx/leaders/BRS/Ursula_Leyen.dds"
+    legacy_lazy_load = no
+}
+spriteType = {
+    name = "GFX_Mateusz_Morawiecki"
+    texturefile = "gfx/leaders/BRS/Mateusz_Morawiecki.dds"
+    legacy_lazy_load = no
+}
 
 }

@@ -1,0 +1,28 @@
+# Reimplements TFR's Riyadh Disaster branch with Riyadh as the actual target.
+# Called from on_state_control_changed, with ROOT = new controller of state 1126.
+TFRNS_riyadh_disaster_detonate = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = TFRNS_Riyadh_Disaster_fired }
+		}
+		set_global_flag = TFRNS_Riyadh_Disaster_fired
+		set_global_flag = JAH_nuke
+		GER = {
+			country_event = {
+				id = germany.95
+				days = 10
+			}
+		}
+		news_event = {
+			id = news.275
+		}
+		every_country = {
+			goto_province = 13790
+		}
+		launch_nuke = {
+			province = 13790
+			use_nuke = no
+		}
+		sound_effect = siren_sound_effect
+	}
+}

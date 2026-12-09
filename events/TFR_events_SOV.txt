@@ -797,6 +797,16 @@ country_event = {
 
     option = {
         name = russia.40.a
+        ai_chance = {
+            base = 100
+            modifier = {
+                factor = 1000
+                has_game_rule = {
+                    rule = BLR_20_election
+                    option = BLR_20_election_3
+                }
+            }
+        }
         army_experience = 10
         puppet = BLR
         hidden_effect = {
@@ -837,6 +847,16 @@ country_event = {
 
     option = {
         name = russia.40.b
+        ai_chance = {
+            base = 100
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = BLR_20_election
+                    option = BLR_20_election_3
+                }
+            }
+        }
     }
 }
 country_event = {
@@ -2335,6 +2355,20 @@ country_event = {
                 add = 60
                 has_country_flag = SOV_second_attempt_flag
             }
+            modifier = {
+                add = 100
+                has_game_rule = {
+                    rule = TFRNS_Getting_the_Gang_Back_Together
+                    option = TFRNS_Getting_the_Gang_Back_Together_YES
+                }
+            }
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_Getting_the_Gang_Back_Together
+                    option = TFRNS_Getting_the_Gang_Back_Together_NO
+                }
+            }
         }
     }
 
@@ -2397,6 +2431,26 @@ country_event = {
                     NOT = {
                         has_government = social_democrat
                     }
+                    NOT = {
+                        has_game_rule = {
+                            rule = TFRNS_Getting_the_Gang_Back_Together
+                            option = TFRNS_Getting_the_Gang_Back_Together_NO
+                        }
+                    }
+                }
+            }
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_Getting_the_Gang_Back_Together
+                    option = TFRNS_Getting_the_Gang_Back_Together_YES
+                }
+            }
+            modifier = {
+                add = 100
+                has_game_rule = {
+                    rule = TFRNS_Getting_the_Gang_Back_Together
+                    option = TFRNS_Getting_the_Gang_Back_Together_NO
                 }
             }
         }
@@ -8232,6 +8286,16 @@ country_event = {
 
     option = {
         name = russia.182.a
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_SOV_Putin_Health
+                    option = TFRNS_SOV_Putin_Health_STAY_STRONG
+                }
+            }
+        }
         hidden_effect = {
             set_country_flag = SOV_putin_resigns_flag
             retire_character = SOV_nicholas_romanov
@@ -8264,6 +8328,16 @@ country_event = {
     }
     option = {
         name = russia.182.b
+        ai_chance = {
+            factor = 10
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_SOV_Putin_Health
+                    option = TFRNS_SOV_Putin_Health_PASS_TORCH
+                }
+            }
+        }
         trigger = {
             NOT = { has_country_flag = SOV_assassination_attempt_happened_flag }
         }
@@ -19203,6 +19277,18 @@ country_event = {
 
     option = { #Medvedev stays
         name = russia.414.a
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Medvedev_Successor
+                    option = Lukashenko_Successor
+                    option = Surkov
+                    option = Nadezhdin
+                }
+            }
+        }
         add_political_power = 100
         set_country_flag = SOV_medvedev_stays_flag
         set_country_flag = SOV_ur_economy_enabled
@@ -19219,6 +19305,16 @@ country_event = {
         trigger = {
             has_completed_focus = SOV_send_military_equipment
             has_completed_focus = SOV_nationalize_oligarch_industries
+        }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Medvedev_Successor
+                    option = Medvedev_Stays
+                }
+            }
         }
         add_political_power = -50
         set_country_flag = SOV_medvedev_lukashenko_successor_flag
@@ -19264,6 +19360,16 @@ country_event = {
             has_completed_focus = SOV_deals_with_oligarchs
             has_completed_focus = SOV_send_humanitarian_aid
         }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Medvedev_Successor
+                    option = Medvedev_Stays
+                }
+            }
+        }
         add_political_power = -100
         set_country_flag = SOV_medvedev_surkov_successor_flag
         set_country_flag = SOV_ur_economy_enabled
@@ -19295,6 +19401,16 @@ country_event = {
             has_idea = SOV_Nadezhdin
             has_completed_focus = SOV_loosen_media_restrictions
             has_completed_focus = SOV_nationalize_oligarch_industries
+        }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Medvedev_Successor
+                    option = Medvedev_Stays
+                }
+            }
         }
         set_country_flag = SOV_medvedev_nadezhdin_successor_flag
         set_country_flag = SOV_diplomacy_enabled
@@ -19440,16 +19556,35 @@ country_event = {
         ai_chance = {
             factor = 1
             modifier = {
-                factor = 0
+                factor = 100
                 OR = {
                     has_game_rule = {
                         rule = Reformist_UR_Elections
-                        option = Lukashenko_UR
-                        option = Platoshkin
-                        option = Prilepin
-                        option = Konovalov
-                        option = Grudinin
-                        option = Delyagin
+                        option = Patrushev
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Sobyanin
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Mishustin
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Belousov
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Volodin
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Shoygu
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Naryshkin
                     }
                 }
             }
@@ -19461,17 +19596,31 @@ country_event = {
         ai_chance = {
             factor = 1
             modifier = {
-                factor = 0
+                factor = 100
                 OR = {
                     has_game_rule = {
                         rule = Reformist_UR_Elections
-                        option = Patrushev
-                        option = Sobyanin
-                        option = Mishustin
-                        option = Belousov
-                        option = Volodin
-                        option = Shoygu
-                        option = Naryshkin
+                        option = Lukashenko_UR
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Platoshkin
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Prilepin
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Konovalov
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Grudinin
+                    }
+                    has_game_rule = {
+                        rule = Reformist_UR_Elections
+                        option = Delyagin
                     }
                 }
             }
@@ -22144,6 +22293,16 @@ country_event = {
                 range = SOV_ur_middle
             }
         }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Davankov
+                }
+            }
+        }
         add_country_leader_role = {
             character = SOV_vladislav_davankov
             promote_leader = yes
@@ -22196,6 +22355,16 @@ country_event = {
                 range = SOV_ur_middle
             }
             has_country_flag = SOV_natrus_alikhanov_event_flag
+        }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Alikhanov
+                }
+            }
         }
         add_country_leader_role = {
             character = SOV_anton_alikhanov
@@ -25071,18 +25240,48 @@ country_event = {
 
     option = { #Patrushev
         name = russia.520.a
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Patrushev
+                }
+            }
+        }
         add_political_power = 25
         custom_effect_tooltip = SOV_patrushev_government_tt
         set_country_flag = SOV_chosen_patrushev_flag
     }
     option = { #Sobyanin
         name = russia.520.b
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Sobyanin
+                }
+            }
+        }
         add_political_power = -25
         custom_effect_tooltip = SOV_sobyanin_government_tt
         set_country_flag = SOV_chosen_sobyanin_flag
     }
     option = { #Mishustin
         name = russia.520.c
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Mishustin
+                }
+            }
+        }
         add_political_power = 50
         custom_effect_tooltip = SOV_mishustin_government_tt
         set_country_flag = SOV_chosen_mishustin_flag
@@ -25091,6 +25290,16 @@ country_event = {
         name = russia.520.e
         trigger = {
             has_idea = SOV_Belousov
+        }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Belousov
+                }
+            }
         }
         custom_effect_tooltip = SOV_belousov_government_tt
         set_country_flag = SOV_chosen_belousov_flag
@@ -25109,11 +25318,31 @@ country_event = {
 
     option = { #Volodin
         name = russia.521.a
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Volodin
+                }
+            }
+        }
         custom_effect_tooltip = SOV_volodin_government_tt
         set_country_flag = SOV_chosen_volodin_flag
     }
     option = { #Shoygu
         name = russia.521.b
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Shoygu
+                }
+            }
+        }
         custom_effect_tooltip = SOV_shoygu_government_tt
         set_country_flag = SOV_chosen_shoygu_flag
     }
@@ -25122,6 +25351,16 @@ country_event = {
         trigger = {
             NOT = {
                 has_idea = SOV_Belousov
+            }
+        }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Naryshkin
+                }
             }
         }
         custom_effect_tooltip = SOV_naryshkin_government_tt
@@ -25141,18 +25380,48 @@ country_event = {
 
     option = { #Delyagin
         name = russia.522.a
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Delyagin
+                }
+            }
+        }
         set_country_flag = SOV_chosen_delyagin_flag
         add_political_power = 50
         custom_effect_tooltip = SOV_delyagin_srzp_tt
     }
     option = { #Grudinin
         name = russia.522.b
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Grudinin
+                }
+            }
+        }
         set_country_flag = SOV_chosen_grudinin_flag
         add_political_power = 25
         custom_effect_tooltip = SOV_grudinin_cprf_tt
     }
     option = { #Konovalov
         name = russia.522.c
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Konovalov
+                }
+            }
+        }
         set_country_flag = SOV_chosen_konovalov_flag
         add_political_power = -50
         custom_effect_tooltip = SOV_konovalov_mixed_tt
@@ -25171,6 +25440,16 @@ country_event = {
 
     option = { #Prilepin
         name = russia.523.a
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Prilepin
+                }
+            }
+        }
         set_country_flag = SOV_chosen_prilepin_flag
         custom_effect_tooltip = SOV_prilepin_srzp_tt
     }
@@ -25179,11 +25458,31 @@ country_event = {
         trigger = {
             has_country_flag = SOV_lukashenko_left
         }
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Lukashenko_UR
+                }
+            }
+        }
         set_country_flag = SOV_chosen_lukashenko_flag
         custom_effect_tooltip = SOV_lukashenko_government_tt
     }
     option = { #Platoshkin
         name = russia.523.c
+        ai_chance = {
+            base = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Reformist_UR_Elections
+                    option = Platoshkin
+                }
+            }
+        }
         set_country_flag = SOV_chosen_platoshkin_flag
         custom_effect_tooltip = SOV_platoshkin_cprf_tt
     }
@@ -28031,6 +28330,20 @@ country_event = {
                     has_government = social_democrat
                 }
             }
+            modifier = {
+                add = 100
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_YES
+                }
+            }
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_NO
+                }
+            }
         }
     }
 
@@ -28068,6 +28381,20 @@ country_event = {
                 AND = {
                     tag = TMS
                     has_government = nationalist
+                }
+            }
+            modifier = {
+                add = 100
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_NO
+                }
+            }
+            modifier = {
+                factor = 0
+                has_game_rule = {
+                    rule = TFRNS_The_Bear_Roars
+                    option = TFRNS_The_Bear_Roars_YES
                 }
             }
         }
@@ -32897,6 +33224,16 @@ country_event = {
             has_completed_focus = SOV_empower_the_senate
             has_completed_focus = SOV_national_social_state
         }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Yuneman
+                }
+            }
+        }
         set_country_flag = SOV_yuneman_won
         set_country_flag = SOV_slutsky_reforms_complete_flag
         set_country_flag = SOV_conservative_economics_flag
@@ -32943,6 +33280,16 @@ country_event = {
             has_completed_focus = SOV_transform_oligarchy
             has_stability < 0.5
             has_country_flag = SOV_shevchenko_left_alone_flag
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Shevchenko
+                }
+            }
         }
         set_country_flag = SOV_rpss_won
         set_country_flag = SOV_slutsky_reforms_complete_flag
@@ -33000,6 +33347,16 @@ country_event = {
         trigger = {
             has_completed_focus = SOV_national_presidency
         }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Girkin
+                }
+            }
+        }
         set_country_flag = SOV_slutsky_reforms_complete_flag
         set_politics = {
             ruling_party = fascist
@@ -33044,6 +33401,16 @@ country_event = {
         trigger = {
             has_completed_focus = SOV_national_presidency
         }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Rogozin
+                }
+            }
+        }
         set_country_flag = SOV_slutsky_reforms_complete_flag
         set_country_flag = SOV_rogozin_won
         set_politics = {
@@ -33085,6 +33452,16 @@ country_event = {
         name = russia.763.z
         trigger = {
             has_completed_focus = SOV_empower_the_senate
+        }
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Pushilin
+                }
+            }
         }
         hidden_effect = {
             retire_ideology_leader = authoritarian_democrat
@@ -43810,6 +44187,16 @@ country_event = {
     }
     option = {
         name = russia.2011.a
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 100
+                has_game_rule = {
+                    rule = Council_LDPR_Elections
+                    option = Shevchenko
+                }
+            }
+        }
         add_popularity = {
             ideology = social_democrat
             popularity = 0.05

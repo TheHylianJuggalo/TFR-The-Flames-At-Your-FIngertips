@@ -6,8 +6,8 @@ on_actions = {
 					ROOT = { tag = HRL }
 					has_global_flag = TFRNS_HRL_Haftar_Invasion_Active
 					has_game_rule = {
-						rule = TFRNS_HRL_Haftar_Invasion_Outcome
-						option = TFRNS_HRL_Haftar_Invasion_Outcome_HRL_Wins
+						rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+						option = TFRNS_Libya_Skirmish_in_the_Maghreb_Libya_Wins
 					}
 				}
 				HRL = {
@@ -62,8 +62,8 @@ on_actions = {
 				ROOT = { tag = HRL }
 				has_global_flag = TFRNS_HRL_Haftar_Invasion_Active
 				has_game_rule = {
-					rule = TFRNS_HRL_Haftar_Invasion_Outcome
-					option = TFRNS_HRL_Haftar_Invasion_Outcome_Repelled
+					rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+					option = TFRNS_Libya_Skirmish_in_the_Maghreb_Repelled
 				}
 			}
 			HRL = { set_country_flag = TFRNS_HRL_Haftar_Invasion_Participant }
@@ -78,8 +78,8 @@ on_actions = {
 				ROOT = { tag = HRL }
 				has_global_flag = TFRNS_HRL_Gaddafi_Invasion_Active
 				has_game_rule = {
-					rule = TFRNS_HRL_Gaddafi_Invasion_Outcome
-					option = TFRNS_HRL_Gaddafi_Invasion_Outcome_HRL_Wins
+					rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+					option = TFRNS_Libya_Skirmish_in_the_Maghreb_Libya_Wins
 				}
 			}
 			HRL = {
@@ -133,8 +133,8 @@ on_actions = {
 				ROOT = { tag = HRL }
 				has_global_flag = TFRNS_HRL_Gaddafi_Invasion_Active
 				has_game_rule = {
-					rule = TFRNS_HRL_Gaddafi_Invasion_Outcome
-					option = TFRNS_HRL_Gaddafi_Invasion_Outcome_Repelled
+					rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+					option = TFRNS_Libya_Skirmish_in_the_Maghreb_Repelled
 				}
 			}
 			HRL = { set_country_flag = TFRNS_HRL_Gaddafi_Invasion_Participant }
@@ -154,8 +154,8 @@ on_actions = {
 						has_war = yes
 						has_global_flag = TFRNS_HRL_Haftar_Invasion_Active
 						has_game_rule = {
-							rule = TFRNS_HRL_Haftar_Invasion_Outcome
-							option = TFRNS_HRL_Haftar_Invasion_Outcome_HRL_Wins
+							rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+							option = TFRNS_Libya_Skirmish_in_the_Maghreb_Libya_Wins
 						}
 					}
 				}
@@ -176,8 +176,8 @@ on_actions = {
 						has_war = yes
 						has_global_flag = TFRNS_HRL_Haftar_Invasion_Active
 						has_game_rule = {
-							rule = TFRNS_HRL_Haftar_Invasion_Outcome
-							option = TFRNS_HRL_Haftar_Invasion_Outcome_Repelled
+							rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+							option = TFRNS_Libya_Skirmish_in_the_Maghreb_Repelled
 						}
 					}
 				}
@@ -194,8 +194,8 @@ on_actions = {
 						has_war = yes
 						has_global_flag = TFRNS_HRL_Gaddafi_Invasion_Active
 						has_game_rule = {
-							rule = TFRNS_HRL_Gaddafi_Invasion_Outcome
-							option = TFRNS_HRL_Gaddafi_Invasion_Outcome_HRL_Wins
+							rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+							option = TFRNS_Libya_Skirmish_in_the_Maghreb_Libya_Wins
 						}
 					}
 				}
@@ -216,8 +216,8 @@ on_actions = {
 						has_war = yes
 						has_global_flag = TFRNS_HRL_Gaddafi_Invasion_Active
 						has_game_rule = {
-							rule = TFRNS_HRL_Gaddafi_Invasion_Outcome
-							option = TFRNS_HRL_Gaddafi_Invasion_Outcome_Repelled
+							rule = TFRNS_Libya_Skirmish_in_the_Maghreb
+							option = TFRNS_Libya_Skirmish_in_the_Maghreb_Repelled
 						}
 					}
 				}

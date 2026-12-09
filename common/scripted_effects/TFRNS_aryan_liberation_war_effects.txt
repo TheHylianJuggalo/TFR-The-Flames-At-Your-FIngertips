@@ -1,0 +1,53 @@
+# TFR No Surrender - Aryan Liberation War outcomes
+#
+# ATW option: applies the People's War state modifier to every state owned by
+# ATW, by any country at war with ATW, and by any of ATW's faction members.
+# CAN option: gives Canada's faction the Mushroom Army attack buff instead and
+# applies no People's War modifier at all.
+TFRNS_apply_aryan_liberation_war_peoples_war = {
+	every_country = {
+		limit = {
+			OR = {
+				tag = ATW
+				has_war_with = ATW
+				is_in_faction_with = ATW
+			}
+		}
+		every_owned_state = {
+			limit = { NOT = { has_state_flag = TFRNS_Aryan_Liberation_War_Stalemate_State } }
+			set_state_flag = TFRNS_Aryan_Liberation_War_Stalemate_State
+			add_dynamic_modifier = { modifier = TFRNS_Aryan_Liberation_War_Peoples_War }
+		}
+	}
+}
+
+TFRNS_remove_aryan_liberation_war_peoples_war = {
+	every_state = {
+		limit = { has_state_flag = TFRNS_Aryan_Liberation_War_Stalemate_State }
+		remove_dynamic_modifier = { modifier = TFRNS_Aryan_Liberation_War_Peoples_War }
+		clr_state_flag = TFRNS_Aryan_Liberation_War_Stalemate_State
+	}
+}
+
+# Canada's Coalition option: Canada and every member of its faction receive the
+# Mushroom Army attack buff. No People's War modifier is applied to any state.
+TFRNS_apply_aryan_liberation_can_faction_mushroom_buffs = {
+	every_country = {
+		limit = {
+			OR = {
+				tag = CAN
+				is_in_faction_with = CAN
+			}
+		}
+		set_country_flag = TFRNS_Source_Aryan_Liberation
+		TFRNS_apply_attack_mushroom_buff_if_missing = yes
+	}
+}
+
+TFRNS_remove_aryan_liberation_can_faction_mushroom_buffs = {
+	every_country = {
+		limit = { has_country_flag = TFRNS_Source_Aryan_Liberation }
+		clr_country_flag = TFRNS_Source_Aryan_Liberation
+		TFRNS_remove_mushroom_buff_if_no_other_campaign_owns_it = yes
+	}
+}

@@ -5418,6 +5418,14 @@ country_event = { #Algerian collapse - French response
 	}
 	option = { #We cannot involve ourselves
 		name = france.50.b
+		trigger = {
+			NOT = {
+				has_game_rule = {
+					rule = TFRNS_Algeria_Civil_War_Winner
+					option = TFRNS_Algeria_Civil_War_Winner_FRA
+				}
+			}
+		}
 		add_war_support = -0.10
 		add_stability = -0.10
 	}
@@ -5434,6 +5442,14 @@ country_event = { #Algerian collapse - Algerian response to French response
 	
 	option = { #We accept
 		name = france.52.a
+		trigger = {
+			NOT = {
+				has_game_rule = {
+					rule = TFRNS_Algeria_Civil_War_Winner
+					option = TFRNS_Algeria_Civil_War_Winner_FRA
+				}
+			}
+		}
 		add_war_support = -0.08
 		add_ideas = {
 			ALG_French_Aid
@@ -5517,6 +5533,14 @@ country_event = { #Algerian collapse - French response to Algerian response to F
 	}
 	option = { #Fine, go die in the desert
 		name = france.53.b
+		trigger = {
+			NOT = {
+				has_game_rule = {
+					rule = TFRNS_Algeria_Civil_War_Winner
+					option = TFRNS_Algeria_Civil_War_Winner_FRA
+				}
+			}
+		}
 		add_stability = -0.05
 
 	}

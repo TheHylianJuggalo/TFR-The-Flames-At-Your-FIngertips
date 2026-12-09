@@ -1,0 +1,125 @@
+flowchart TD
+    A["Germany game loaded"] --> B["Initial Germany state<br/>eu_fed 0.07 · euroskepticism 0.28 · visegrad sep. 0.34"]
+    B --> C{"Startup decision categories"}
+    B --> N1["germany.206 · day 14<br/>Nuclear Phase Out Project"]
+    N1 --> N2["GER_phase_out_nuclear_power_mission<br/>1400-day countdown (≈ day 1414)"]
+    N2 --> N3{"How it resolves"}
+    N3 -->|"0 reactors owned + 1 of 4 focuses"| N4["Complete: +0.10 stability<br/>phase-out idea: +25% energy farm speed<br/>−5% consumer goods"]
+    N3 -->|"timer expires"| N5["Fail: −0.15 stability<br/>−0.25 GER_trust_bop"]
+    N3 -->|"Reverse phase-out focus"| N6["Mission removed<br/>+0.4 reactor speed · −3% Greens"]
+
+    B --> P1["GER_convene_the_bundestag done<br/>+50 PP · unlock GER_parties_category"]
+    P1 --> P2["The German Political Sphere<br/>6 parties: popularity × support tier"]
+    P2 --> P3["Total Bundestag Support<br/>sum of qualifying parties"]
+    P2 --> P4["Starting support:<br/>CDU 0.85 · SPD 0.65 · FDP/AfD 0.40<br/>Greens 0.30 · Die Linke 0.15"]
+    P3 --> P5{"Party support tier"}
+    P5 -->|"≥ 0.80"| P6["full popularity counts"]
+    P5 -->|"0.60 – 0.79"| P7["half popularity counts"]
+    P5 -->|"< 0.60"| P8["zero contribution"]
+    P2 --> P9{"Party toolkit (one at a time)"}
+    P9 -->|"Lobby · 30 PP"| P10["+1% popularity · +2.5% support<br/>+ideology drift"]
+    P9 -->|"Negotiate · 60 PP"| P11["+10% support if below 0.8"]
+    P9 -->|"Fight · 15 PP"| P12["−1% popularity · −5% support<br/>−ideology drift"]
+    P9 -->|"Ban · 120 PP"| P13["party disabled · needs <5% popularity"]
+    P10 --> P14["political_action_flag: 70-day lockout<br/>all four tools share it"]
+    P11 --> P14
+    P12 --> P14
+    P13 --> P14
+    P2 --> P15{"Unlocks — none clickable yet"}
+    P15 -->|"day 269 germany.322"| P16["Election season flag<br/>→ Lobby tools become visible"]
+    P15 -->|"Focus on Domestic Issues"| P17["Lobby CDU / SPD / FDP"]
+    P15 -->|"Tackle Political Extremism"| P18["Negotiate tools + extremism timers"]
+    P15 -->|"Defend the Minds of the Youth"| P19["Fight tools"]
+    P15 -->|"Empower the Chancellor"| P20["Ban tools"]
+
+    P1 --> S1["germany.236 · 70d after Convene the Bundestag<br/>Debate in Bundestag<br/>(skipped if SOV_NATO war begun)"]
+    S1 --> S2{"Choose a stance"}
+    S2 -->|"236.a — Blame rightists"| S3["−25 PP<br/>FDP, CDU, AfD each −1% popularity<br/>and −1% support"]
+    S2 -->|"236.b — Blame leftists"| S4["−25 PP<br/>Die Linke, Greens, SPD each −1%<br/>popularity and −1% support"]
+    S2 -->|"236.c — Fight for unity"| S5["+25 PP · no party changes"]
+    S3 --> S6["GER_popularity_change recalculates:<br/>lower support also cuts effective popularity<br/>→ Total Bundestag Support moves"]
+    S4 --> S6
+    S6 --> P2
+
+    P1 --> Q1["GER_aim_for_energy_independence done<br/>+3 blue · +3 green economy points · +1 campaign slot<br/>350-day GER_energy_independence_plan_idea:<br/>−10% consumer goods · +0.5% monthly industrial dev · +20% expense growth"]
+    Q1 --> Q2["GER_peoples_economy_category — Volkswirtschaft<br/>4 decisions now visible"]
+    Q2 --> Q3["Invest in Sustainable Economic Choices<br/>20 PP · 60d · re-enable 80d<br/>−50 income · −20% PP gain · on end +2 green points"]
+    Q2 --> Q4["Promote Inclusive Economic Choices<br/>20 PP · 60d · re-enable 80d<br/>−50 income · +15% consumer goods · on end +2 blue points"]
+    Q2 --> Q5["Emergency Energy Conservation Measures<br/>one-shot 200d · 2 green points<br/>−200 income · −20% factory energy use<br/>−10% PP gain · −5% build speed/capacity"]
+    Q2 --> Q6["Ask for a European Assistance Package<br/>one-shot 200d · 2 blue points<br/>+100 income · +10 coal<br/>+10% business value · −10% PP gain"]
+    Q1 --> Q7{"Mutually exclusive follow-up focus"}
+    Q7 -->|"Energy Autarky"| Q8["Swaps to GER_autarky_initiative_idea<br/>−2.5% CG · +0.5% industrial dev<br/>+10% local resources · −5% resource penalty<br/>unlocks Save Your Scraps campaign (50 PP, 175d)"]
+    Q7 -->|"Look for Alternative Partners"| Q9["+50 PP · swaps to GER_alternative_plan_idea<br/>+2.5% CG · +10% building speed · +5% factory efficiency<br/>unlocks Master Negotiators campaign (50 PP, 175d)"]
+    Q8 --> Q10["Expand Wilhelmshaven Refineries<br/>needs Energy Autarky + PRC oil crisis<br/>instant synthetic refinery in state 56"]
+    Q9 --> Q11["Follow-ups: Placate the Russians (germany.64)<br/>Negotiate with OPEC (needs oil crisis)<br/>Secure EU Interests (needs EU member)"]
+
+    C --> R1["news.114 Saudi Civil War<br/>→ germany.15 after 5 days"]
+    R1 --> R2["germany.15 · Oil Shock Hits Germany<br/>GER_oil_crash2 idea · extreme-left mission<br/>−3% ruling party popularity"]
+    R2 --> R3["GER_oil_crash2 modifiers:<br/>+40% consumer goods · −20% efficiency/build speed<br/>−20% stability/business value · +30% factory energy use"]
+    C --> R4["saudi.12 · day 68 · Oil Deal Fails"]
+    R4 --> R5["germany.16 · +1d · Russians Raise Oil Prices<br/>(no-op notification)"]
+    R5 --> R6["germany.17 · +25d · Anti-Russian Protests<br/>−0.05 stability · 'Understood' only<br/>no flags · no ideas · no follow-ups"]
+    R2 --> R7["PRC_has_oil_crisis_trigger = yes (GER_oil_crash1–5)<br/>→ Expand Wilhelmshaven Refineries (needs Autarky)<br/>→ Negotiate with OPEC"]
+    R2 --> R8["GER_ensure_domestic_stability focus<br/>+0.10 stab · +5% factory/dockyard capacity"]
+    R8 --> R9["germany.116 · +70d · Oil Shortage Subsides<br/>PRC_decrease_oil one tier · repeats 100d<br/>unlocks Finalize Recovery decision (35 PP, 50d)"]
+    R9 --> R10["Recovery steps: crash2 → 3 → 4 → 5 → cleared"]
+
+    B --> V1["germany.11 · day 50<br/>low_covid_cases · GER_COVID_ongoing<br/>virus modifier in states 51/52/57/64/809"]
+    V1 --> V2["GER_coronavirus_timer<br/>104-day escalation cycle"]
+    V2 --> V3{"Every 104 days"}
+    V3 -->|"escalate one tier"| V4["low → medium → high → higher<br/>worse CG, factory output,<br/>resources, population growth"]
+    V2 --> V6["germany.33 · day 225<br/>+0.02 stability<br/>Pfizer 100d trial → timer removed ≈ day 325"]
+    V1 --> V7["GER_fighting_the_pandemic COMPLETED<br/>−25 PP · +70d to timer · +21d to germany.51"]
+    V7 --> V8{"germany.51 · Lockdown Protests<br/>both options −10 days to timer"}
+    V8 -->|"51.a — Go back inside!"| V81["SPD +3% popularity · −25 PP"]
+    V8 -->|"51.b — The people speak!"| V82["AfD +3% popularity · +25 PP · −0.05 stability"]
+    V81 --> V9{"COVID focus branch — now open"}
+    V82 --> V9
+    V9 -->|"Mask Requirements"| V10["AfD −3% · +56 days<br/>→ Enforce Lockdowns decision"]
+    V9 -->|"Fight COVID Narrative"| V11["AfD +3% · −28 days<br/>+75 PP · −0.05 stability"]
+    V10 --> V12{"Crackdown or Querdenken"}
+    V11 --> V12
+    V12 -->|"Crackdown"| V13["CDU/SPD +3% · +28 days · −0.05 stab"]
+    V12 -->|"Support Querdenken"| V14["AfD +3% · poverty +0.05<br/>→ Organize Protest decision"]
+    V13 --> V15["Reopen the Country<br/>−1 corona tier · +0.05 trust<br/>Covid Subsides every 100 days"]
+    V14 --> V15
+    V15 --> V16["GER_crush_coronavirus decision<br/>+5% support to all 6 parties"]
+    V16 --> V17["GER_covid_over<br/>+0.05 stability · timer & ideas removed"]
+
+    C --> L1["Libyan Civil War<br/>aid to LBA: guns / tanks / planes / volunteers<br/>(humanitarian aid = no-op)"]
+    C --> E1["The European Union"]
+
+    L1 --> L2{"Outcome of LBA vs HRL"}
+    L2 -->|"LBA wins outright"| L3["HRL annexed · news.542<br/>GER+FRA: Victory in Libya idea 175d"]
+    L2 -->|"Stalemate past day 283"| L4["libya.30 forced ceasefire<br/>LBA annexes HRL · news.542<br/>GER+FRA: Victory in Libya idea 175d"]
+    L2 -->|"HRL wins"| L5["HRL takes Tripoli · libya.2<br/>GER gets nothing · SOV gets victory idea"]
+
+    L3 --> L6["libya.42 → Jalil or libya.43"]
+    L4 --> L7["libya.32 4-way roll:<br/>Gaddafi / Dbeibeh / Jalil / elections suspended"]
+    L5 --> L8{"HRL election choice"}
+    L8 -->|"libya.4.a"| L9["libya.5 Saif Gaddafi<br/>communist · HRL_gaddafi_won_global"]
+    L8 -->|"libya.4.b"| L10["libya.41 Haftar<br/>authoritarian · pro-Algeria"]
+
+    E1 --> E2{"eu_fed_var track"}
+    E2 -->|"≥ 0.50 + Formalize focus"| E3["Federalize the EU<br/>EUU · annex BEL · capital 1364"]
+    E2 -->|"< 0.30 or stability < 0.20"| E4["EU collapse<br/>GER_eu_collapse · states → HOL"]
+    E2 -->|"0.30 – 0.49"| E5["Status quo EU<br/>scaled coordination/industry/income bonuses"]
+
+    E1 --> E6{"eu_visregard_sepratism_var"}
+    E6 -->|"Visegrad deal: success"| E7["−0.30 sep. · PLD/HUN/CZE join Euro<br/>germany.107"]
+    E6 -->|"Visegrad deal: timeout"| E8["+0.10 sep. · germany.108"]
+    E6 -->|"high, no focus"| E9["Linear PP-gain penalty<br/>no hard threshold found"]
+
+    E1 --> E10{"eu_euroskepticism_var"}
+    E10 -->|"any value"| E11["Soft tracker only<br/>no hard threshold found"]
+
+    classDef start fill:#1f4e79,color:#fff
+    classDef decision fill:#c55a11,color:#fff
+    classDef good fill:#548235,color:#fff
+    classDef bad fill:#c00000,color:#fff
+    classDef soft fill:#bf9000,color:#fff
+    class A,B start
+    class C,L2,L8,E2,E6,E10,N3,P5,P9,P15,Q7,S2,V3,V8,V9,V12 decision
+    class L3,L4,L6,L7,E3,E7,N4,P6,P7,P10,P11,P16,P17,P18,P19,P20,Q8,Q9,R8,R9,R10,S5,V6,V10,V15,V16,V17 good
+    class L5,L9,L10,E4,E8,N5,P8,P12,P13,P14,R2,R3,R6,S3,S4,V4,V11,V13,V14 bad
+    class E1,L1,E5,E9,E11,N1,N2,N6,P1,P2,P3,P4,Q1,Q2,Q3,Q4,Q5,Q6,Q10,Q11,R1,R4,R5,R7,S1,S6,V1,V2,V7,V81,V82 soft

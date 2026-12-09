@@ -1,0 +1,66 @@
+on_actions = {
+	on_declare_war = {
+		effect = {
+			# FSA-win Syrian Civil War rule: give the FSA the Mushroom Army buff
+			# as soon as it enters its war. The weekly block below owns upkeep.
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = The_SYR_civil_war
+						option = FSA_win
+					}
+					NOT = { has_global_flag = TFRNS_Syrian_CW_Buff_Active }
+					OR = {
+						ROOT = { tag = FSA }
+						FROM = { tag = FSA }
+					}
+				}
+				set_global_flag = TFRNS_Syrian_CW_Buff_Active
+				FSA = {
+					set_country_flag = TFRNS_Source_Syrian_CW
+					TFRNS_apply_attack_mushroom_buff_if_missing = yes
+				}
+			}
+		}
+	}
+	on_weekly = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						has_global_flag = TFRNS_Syrian_CW_Buff_Active
+						any_country = { limit = { has_country_flag = TFRNS_Source_Syrian_CW } }
+					}
+				}
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = The_SYR_civil_war
+							option = FSA_win
+						}
+						country_exists = FSA
+						FSA = { has_war = yes }
+					}
+					if = {
+						limit = { NOT = { has_global_flag = TFRNS_Syrian_CW_Buff_Active } }
+						set_global_flag = TFRNS_Syrian_CW_Buff_Active
+					}
+					FSA = {
+						if = {
+							limit = { NOT = { has_country_flag = TFRNS_Source_Syrian_CW } }
+							set_country_flag = TFRNS_Source_Syrian_CW
+						}
+						TFRNS_apply_attack_mushroom_buff_if_missing = yes
+					}
+				}
+				else = {
+					every_country = {
+						limit = { has_country_flag = TFRNS_Source_Syrian_CW }
+						TFRNS_release_syrian_cw_buff = yes
+					}
+					clr_global_flag = TFRNS_Syrian_CW_Buff_Active
+				}
+			}
+		}
+	}
+}

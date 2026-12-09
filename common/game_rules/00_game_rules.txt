@@ -41,29 +41,29 @@ THE_MON_election = {#Mongolia 2021 Election 蒙古2021年大选
 	}
 }
 
-Taiwan_strait = {#Taiwan War 台海战争
-	name = "Taiwan_strait"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EAST_ASIAN"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "Taiwan_strait_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = PRC_win_Taiwan
-		text = "PRC_win_Taiwan_TXT"
-		desc = "PRC_win_Taiwan_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CHI_win_Taiwan
-		text = "CHI_win_Taiwan_TXT"
-		desc = "CHI_win_Taiwan_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: Taiwan_strait = {#Taiwan War 台海战争
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "Taiwan_strait"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_EAST_ASIAN"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "Taiwan_strait_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = PRC_win_Taiwan
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "PRC_win_Taiwan_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "PRC_win_Taiwan_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = CHI_win_Taiwan
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "CHI_win_Taiwan_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "CHI_win_Taiwan_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 Taiwan_gov_fate = {#Fate of Taiwan Government 台湾政府的命运
 	name = "Taiwan_gov_fate"
@@ -1200,53 +1200,53 @@ Patani_Peace_Talks = {#Pattani Peace Talks 北大年和谈
 	}
 }
 
-SIA_vs_ETI = {#Thai Civil War 泰国内战
-	name = "SIA_vs_ETI"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Southeast_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SIA_Fuck_EIT
-		text = "SIA_Fuck_EIT_TXT"
-		desc = "SIA_Fuck_EIT_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = EIT_Fuck_SIA
-		text = "EIT_Fuck_SIA_TXT"
-		desc = "EIT_Fuck_SIA_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: SIA_vs_ETI = {#Thai Civil War 泰国内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "SIA_vs_ETI"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Southeast_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SIA_Fuck_EIT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SIA_Fuck_EIT_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SIA_Fuck_EIT_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = EIT_Fuck_SIA
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "EIT_Fuck_SIA_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "EIT_Fuck_SIA_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
-SIA_vs_BRU = {#Pattani Independence War 北大年独立战争
-	name = "SIA_vs_BRU"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Southeast_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "SIA_vs_BRU_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SIA_vs_BRU_1
-		text = "SIA_vs_BRU_1_TXT"
-		desc = "SIA_vs_BRU_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SIA_vs_BRU_2
-		text = "SIA_vs_BRU_2_TXT"
-		desc = "SIA_vs_BRU_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: SIA_vs_BRU = {#Pattani Independence War 北大年独立战争
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "SIA_vs_BRU"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Southeast_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SIA_vs_BRU_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SIA_vs_BRU_1
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SIA_vs_BRU_1_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SIA_vs_BRU_1_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SIA_vs_BRU_2
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SIA_vs_BRU_2_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SIA_vs_BRU_2_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 Future_of_Patani = {#The future of Pattani 北大年的未来
 	name = "Future_of_Patani"
@@ -1609,29 +1609,35 @@ The_Philippine_2022_Election = {#Philippine 2022 Election 菲律宾2022年大选
 }
 
 #South Asia 南亚
-The_RAJ_PAK_war = {#Indo-Pakistani War Winner 印巴战争赢家
-	name = "The_RAJ_PAK_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_South_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_RAJ_PAK_war_RAJ_win
-		text = "The_RAJ_PAK_war_RAJ_win_TXT"
-		desc = "The_RAJ_PAK_war_RAJ_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_RAJ_PAK_war_PAK_win
-		text = "The_RAJ_PAK_war_PAK_win_TXT"
-		desc = "The_RAJ_PAK_war_PAK_win_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_RAJ_PAK_war = {#Indo-Pakistani War Winner 印巴战争赢家
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_RAJ_PAK_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_South_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_RAJ_PAK_war_RAJ_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "The_RAJ_PAK_war_RAJ_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_RAJ_PAK_war_RAJ_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_RAJ_PAK_war_PAK_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "The_RAJ_PAK_war_PAK_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_RAJ_PAK_war_PAK_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_RAJ_PAK_war_STALEMATE
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Stalemate_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_RAJ_PAK_war_STALEMATE_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 The_Pakistan_Turmoil = {#Pakistan Turmoil 巴基斯坦乱局
 	name = "The_Pakistan_Turmoil"
@@ -1749,92 +1755,99 @@ The_Kyrgyzstan_Revolution = {#Kyrgyzstan Revolution 吉尔吉斯斯坦革命
 }
 
 #Western Asia 西亚
-The_IRQ_civil_war = {#Iraqi Civil War Winner 伊拉克内战
-	name = "The_IRQ_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = IRQ_win
-		text = "IRQ_win_TXT"
-		desc = "IRQ_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = BUK_win
-		text = "BUK_win_TXT"
-		desc = "BUK_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = ABK_win
-		text = "ABK_win_TXT"
-		desc = "ABK_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = FIA_win
-		text = "FIA_win_TXT"
-		desc = "FIA_win_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_IRQ_civil_war = {#Iraqi Civil War Winner 伊拉克内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_IRQ_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = IRQ_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "IRQ_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "IRQ_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = BUK_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "BUK_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "BUK_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = ABK_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "ABK_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "ABK_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = FIA_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "FIA_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "FIA_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
-The_IRQ_PER_war = {#Iran-Iraq War Winner 两伊战争
-	name = "The_IRQ_PER_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "The_IRQ_PER_war_TXT_DESC"
-	}
-	option = {
-		name = The_IRQ_PER_war_1
-		text = "The_IRQ_PER_war_1_TXT"
-		desc = "The_IRQ_PER_war_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_IRQ_PER_war_2
-		text = "The_IRQ_PER_war_2_TXT"
-		desc = "The_IRQ_PER_war_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_IRQ_PER_war = {#Iran-Iraq War Winner 两伊战争
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_IRQ_PER_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_IRQ_PER_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_IRQ_PER_war_1
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "The_IRQ_PER_war_1_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_IRQ_PER_war_1_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_IRQ_PER_war_2
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "The_IRQ_PER_war_2_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_IRQ_PER_war_2_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
-The_SYR_civil_war = {#Syrian Civil War Winner 叙利亚内战赢家
-	name = "The_SYR_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = SYR_win
-		text = "SYR_win_TXT"
-		desc = "SYR_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = ROJ_win
-		text = "ROJ_win_TXT"
-		desc = "ROJ_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = HTS_win
-		text = "HTS_win_TXT"
-		desc = "HTS_win_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_SYR_civil_war = {#Syrian Civil War Winner 叙利亚内战赢家
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_SYR_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_SYR_civil_war_DEFAULT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SYR_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SYR_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SYR_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = ROJ_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "ROJ_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "ROJ_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = HTS_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "HTS_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "HTS_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = FSA_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "FSA_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "FSA_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 HTS_Salvation_Government_Direction = {#Salvation Government’s Direction 救国政府的方向
 	name = "HTS_Salvation_Government_Direction"
@@ -1859,75 +1872,152 @@ HTS_Salvation_Government_Direction = {#Salvation Government’s Direction 救国
 	}
 }
 
-The_SAU_civil_war = {#Saudi Civil War Winner 沙特内战
-	name = "The_SAU_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = SAU_win
-		text = "SAU_win_TXT"
-		desc = "SAU_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = ROC_win
-		text = "ROC_win_TXT"
-		desc = "ROC_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = ARR_win
-		text = "ARR_win_TXT"
-		desc = "ARR_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SAR_win
-		text = "SAR_win_TXT"
-		desc = "SAR_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = JAH_win
-		text = "JAH_win_TXT"
-		desc = "JAH_win_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_SAU_civil_war = {#Saudi Civil War Winner 沙特内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_SAU_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SAU_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SAU_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SAU_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = ROC_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "ROC_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "ROC_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = ARR_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "ARR_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "ARR_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SAR_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SAR_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SAR_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = JAH_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "JAH_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "JAH_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
-The_YEM_civil_war = {#也门内战
-	name = "The_YEM_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Asia"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = YEM_win
-		text = "YEM_win_TXT"
-		desc = "YEM_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = HOU_win
-		text = "HOU_win_TXT"
-		desc = "HOU_win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = AAS_win
-		text = "AAS_win_TXT"
-		desc = "AAS_win_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_YEM_civil_war = {#也门内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_YEM_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = YEM_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "YEM_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "YEM_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = HOU_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "HOU_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "HOU_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = AAS_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "AAS_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "AAS_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
+# moved to zz_TFRNS_war_and_combat_rules.txt: TFRNS_Saudi_Russian_Support = {#Russian Support - Saudi Civil War
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "TFRNS_Saudi_Russian_Support"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Russian_Support_DEFAULT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_Russian_Support_GOV
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_Russian_Support_GOV_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Russian_Support_GOV_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_Russian_Support_HEZ
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_Russian_Support_HEZ_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Russian_Support_HEZ_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
+
+# moved to zz_TFRNS_war_and_combat_rules.txt: TFRNS_Saudi_French_Support = {#French Support - Saudi Civil War
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "TFRNS_Saudi_French_Support"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_French_Support_DEFAULT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_French_Support_ARR
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_French_Support_ARR_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_French_Support_ARR_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_French_Support_SAU
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_French_Support_SAU_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_French_Support_SAU_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
+
+# moved to zz_TFRNS_war_and_combat_rules.txt: TFRNS_Saudi_Chinese_Support = {#Chinese Support - Saudi Civil War
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "TFRNS_Saudi_Chinese_Support"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Asia"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Chinese_Support_DEFAULT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_Chinese_Support_SAU
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_Chinese_Support_SAU_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Chinese_Support_SAU_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_Chinese_Support_ROC
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_Chinese_Support_ROC_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Chinese_Support_ROC_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_Saudi_Chinese_Support_ARR
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Saudi_Chinese_Support_ARR_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_Saudi_Chinese_Support_ARR_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 
 #Oceania 大洋洲
@@ -2082,6 +2172,55 @@ The_New_Zealand_Upheaval = {#New Zealand Upheaval 新西兰震荡
 }
 
 #Europe 欧洲
+TFRNS_Dummy_Europe_Pre_First_War = {
+	name = "TFRNS_Dummy_Europe_Pre_First_War"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Europe_Pre_First_War_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Europe_Pre_First_War_HEADER
+		text = "TFRNS_Dummy_Europe_Pre_First_War_HEADER_TXT"
+		desc = "TFRNS_Dummy_Europe_Pre_First_War_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_First_European_War_Chinese_Support = {#First European War - Chinese Support
+	name = "TFRNS_First_European_War_Chinese_Support"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_First_European_War_Chinese_Support_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_First_European_War_Chinese_Support_NATO
+		text = "TFRNS_First_European_War_Chinese_Support_NATO_TXT"
+		desc = "TFRNS_First_European_War_Chinese_Support_NATO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_First_European_War_Chinese_Support_CSTO
+		text = "TFRNS_First_European_War_Chinese_Support_CSTO_TXT"
+		desc = "TFRNS_First_European_War_Chinese_Support_CSTO_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_First_European_War_Chinese_Support_NEUTRAL
+		text = "TFRNS_First_European_War_Chinese_Support_NEUTRAL_TXT"
+		desc = "TFRNS_First_European_War_Chinese_Support_NEUTRAL_DESC"
+		allow_achievements = yes
+	}
+}
+
 The_NATO_Leader = {#NATO Leadership 北约话事人
 	name = "The_NATO_Leader"
 	required_dlc = "Waking the Tiger"
@@ -2327,6 +2466,348 @@ The_Military_Overthrows_New_Popular_Front = {#Military Overthrows New Popuar Fro
 	}
 }
 
+GER_ai_behavior = {#Federal Republic of Germany 2021 Election 德意志联邦共和国2021年大选
+	name = "GER_ai_behavior"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CDU_AI_BEHAVIOR
+		text = "CDU_AI_BEHAVIOR_TXT"
+		desc = "CDU_AI_BEHAVIOR_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = FDP_AI_BEHAVIOR
+		text = "FDP_AI_BEHAVIOR_TXT"
+		desc = "FDP_AI_BEHAVIOR_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = AFD_AI_BEHAVIOR
+		text = "AFD_AI_BEHAVIOR_TXT"
+		desc = "AFD_AI_BEHAVIOR_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = GREENS_AI_BEHAVIOR
+		text = "GREENS_AI_BEHAVIOR_TXT"
+		desc = "GREENS_AI_BEHAVIOR_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SPD_AI_BEHAVIOR
+		text = "SPD_AI_BEHAVIOR_TXT"
+		desc = "SPD_AI_BEHAVIOR_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = LEFT_AI_BEHAVIOR
+		text = "LEFT_AI_BEHAVIOR_TXT"
+		desc = "LEFT_AI_BEHAVIOR_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_GER_extremist_soldiers = {#Extremist Soldiers 极端派士兵
+	name = "The_GER_extremist_soldiers"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_extremist_soldiers_1
+		text = "The_GER_extremist_soldiers_1_TXT"
+		desc = "The_GER_extremist_soldiers_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_extremist_soldiers_2
+		text = "The_GER_extremist_soldiers_2_TXT"
+		desc = "The_GER_extremist_soldiers_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+# moved to zz_TFRNS_war_and_combat_rules.txt: SER_KOS_war = {#Serbia-Kosovo War 塞尔维亚-科索沃战争
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "SER_KOS_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_EUROPE"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SER_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SER_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SER_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = KOS_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "KOS_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "KOS_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
+
+SER_election = {#Serbian Election 塞尔维亚大选
+	name = "SER_election"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "SER_election_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Vulin_VICTORY
+		text = "Vulin_VICTORY_TXT"
+		desc = "Vulin_VICTORY_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Broz_VICTORY
+		text = "Broz_VICTORY_TXT"
+		desc = "Broz_VICTORY_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = vucic_con
+		text = "vucic_con_TXT"
+		desc = "vucic_con_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = vucic_auth
+		text = "vucic_auth_TXT"
+		desc = "vucic_auth_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SER_RIGHT_woman
+		text = "SER_RIGHT_woman_TXT"
+		desc = "SER_RIGHT_woman_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = SER_RIGHT_man
+		text = "SER_RIGHT_man_TXT"
+		desc = "SER_RIGHT_man_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+
+CRO_election = {#Croatia 2020 Election 克罗地亚2020年大选
+	name = "CRO_election"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = CRO_demo
+		text = "CRO_demo_TXT"
+		desc = "CRO_demo_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CRO_con
+		text = "CRO_con_TXT"
+		desc = "CRO_con_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = CRO_right
+		text = "CRO_right_TXT"
+		desc = "CRO_right_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_PLD_25_Election = {#2025 Poland Elections 波兰2025年大选
+	name = "The_PLD_25_Election"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_PLD_25_Election_TXT_DESC"
+	}
+	option = {
+		name = The_PLD_25_Election_Civic_Platform
+		text = "The_PLD_25_Election_Civic_Platform_TXT"
+		desc = "The_PLD_25_Election_Civic_Platform_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_PLD_25_Election_PiS
+		text = "The_PLD_25_Election_PiS_TXT"
+		desc = "The_PLD_25_Election_PiS_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+BLR_20_election = {#Belarus 2020 Election 白俄罗斯2020年大选
+	name = "BLR_20_election"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = BLR_20_election_1
+		text = "BLR_20_election_1_TXT"
+		desc = "BLR_20_election_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = BLR_20_election_2
+		text = "BLR_20_election_2_TXT"
+		desc = "BLR_20_election_2_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = BLR_20_election_3
+		text = "BLR_20_election_3_TXT"
+		desc = "BLR_20_election_3_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+UKR_election_24 = {#Ukraine 2024 Election 乌克兰2024年大选
+	name = "UKR_election_24"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = UKR_election_UKR_24
+		text = "UKR_election_UKR_24_TXT"
+		desc = "UKR_election_UKR_24_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = UKR_election_RUS_24
+		text = "UKR_election_RUS_24_TXT"
+		desc = "UKR_election_RUS_24_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+UKR_govt_collapse = {
+	name = "UKR_govt_collapse"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "UKR_Collapse_DESC"
+	}
+	option = {
+		name = UKR_Collapse_guaranteed
+		text = "UKR_Collapse_guaranteed_TXT"
+		desc = "UKR_Collapse_guaranteed_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = UKR_Collapse_disabled
+		text = "UKR_Collapse_disabled_TXT"
+		desc = "UKR_Collapse_disabled_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_MOL_2020_election = {#Moldova 2020 Election 摩尔多瓦2020年大选
+	name = "The_MOL_2020_election"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+	}
+	option = {
+		name = The_MOL_2020_election_1
+		text = "The_MOL_2020_election_1_TXT"
+		desc = "The_MOL_2020_election_1_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_MOL_2020_election_2
+		text = "The_MOL_2020_election_2_TXT"
+		desc = "The_MOL_2020_election_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_2023_Turkish_Elections = {#2023 Turkish Elections 土耳其2023年大选
+	name = "The_2023_Turkish_Elections"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_2023_Turkish_Elections_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_2023_Turkish_Elections_Erdogan_Win
+		text = "The_2023_Turkish_Elections_Erdogan_Win_TXT"
+		desc = "The_2023_Turkish_Elections_Erdogan_Win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_2023_Turkish_Elections_Erdogan_Neutrality
+		text = "The_2023_Turkish_Elections_Erdogan_Neutrality_TXT"
+		desc = "The_2023_Turkish_Elections_Erdogan_Neutrality_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_2023_Turkish_Elections_Kemal_Win
+		text = "The_2023_Turkish_Elections_Kemal_Win_TXT"
+		desc = "The_2023_Turkish_Elections_Kemal_Win_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Dummy_Europe_Post_First_War_Victory = {
+	name = "TFRNS_Dummy_Europe_Post_First_War_Victory"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Victory_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Europe_Post_First_War_Victory_HEADER
+		text = "TFRNS_Dummy_Europe_Post_First_War_Victory_HEADER_TXT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Victory_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
 The_Sixth_Republic_Election = {#First election of the 6th Republic 第六共和国首次大选
 	name = "The_Sixth_Republic_Election"
 	required_dlc = "Waking the Tiger"
@@ -2405,44 +2886,136 @@ The_Seventh_Republic_Election = {#First election of the 7th Republic 第七共�
 	}
 }
 
-The_French_Socialist_Republic_Path = {#French Socialist Republic Path 法兰西社会主义共和国路线
-	name = "The_French_Socialist_Republic_Path"
+TFRNS_Dummy_Europe_Post_First_War_Defeat_Medvedv = {
+	name = "TFRNS_Dummy_Europe_Post_First_War_Defeat_Medvedv"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Defeat_Medvedv_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Europe_Post_First_War_Defeat_Medvedv_HEADER
+		text = "TFRNS_Dummy_Europe_Post_First_War_Defeat_Medvedv_HEADER_TXT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Defeat_Medvedv_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_GER_Genuine_Conspiracy_Theories = {#Genuine Conspiracy Theories 真实阴谋论
+	name = "The_GER_Genuine_Conspiracy_Theories"
 	required_dlc = "Waking the Tiger"
 	group = "RULE_GROUP_EUROPE"
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "The_French_Socialist_Republic_Path_TXT_DESC"
+		desc = "The_GER_Genuine_Conspiracy_Theories_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_French_Socialist_Republic_Path_1
-		text = "The_French_Socialist_Republic_Path_1_TXT"
-		desc = "The_French_Socialist_Republic_Path_1_TXT_DESC"
+		name = The_GER_Genuine_Conspiracy_Theories_Just_a_conspiracy_theory
+		text = "The_GER_Genuine_Conspiracy_Theories_Just_a_conspiracy_theory_TXT"
+		desc = "The_GER_Genuine_Conspiracy_Theories_Just_a_conspiracy_theory_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_French_Socialist_Republic_Path_2
-		text = "The_French_Socialist_Republic_Path_2_TXT"
-		desc = "The_French_Socialist_Republic_Path_2_TXT_DESC"
+		name = The_GER_Genuine_Conspiracy_Theories_Gunther_Fehlinger
+		text = "The_GER_Genuine_Conspiracy_Theories_Gunther_Fehlinger_TXT"
+		desc = "The_GER_Genuine_Conspiracy_Theories_Gunther_Fehlinger_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_French_Socialist_Republic_Path_3
-		text = "The_French_Socialist_Republic_Path_3_TXT"
-		desc = "The_French_Socialist_Republic_Path_3_TXT_DESC"
+		name = The_GER_Genuine_Conspiracy_Theories_Klaus_Schwab
+		text = "The_GER_Genuine_Conspiracy_Theories_Klaus_Schwab_TXT"
+		desc = "The_GER_Genuine_Conspiracy_Theories_Klaus_Schwab_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_French_Socialist_Republic_Path_melenchon
-		text = "The_French_Socialist_Republic_Path_melenchon_TXT"
-		desc = "The_French_Socialist_Republic_Path_melenchon_TXT_DESC"
+		name = The_GER_Genuine_Conspiracy_Theories_Corporatocracy
+		text = "The_GER_Genuine_Conspiracy_Theories_Corporatocracy_TXT"
+		desc = "The_GER_Genuine_Conspiracy_Theories_Corporatocracy_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_GER_Catharsis = {#Ugly Old World 丑陋旧世界
+	name = "The_GER_Catharsis"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_GER_Catharsis_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_French_Socialist_Republic_Path_Didier_Daeninckx
-		text = "The_French_Socialist_Republic_Path_Didier_Daeninckx_TXT"
-		desc = "The_French_Socialist_Republic_Path_Didier_Daeninckx_TXT_DESC"
+		name = The_GER_Catharsis_Win
+		text = "The_GER_Catharsis_Win_TXT"
+		desc = "The_GER_Catharsis_Win_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_Catharsis_Tame
+		text = "The_GER_Catharsis_Tame_TXT"
+		desc = "The_GER_Catharsis_Tame_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_GER_Gunther_Fehlinger_World = {#Democracy's Long Whip 民主长鞭
+	name = "The_GER_Gunther_Fehlinger_World"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_GER_Gunther_Fehlinger_World_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_Gunther_Fehlinger_World_Africa
+		text = "The_GER_Gunther_Fehlinger_World_Africa_TXT"
+		desc = "The_GER_Gunther_Fehlinger_World_Africa_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_Gunther_Fehlinger_World_FUCK_China
+		text = "The_GER_Gunther_Fehlinger_World_FUCK_China_TXT"
+		desc = "The_GER_Gunther_Fehlinger_World_FUCK_China_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_Gunther_Fehlinger_World_Suck_Japan
+		text = "The_GER_Gunther_Fehlinger_World_Suck_Japan_TXT"
+		desc = "The_GER_Gunther_Fehlinger_World_Suck_Japan_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_GER_Gunther_Fehlinger_World_Peace
+		text = "The_GER_Gunther_Fehlinger_World_Peace_TXT"
+		desc = "The_GER_Gunther_Fehlinger_World_Peace_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Dummy_Europe_Post_First_War_Defeat_CPRF = {
+	name = "TFRNS_Dummy_Europe_Post_First_War_Defeat_CPRF"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Defeat_CPRF_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Europe_Post_First_War_Defeat_CPRF_HEADER
+		text = "TFRNS_Dummy_Europe_Post_First_War_Defeat_CPRF_HEADER_TXT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Defeat_CPRF_HEADER_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2597,78 +3170,6 @@ The_Government_of_National_Defense_Fascist = {#National Revival 民族复兴
 	}
 }
 
-GER_ai_behavior = {#Federal Republic of Germany 2021 Election 德意志联邦共和国2021年大选
-	name = "GER_ai_behavior"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CDU_AI_BEHAVIOR
-		text = "CDU_AI_BEHAVIOR_TXT"
-		desc = "CDU_AI_BEHAVIOR_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = FDP_AI_BEHAVIOR
-		text = "FDP_AI_BEHAVIOR_TXT"
-		desc = "FDP_AI_BEHAVIOR_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = AFD_AI_BEHAVIOR
-		text = "AFD_AI_BEHAVIOR_TXT"
-		desc = "AFD_AI_BEHAVIOR_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = GREENS_AI_BEHAVIOR
-		text = "GREENS_AI_BEHAVIOR_TXT"
-		desc = "GREENS_AI_BEHAVIOR_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SPD_AI_BEHAVIOR
-		text = "SPD_AI_BEHAVIOR_TXT"
-		desc = "SPD_AI_BEHAVIOR_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = LEFT_AI_BEHAVIOR
-		text = "LEFT_AI_BEHAVIOR_TXT"
-		desc = "LEFT_AI_BEHAVIOR_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-The_GER_extremist_soldiers = {#Extremist Soldiers 极端派士兵
-	name = "The_GER_extremist_soldiers"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_GER_extremist_soldiers_1
-		text = "The_GER_extremist_soldiers_1_TXT"
-		desc = "The_GER_extremist_soldiers_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_GER_extremist_soldiers_2
-		text = "The_GER_extremist_soldiers_2_TXT"
-		desc = "The_GER_extremist_soldiers_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
 The_GER_Radelsfuhrer_Mask = {#Mask 面具
 	name = "The_GER_Radelsfuhrer_Mask"
 	required_dlc = "Waking the Tiger"
@@ -2771,98 +3272,105 @@ The_GER_What_We_Truly_Think = {#What We Truly Think 我们的真正所想
 	}
 }
 
-The_GER_Genuine_Conspiracy_Theories = {#Genuine Conspiracy Theories 真实阴谋论
-	name = "The_GER_Genuine_Conspiracy_Theories"
+The_Italy_Turn_Right = {#Italy Turn Right 意大利右转
+	name = "The_Italy_Turn_Right"
 	required_dlc = "Waking the Tiger"
 	group = "RULE_GROUP_EUROPE"
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "The_GER_Genuine_Conspiracy_Theories_TXT_DESC"
+		desc = "The_Italy_Turn_Right_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Genuine_Conspiracy_Theories_Just_a_conspiracy_theory
-		text = "The_GER_Genuine_Conspiracy_Theories_Just_a_conspiracy_theory_TXT"
-		desc = "The_GER_Genuine_Conspiracy_Theories_Just_a_conspiracy_theory_TXT_DESC"
+		name = The_Italy_Turn_Right_CasaPound
+		text = "The_Italy_Turn_Right_CasaPound_TXT"
+		desc = "The_Italy_Turn_Right_CasaPound_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Genuine_Conspiracy_Theories_Gunther_Fehlinger
-		text = "The_GER_Genuine_Conspiracy_Theories_Gunther_Fehlinger_TXT"
-		desc = "The_GER_Genuine_Conspiracy_Theories_Gunther_Fehlinger_TXT_DESC"
+		name = The_Italy_Turn_Right_Forza_Nuova
+		text = "The_Italy_Turn_Right_Forza_Nuova_TXT"
+		desc = "The_Italy_Turn_Right_Forza_Nuova_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Genuine_Conspiracy_Theories_Klaus_Schwab
-		text = "The_GER_Genuine_Conspiracy_Theories_Klaus_Schwab_TXT"
-		desc = "The_GER_Genuine_Conspiracy_Theories_Klaus_Schwab_TXT_DESC"
+		name = The_Italy_Turn_Right_Latinists
+		text = "The_Italy_Turn_Right_Latinists_TXT"
+		desc = "The_Italy_Turn_Right_Latinists_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Genuine_Conspiracy_Theories_Corporatocracy
-		text = "The_GER_Genuine_Conspiracy_Theories_Corporatocracy_TXT"
-		desc = "The_GER_Genuine_Conspiracy_Theories_Corporatocracy_TXT_DESC"
+		name = The_Italy_Turn_Right_Accelerationists
+		text = "The_Italy_Turn_Right_Accelerationists_TXT"
+		desc = "The_Italy_Turn_Right_Accelerationists_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_Italy_Turn_Right_nazi_maoism
+		text = "The_Italy_Turn_Right_nazi_maoism_TXT"
+		desc = "The_Italy_Turn_Right_nazi_maoism_TXT_DESC"
 		allow_achievements = yes
 	}
 }
 
-The_GER_Catharsis = {#Ugly Old World 丑陋旧世界
-	name = "The_GER_Catharsis"
+TFRNS_Dummy_Europe_Post_First_War_Defeat_LDPR = {
+	name = "TFRNS_Dummy_Europe_Post_First_War_Defeat_LDPR"
 	required_dlc = "Waking the Tiger"
 	group = "RULE_GROUP_EUROPE"
+	icon = GFX_decision_generic_flag
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "The_GER_Catharsis_TXT_DESC"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Defeat_LDPR_DEFAULT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Catharsis_Win
-		text = "The_GER_Catharsis_Win_TXT"
-		desc = "The_GER_Catharsis_Win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_GER_Catharsis_Tame
-		text = "The_GER_Catharsis_Tame_TXT"
-		desc = "The_GER_Catharsis_Tame_TXT_DESC"
+		name = TFRNS_Dummy_Europe_Post_First_War_Defeat_LDPR_HEADER
+		text = "TFRNS_Dummy_Europe_Post_First_War_Defeat_LDPR_HEADER_TXT"
+		desc = "TFRNS_Dummy_Europe_Post_First_War_Defeat_LDPR_HEADER_DESC"
 		allow_achievements = yes
 	}
 }
 
-The_GER_Gunther_Fehlinger_World = {#Democracy's Long Whip 民主长鞭
-	name = "The_GER_Gunther_Fehlinger_World"
+The_French_Socialist_Republic_Path = {#French Socialist Republic Path 法兰西社会主义共和国路线
+	name = "The_French_Socialist_Republic_Path"
 	required_dlc = "Waking the Tiger"
 	group = "RULE_GROUP_EUROPE"
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "The_GER_Gunther_Fehlinger_World_TXT_DESC"
+		desc = "The_French_Socialist_Republic_Path_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Gunther_Fehlinger_World_Africa
-		text = "The_GER_Gunther_Fehlinger_World_Africa_TXT"
-		desc = "The_GER_Gunther_Fehlinger_World_Africa_TXT_DESC"
+		name = The_French_Socialist_Republic_Path_1
+		text = "The_French_Socialist_Republic_Path_1_TXT"
+		desc = "The_French_Socialist_Republic_Path_1_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Gunther_Fehlinger_World_FUCK_China
-		text = "The_GER_Gunther_Fehlinger_World_FUCK_China_TXT"
-		desc = "The_GER_Gunther_Fehlinger_World_FUCK_China_TXT_DESC"
+		name = The_French_Socialist_Republic_Path_2
+		text = "The_French_Socialist_Republic_Path_2_TXT"
+		desc = "The_French_Socialist_Republic_Path_2_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Gunther_Fehlinger_World_Suck_Japan
-		text = "The_GER_Gunther_Fehlinger_World_Suck_Japan_TXT"
-		desc = "The_GER_Gunther_Fehlinger_World_Suck_Japan_TXT_DESC"
+		name = The_French_Socialist_Republic_Path_3
+		text = "The_French_Socialist_Republic_Path_3_TXT"
+		desc = "The_French_Socialist_Republic_Path_3_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_GER_Gunther_Fehlinger_World_Peace
-		text = "The_GER_Gunther_Fehlinger_World_Peace_TXT"
-		desc = "The_GER_Gunther_Fehlinger_World_Peace_TXT_DESC"
+		name = The_French_Socialist_Republic_Path_melenchon
+		text = "The_French_Socialist_Republic_Path_melenchon_TXT"
+		desc = "The_French_Socialist_Republic_Path_melenchon_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_French_Socialist_Republic_Path_Didier_Daeninckx
+		text = "The_French_Socialist_Republic_Path_Didier_Daeninckx_TXT"
+		desc = "The_French_Socialist_Republic_Path_Didier_Daeninckx_TXT_DESC"
 		allow_achievements = yes
 	}
 }
@@ -2945,48 +3453,6 @@ The_GER_Socialist_Election = {# Election of Socialist Revolution 社会主义选
 	}
 }
 
-The_Italy_Turn_Right = {#Italy Turn Right 意大利右转
-	name = "The_Italy_Turn_Right"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "The_Italy_Turn_Right_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_Italy_Turn_Right_CasaPound
-		text = "The_Italy_Turn_Right_CasaPound_TXT"
-		desc = "The_Italy_Turn_Right_CasaPound_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_Italy_Turn_Right_Forza_Nuova
-		text = "The_Italy_Turn_Right_Forza_Nuova_TXT"
-		desc = "The_Italy_Turn_Right_Forza_Nuova_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_Italy_Turn_Right_Latinists
-		text = "The_Italy_Turn_Right_Latinists_TXT"
-		desc = "The_Italy_Turn_Right_Latinists_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_Italy_Turn_Right_Accelerationists
-		text = "The_Italy_Turn_Right_Accelerationists_TXT"
-		desc = "The_Italy_Turn_Right_Accelerationists_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_Italy_Turn_Right_nazi_maoism
-		text = "The_Italy_Turn_Right_nazi_maoism_TXT"
-		desc = "The_Italy_Turn_Right_nazi_maoism_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
 The_Italy_Turn_Left = {#Italy Turn Left 意大利左转
 	name = "The_Italy_Turn_Left"
 	required_dlc = "Waking the Tiger"
@@ -3023,274 +3489,29 @@ The_Italy_Turn_Left = {#Italy Turn Left 意大利左转
 	}
 }
 
-SER_KOS_war = {#Serbia-Kosovo War 塞尔维亚-科索沃战争
-	name = "SER_KOS_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = SER_war
-		text = "SER_war_TXT"
-		desc = "SER_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = KOS_war
-		text = "KOS_war_TXT"
-		desc = "KOS_war_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-SER_election = {#Serbian Election 塞尔维亚大选
-	name = "SER_election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "SER_election_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Vulin_VICTORY
-		text = "Vulin_VICTORY_TXT"
-		desc = "Vulin_VICTORY_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Broz_VICTORY
-		text = "Broz_VICTORY_TXT"
-		desc = "Broz_VICTORY_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = vucic_con
-		text = "vucic_con_TXT"
-		desc = "vucic_con_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = vucic_auth
-		text = "vucic_auth_TXT"
-		desc = "vucic_auth_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SER_RIGHT_woman
-		text = "SER_RIGHT_woman_TXT"
-		desc = "SER_RIGHT_woman_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SER_RIGHT_man
-		text = "SER_RIGHT_man_TXT"
-		desc = "SER_RIGHT_man_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-
-CRO_election = {#Croatia 2020 Election 克罗地亚2020年大选
-	name = "CRO_election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = CRO_demo
-		text = "CRO_demo_TXT"
-		desc = "CRO_demo_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CRO_con
-		text = "CRO_con_TXT"
-		desc = "CRO_con_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CRO_right
-		text = "CRO_right_TXT"
-		desc = "CRO_right_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-The_PLD_25_Election = {#2025 Poland Elections 波兰2025年大选
-	name = "The_PLD_25_Election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "The_PLD_25_Election_TXT_DESC"
-	}
-	option = {
-		name = The_PLD_25_Election_Civic_Platform
-		text = "The_PLD_25_Election_Civic_Platform_TXT"
-		desc = "The_PLD_25_Election_Civic_Platform_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_PLD_25_Election_PiS
-		text = "The_PLD_25_Election_PiS_TXT"
-		desc = "The_PLD_25_Election_PiS_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-BLR_20_election = {#Belarus 2020 Election 白俄罗斯2020年大选
-	name = "BLR_20_election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = BLR_20_election_1
-		text = "BLR_20_election_1_TXT"
-		desc = "BLR_20_election_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = BLR_20_election_2
-		text = "BLR_20_election_2_TXT"
-		desc = "BLR_20_election_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-UKR_election_24 = {#Ukraine 2024 Election 乌克兰2024年大选
-	name = "UKR_election_24"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = UKR_election_UKR_24
-		text = "UKR_election_UKR_24_TXT"
-		desc = "UKR_election_UKR_24_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = UKR_election_RUS_24
-		text = "UKR_election_RUS_24_TXT"
-		desc = "UKR_election_RUS_24_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-UKR_govt_collapse = {
-	name = "UKR_govt_collapse"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "UKR_Collapse_DESC"
-	}
-	option = {
-		name = UKR_Collapse_guaranteed
-		text = "UKR_Collapse_guaranteed_TXT"
-		desc = "UKR_Collapse_guaranteed_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = UKR_Collapse_disabled
-		text = "UKR_Collapse_disabled_TXT"
-		desc = "UKR_Collapse_disabled_DESC"
-		allow_achievements = yes
-	}
-}
-
-The_MOL_2020_election = {#Moldova 2020 Election 摩尔多瓦2020年大选
-	name = "The_MOL_2020_election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = The_MOL_2020_election_1
-		text = "The_MOL_2020_election_1_TXT"
-		desc = "The_MOL_2020_election_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_MOL_2020_election_2
-		text = "The_MOL_2020_election_2_TXT"
-		desc = "The_MOL_2020_election_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-The_2023_Turkish_Elections = {#2023 Turkish Elections 土耳其2023年大选
-	name = "The_2023_Turkish_Elections"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "The_2023_Turkish_Elections_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_2023_Turkish_Elections_Erdogan_Win
-		text = "The_2023_Turkish_Elections_Erdogan_Win_TXT"
-		desc = "The_2023_Turkish_Elections_Erdogan_Win_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_2023_Turkish_Elections_Erdogan_Neutrality
-		text = "The_2023_Turkish_Elections_Erdogan_Neutrality_TXT"
-		desc = "The_2023_Turkish_Elections_Erdogan_Neutrality_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_2023_Turkish_Elections_Kemal_Win
-		text = "The_2023_Turkish_Elections_Kemal_Win_TXT"
-		desc = "The_2023_Turkish_Elections_Kemal_Win_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
-NATO_ai_behavior = {#European War Outcome 欧陆战争结局
-	name = "NATO_AI_BEHAVIOR"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = NATO_VICTORY
-		text = "RULE_OPTION_NATO_VICTORY"
-		desc = "RULE_OPTION_NATO_VICTORY_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CSTO_VICTORY
-		text = "RULE_OPTION_CSTO_VICTORY"
-		desc = "RULE_OPTION_CSTO_VICTORY_AI_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: NATO_ai_behavior = {#European War Outcome 欧陆战争结局
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "NATO_AI_BEHAVIOR"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_EUROPE"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = NATO_VICTORY
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_NATO_VICTORY"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_NATO_VICTORY_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = CSTO_VICTORY
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_CSTO_VICTORY"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_CSTO_VICTORY_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 Second_European_War_Outcome = {#Second European War Outcome 第二次欧陆战争结局
 	name = "Second_European_War_Outcome"
@@ -3316,7 +3537,56 @@ Second_European_War_Outcome = {#Second European War Outcome 第二次欧陆战�
 	}
 }
 
+# moved to zz_TFRNS_war_and_combat_rules.txt (War and Combat Settings, under the European War rule): TFRNS_Cobasna_Depot_Explosion
+
 #Europe - Russia 欧洲 - 俄罗斯
+TFRNS_Dummy_Russia_Pre_Emergency_Election = {
+	name = "TFRNS_Dummy_Russia_Pre_Emergency_Election"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Russia_Pre_Emergency_Election_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Russia_Pre_Emergency_Election_HEADER
+		text = "TFRNS_Dummy_Russia_Pre_Emergency_Election_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Pre_Emergency_Election_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
+# TFR No Surrender - Putin's COVID decision (russia.182)
+# Steers only the AI weights on the existing two-way choice: resign and let
+# Naryshkin call the early election, or power through and die in office.
+TFRNS_SOV_Putin_Health = {
+	name = "TFRNS_SOV_Putin_Health"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_SOV_Putin_Health_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SOV_Putin_Health_PASS_TORCH
+		text = "TFRNS_SOV_Putin_Health_PASS_TORCH_TXT"
+		desc = "TFRNS_SOV_Putin_Health_PASS_TORCH_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_SOV_Putin_Health_STAY_STRONG
+		text = "TFRNS_SOV_Putin_Health_STAY_STRONG_TXT"
+		desc = "TFRNS_SOV_Putin_Health_STAY_STRONG_DESC"
+		allow_achievements = yes
+	}
+}
+
 The_Move_Against_the_Fifth_Column = {#Move Against the Fifth Column 清洗第五纵队
 	name = "The_Move_Against_the_Fifth_Column"
 	required_dlc = "Waking the Tiger"
@@ -3400,6 +3670,228 @@ SOV_ai_behavior = {#Russian Federation Early Election 俄罗斯联邦提前大�
 		name = LDPR
 		text = "RULE_OPTION_LDPR"
 		desc = "RULE_OPTION_LDPR_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Dummy_Russia_Post_First_War_Victory_Medvedv = {
+	name = "TFRNS_Dummy_Russia_Post_First_War_Victory_Medvedv"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Victory_Medvedv_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Russia_Post_First_War_Victory_Medvedv_HEADER
+		text = "TFRNS_Dummy_Russia_Post_First_War_Victory_Medvedv_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Victory_Medvedv_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
+UR_Duality = {
+	name = "UR_Duality"
+	group = "RULE_GROUP_EUROPE_SOV"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "UR_Duality_TXT"
+	}
+	option = {
+		name = UR_Duality_Reform
+		text = "UR_Duality_Reform_TXT"
+		desc = "UR_Duality_Reform_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = UR_Duality_Hardliner
+		text = "UR_Duality_Hardliner_TXT"
+		desc = "UR_Duality_Hardliner_DESC"
+		allow_achievements = yes
+	}
+}
+
+Reformist_UR_Elections = {
+	name = "Reformist_UR_Elections"
+	group = "RULE_GROUP_EUROPE_SOV"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "Reformist_UR_Elections_TXT"
+	}
+	option = {
+		name = Lukashenko_UR
+		text = "Lukashenko_UR_TXT"
+		desc = "Lukashenko_UR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Platoshkin
+		text = "Platoshkin_TXT"
+		desc = "Platoshkin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Prilepin
+		text = "Prilepin_TXT"
+		desc = "Platoshkin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Konovalov
+		text = "Konovalov_TXT"
+		desc = "Konovalov_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Grudinin
+		text = "Grudinin_TXT"
+		desc = "Grudinin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Delyagin
+		text = "Delyagin_TXT"
+		desc = "Delyagin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Davankov
+		text = "Davankov_TXT"
+		desc = "Davankov_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Patrushev
+		text = "Patrushev_TXT"
+		desc = "Patrushev_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Sobyanin
+		text = "Sobyanin_TXT"
+		desc = "Sobyanin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Mishustin
+		text = "Mishustin_TXT"
+		desc = "Mishustin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Belousov
+		text = "Belousov_TXT"
+		desc = "Belousov_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Volodin
+		text = "Volodin_TXT"
+		desc = "Volodin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Shoygu
+		text = "Shoygu_TXT"
+		desc = "Shoygu_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Naryshkin
+		text = "Naryshkin_TXT"
+		desc = "Naryshkin_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Alikhanov
+		text = "Alikhanov_TXT"
+		desc = "Alikhanov_DESC"
+		allow_achievements = yes
+	}
+}
+
+Medvedev_Successor = {
+	name = "Medvedev_Successor"
+	group = "RULE_GROUP_EUROPE_SOV"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "Medvedev_Successor_TXT"
+	}
+	option = {
+		name = Medvedev_Stays
+		text = "Medvedev_Stays_TXT"
+		desc = "Medvedev_Stays_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Lukashenko_Successor
+		text = "Lukashenko_Successor_TXT"
+		desc = "Lukashenko_Successor_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Surkov
+		text = "Surkov_TXT"
+		desc = "Surkov_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Nadezhdin
+		text = "Nadezhdin_TXT"
+		desc = "Nadezhdin_DESC"
+		allow_achievements = yes
+	}
+}
+
+Operation_Heir = {
+	name = "Operation_Heir"
+	group = "RULE_GROUP_EUROPE_SOV"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "Operation_Heir_TXT"
+	}
+	option = {
+		name = Besedina
+		text = "Besedina_TXT"
+		desc = "Besedina_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Kisiev
+		text = "Kisiev_TXT"
+		desc = "Kisiev_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = Katz
+		text = "Katz_TXT"
+		desc = "Katz_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF = {
+	name = "TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF_HEADER
+		text = "TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Victory_CPRF_HEADER_DESC"
 		allow_achievements = yes
 	}
 }
@@ -3625,186 +4117,21 @@ The_Red_Navalny = {#Red Navalny 红色纳瓦利内
 	}
 }
 
-UR_Duality = {
-	name = "UR_Duality"
+TFRNS_Dummy_Russia_Post_First_War_Victory_LDPR = {
+	name = "TFRNS_Dummy_Russia_Post_First_War_Victory_LDPR"
+	required_dlc = "Waking the Tiger"
 	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "UR_Duality_TXT"
-	}
-	option = {
-		name = UR_Duality_Reform
-		text = "UR_Duality_Reform_TXT"
-		desc = "UR_Duality_Reform_DESC"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Victory_LDPR_DEFAULT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = UR_Duality_Hardliner
-		text = "UR_Duality_Hardliner_TXT"
-		desc = "UR_Duality_Hardliner_DESC"
-		allow_achievements = yes
-	}
-}
-
-Reformist_UR_Elections = {
-	name = "Reformist_UR_Elections"
-	group = "RULE_GROUP_EUROPE_SOV"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "Reformist_UR_Elections_TXT"
-	}
-	option = {
-		name = Lukashenko_UR
-		text = "Lukashenko_UR_TXT"
-		desc = "Lukashenko_UR_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Platoshkin
-		text = "Platoshkin_TXT"
-		desc = "Platoshkin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Prilepin
-		text = "Prilepin_TXT"
-		desc = "Platoshkin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Konovalov
-		text = "Konovalov_TXT"
-		desc = "Konovalov_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Grudinin
-		text = "Grudinin_TXT"
-		desc = "Grudinin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Delyagin
-		text = "Delyagin_TXT"
-		desc = "Delyagin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Davankov
-		text = "Davankov_TXT"
-		desc = "Davankov_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Patrushev
-		text = "Patrushev_TXT"
-		desc = "Patrushev_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Sobyanin
-		text = "Sobyanin_TXT"
-		desc = "Sobyanin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Mishustin
-		text = "Mishustin_TXT"
-		desc = "Mishustin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Belousov
-		text = "Belousov_TXT"
-		desc = "Belousov_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Volodin
-		text = "Volodin_TXT"
-		desc = "Volodin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Shoygu
-		text = "Shoygu_TXT"
-		desc = "Shoygu_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Naryshkin
-		text = "Naryshkin_TXT"
-		desc = "Naryshkin_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Alikhanov
-		text = "Alikhanov_TXT"
-		desc = "Alikhanov_DESC"
-		allow_achievements = yes
-	}
-}
-
-Medvedev_Successor = {
-	name = "Medvedev_Successor"
-	group = "RULE_GROUP_EUROPE_SOV"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "Medvedev_Successor_TXT"
-	}
-	option = {
-		name = Medvedev_Stays
-		text = "Medvedev_Stays_TXT"
-		desc = "Medvedev_Stays_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Lukashenko_Successor
-		text = "Lukashenko_Successor_TXT"
-		desc = "Lukashenko_Successor_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Surkov
-		text = "Surkov_TXT"
-		desc = "Surkov_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Nadezhdin
-		text = "Nadezhdin_TXT"
-		desc = "Nadezhdin_DESC"
-		allow_achievements = yes
-	}
-}
-
-Operation_Heir = {
-	name = "Operation_Heir"
-	group = "RULE_GROUP_EUROPE_SOV"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "Operation_Heir_TXT"
-	}
-	option = {
-		name = Besedina
-		text = "Besedina_TXT"
-		desc = "Besedina_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Kisiev
-		text = "Kisiev_TXT"
-		desc = "Kisiev_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = Katz
-		text = "Katz_TXT"
-		desc = "Katz_DESC"
+		name = TFRNS_Dummy_Russia_Post_First_War_Victory_LDPR_HEADER
+		text = "TFRNS_Dummy_Russia_Post_First_War_Victory_LDPR_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Victory_LDPR_HEADER_DESC"
 		allow_achievements = yes
 	}
 }
@@ -3999,6 +4326,25 @@ Council_LDPR_Elections = {
 	}
 }
 
+TFRNS_Dummy_Russia_Post_First_War_Defeat_Navalny = {
+	name = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Navalny"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Navalny_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Russia_Post_First_War_Defeat_Navalny_HEADER
+		text = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Navalny_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Navalny_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
 The_Dugin_or_Navalny = {#Dugin or Navalny 杜金或纳瓦利内
 	name = "The_Dugin_or_Navalny"
 	required_dlc = "Waking the Tiger"
@@ -4018,6 +4364,54 @@ The_Dugin_or_Navalny = {#Dugin or Navalny 杜金或纳瓦利内
 		name = The_Dugin_or_Navalny_2
 		text = "The_Dugin_or_Navalny_2_TXT"
 		desc = "The_Dugin_or_Navalny_2_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+The_Navalny_against_Navalny = {#Navalny against Navalny 纳瓦利内反对纳瓦利内
+	name = "The_Navalny_against_Navalny"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "The_Navalny_against_Navalny_TXT_DESC"
+	}
+	option = {
+		name = The_Navalny_against_Navalny_1991
+		text = "The_Navalny_against_Navalny_1991_TXT"
+		desc = "The_Navalny_against_Navalny_1991_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_Navalny_against_Navalny_1993
+		text = "The_Navalny_against_Navalny_1993_TXT"
+		desc = "The_Navalny_against_Navalny_1993_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = The_Navalny_against_Navalny_We_People
+		text = "The_Navalny_against_Navalny_We_People_TXT"
+		desc = "The_Navalny_against_Navalny_We_People_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Dummy_Russia_Post_First_War_Defeat_Dugin = {
+	name = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Dugin"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Dugin_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Russia_Post_First_War_Defeat_Dugin_HEADER
+		text = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Dugin_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Dugin_HEADER_DESC"
 		allow_achievements = yes
 	}
 }
@@ -4051,31 +4445,38 @@ The_Dugin_Left_or_Right = {#Dugin Left or Right 左右杜金
 	}
 }
 
-The_Navalny_against_Navalny = {#Navalny against Navalny 纳瓦利内反对纳瓦利内
-	name = "The_Navalny_against_Navalny"
+TFRNS_Dummy_Russia_Post_First_War_Defeat_Wagner = {
+	name = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Wagner"
 	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_EUROPE_SOV"
+	icon = GFX_decision_generic_flag
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Wagner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Dummy_Russia_Post_First_War_Defeat_Wagner_HEADER
+		text = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Wagner_HEADER_TXT"
+		desc = "TFRNS_Dummy_Russia_Post_First_War_Defeat_Wagner_HEADER_DESC"
+		allow_achievements = yes
+	}
+}
+
+prigozhin_content = {
+	name = "prigozhin_content"
 	group = "RULE_GROUP_EUROPE_SOV"
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "The_Navalny_against_Navalny_TXT_DESC"
-	}
-	option = {
-		name = The_Navalny_against_Navalny_1991
-		text = "The_Navalny_against_Navalny_1991_TXT"
-		desc = "The_Navalny_against_Navalny_1991_TXT_DESC"
+		desc = "RULE_OPTION_DEFAULT_AI_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_Navalny_against_Navalny_1993
-		text = "The_Navalny_against_Navalny_1993_TXT"
-		desc = "The_Navalny_against_Navalny_1993_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = The_Navalny_against_Navalny_We_People
-		text = "The_Navalny_against_Navalny_We_People_TXT"
-		desc = "The_Navalny_against_Navalny_We_People_TXT_DESC"
+		name = PRIGOZHIN_ENABLED
+		text = "RULE_OPTION_PRIGOZHIN_ENABLED"
+		desc = "RULE_OPTION_PRIGOZHIN_ENABLED_DESC"
 		allow_achievements = yes
 	}
 }
@@ -4413,6 +4814,24 @@ The_Canada_Elections = {#Canada Elections 加拿大大选
 		allow_achievements = yes
 	}
 }
+ TFRNS_Eyes_Wide_Shut = {
+	name = "TFRNS_Eyes_Wide_Shut"
+	required_dlc = "Waking the Tiger"
+	group = "RULE_GROUP_North_America"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Eyes_Wide_Shut_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Eyes_Wide_Shut_GLOW
+		text = "TFRNS_Eyes_Wide_Shut_GLOW_TXT"
+		desc = "TFRNS_Eyes_Wide_Shut_GLOW_DESC"
+		allow_achievements = yes
+	}
+}
 
  The_Biden_Union_Elections = {#Biden Union Elections 美利坚联邦选举
 	name = "The_Biden_Union_Elections"
@@ -4632,166 +5051,166 @@ The_Canada_Elections = {#Canada Elections 加拿大大选
 	}
 }
 
- The_USA_civil_war_winner = {#美国内战赢家
-	name = "The_USA_civil_war_winner"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_North_America"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
- 	option = {
- 		name = USB_win
- 		text = "USB_win_TXT"
- 		desc = "USB_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = USC_win
- 		text = "USC_win_TXT"
- 		desc = "USC_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = APA_win
- 		text = "APA_win_TXT"
- 		desc = "APA_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = NSM_win
- 		text = "NSM_win_TXT"
- 		desc = "NSM_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = PTF_win
- 		text = "PTF_win_TXT"
- 		desc = "PTF_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = ATW_win
- 		text = "ATW_win_TXT"
- 		desc = "ATW_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt:  The_USA_civil_war_winner = {#美国内战赢家
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_USA_civil_war_winner"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_North_America"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = USB_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "USB_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "USB_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = USC_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "USC_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "USC_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = APA_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "APA_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "APA_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = NSM_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "NSM_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "NSM_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = PTF_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "PTF_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "PTF_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = ATW_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "ATW_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "ATW_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
 #Central America 中美洲
 
- The_MEX_civil_war = {#Mexico Civil War Winner 墨西哥内战
- 	name = "The_MEX_civil_war"
- 	required_dlc = "Waking the Tiger"
- 	group = "RULE_GROUP_Central_America"
- 	default = {
- 		name = DEFAULT
- 		text = "RULE_OPTION_DEFAULT"
- 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
- 	}
- 	option = {
- 		name = MEX_win
- 		text = "MEX_win_TXT"
- 		desc = "MEX_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = CAS_win
- 		text = "CAS_win_TXT"
- 		desc = "CAS_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = SIN_win
- 		text = "SIN_win_TXT"
- 		desc = "SIN_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = CDJ_win
- 		text = "CDJ_win_TXT"
- 		desc = "CDJ_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = LFM_win
- 		text = "LFM_win_TXT"
- 		desc = "LFM_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = GUC_win
- 		text = "GUC_win_TXT"
- 		desc = "GUC_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = ZAP_win
- 		text = "ZAP_win_TXT"
- 		desc = "ZAP_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt:  The_MEX_civil_war = {#Mexico Civil War Winner 墨西哥内战
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	name = "The_MEX_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	group = "RULE_GROUP_Central_America"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = MEX_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "MEX_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "MEX_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = CAS_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "CAS_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "CAS_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = SIN_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "SIN_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "SIN_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = CDJ_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "CDJ_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "CDJ_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = LFM_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "LFM_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "LFM_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = GUC_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "GUC_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "GUC_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = ZAP_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "ZAP_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "ZAP_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
-The_Central_American_War_Winner = {#Central American War Winner 中美洲战争赢家
- 	name = "The_Central_American_War_Winner"
- 	required_dlc = "Waking the Tiger"
- 	group = "RULE_GROUP_Central_America"
- 	default = {
- 		name = DEFAULT
- 		text = "RULE_OPTION_DEFAULT"
- 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
- 	}
- 	option = {
- 		name = united_provinces_of_central_america_win
- 		text = "united_provinces_of_central_america_win_TXT"
- 		desc = "united_provinces_of_central_america_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = federal_republic_of_central_america_win
- 		text = "federal_republic_of_central_america_win_TXT"
- 		desc = "federal_republic_of_central_america_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_Central_American_War_Winner = {#Central American War Winner 中美洲战争赢家
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	name = "The_Central_American_War_Winner"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	group = "RULE_GROUP_Central_America"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = united_provinces_of_central_america_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "united_provinces_of_central_america_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "united_provinces_of_central_america_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = federal_republic_of_central_america_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "federal_republic_of_central_america_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "federal_republic_of_central_america_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
 #South America 南美洲
-The_COL_civil_war = {#Colombian Civil War 哥伦比亚内战
- 	name = "The_COL_civil_war"
- 	required_dlc = "Waking the Tiger"
- 	group = "RULE_GROUP_South_America"
- 	default = {
- 		name = DEFAULT
- 		text = "RULE_OPTION_DEFAULT"
- 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
- 	}
- 	option = {
- 		name = COL_win
- 		text = "COL_win_TXT"
- 		desc = "COL_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = FRC_win
- 		text = "FRC_win_TXT"
- 		desc = "FRC_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = ELN_win
- 		text = "ELN_win_TXT"
- 		desc = "ELN_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = CLS_win
- 		text = "CLS_win_TXT"
- 		desc = "CLS_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_COL_civil_war = {#Colombian Civil War 哥伦比亚内战
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	name = "The_COL_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	group = "RULE_GROUP_South_America"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = COL_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "COL_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "COL_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = FRC_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "FRC_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "FRC_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = ELN_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "ELN_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "ELN_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = CLS_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "CLS_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "CLS_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
 Guyana_2020_election = {#Guyana 2020 Election 圭亚那2020年大选
 	name = "Guyana_2020_election"
@@ -5031,51 +5450,57 @@ Milei_2023_reform = {#米莱改革成效
 
 
 #北非
-LBA_HRL_civil_war = {#利比亚内战
-	name = "LBA_HRL_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_North_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = LBA_war
-		text = "LBA_war_TXT"
-		desc = "LBA_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = HRL_war
-		text = "HRL_war_TXT"
-		desc = "HRL_war_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: LBA_HRL_civil_war = {#利比亚内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "LBA_HRL_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_North_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = LBA_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "LBA_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "LBA_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = HRL_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "HRL_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "HRL_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = TFRNS_LBA_HRL_civil_war_STALEMATE
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "TFRNS_Stalemate_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "TFRNS_LBA_HRL_civil_war_STALEMATE_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
-SUD_civil_war = {#苏丹内战
-	name = "SUD_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_North_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "SUD_civil_war_TXT_DESC"
-	}
-	option = {
-		name = SUD_war
-		text = "SUD_war_TXT"
-		desc = "SUD_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = RSF_war
-		text = "RSF_war_TXT"
-		desc = "RSF_war_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: SUD_civil_war = {#苏丹内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "SUD_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_North_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SUD_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SUD_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SUD_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SUD_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = RSF_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RSF_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RSF_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 #Nile_Crisis = {#尼罗河危机
 #	name = "Nile_Crisis"
@@ -5102,199 +5527,230 @@ SUD_civil_war = {#苏丹内战
 
 
 #西非
- SEN_2024_election = {#塞内加尔2024年大选
-	name = "SEN_2024_election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = SEN_2024_election_1
-		text = "SEN_2024_election_1_TXT"
-		desc = "SEN_2024_election_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = SEN_2024_election_2
-		text = "SEN_2024_election_2_TXT"
-		desc = "SEN_2024_election_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  SEN_2024_election = {#塞内加尔2024年大选
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "SEN_2024_election"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SEN_2024_election_1
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SEN_2024_election_1_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SEN_2024_election_1_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SEN_2024_election_2
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SEN_2024_election_2_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SEN_2024_election_2_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
- GNB_2024_election = {#几内亚-比绍2024年大选
-	name = "GNB_2024_election"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Western_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = GNB_2024_election_1
-		text = "GNB_2024_election_1_TXT"
-		desc = "GNB_2024_election_1_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = GNB_2024_election_2
-		text = "GNB_2024_election_2_TXT"
-		desc = "GNB_2024_election_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  GNB_2024_election = {#几内亚-比绍2024年大选
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "GNB_2024_election"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Western_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = GNB_2024_election_1
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "GNB_2024_election_1_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "GNB_2024_election_1_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = GNB_2024_election_2
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "GNB_2024_election_2_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "GNB_2024_election_2_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
- The_IAI_Terrorism = {#萨赫勒省暴乱
- 	name = "The_IAI_Terrorism"
- 	required_dlc = "Waking the Tiger"
- 	group = "RULE_GROUP_Western_Africa"
- 	default = {
- 		name = DEFAULT
- 		text = "RULE_OPTION_DEFAULT"
- 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
- 	}
- 	option = {
- 		name = The_IAI_Terrorism_MLI_win
- 		text = "The_IAI_Terrorism_MLI_win_TXT"
- 		desc = "The_IAI_Terrorism_MLI_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_IAI_Terrorism_VOL_win
- 		text = "The_IAI_Terrorism_VOL_win_TXT"
- 		desc = "The_IAI_Terrorism_VOL_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_IAI_Terrorism_NGR_win
- 		text = "The_IAI_Terrorism_NGR_win_TXT"
- 		desc = "The_IAI_Terrorism_NGR_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_IAI_Terrorism_IVO_win
- 		text = "The_IAI_Terrorism_IVO_win_TXT"
- 		desc = "The_IAI_Terrorism_IVO_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_IAI_Terrorism_IAI_win
- 		text = "The_IAI_Terrorism_IAI_win_TXT"
- 		desc = "The_IAI_Terrorism_IAI_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_IAI_Terrorism_MLT_win
- 		text = "The_IAI_Terrorism_MLT_win_TXT"
- 		desc = "The_IAI_Terrorism_MLT_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt:  The_IAI_Terrorism = {#萨赫勒省暴乱
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	name = "The_IAI_Terrorism"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	group = "RULE_GROUP_Western_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_QUASHED
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_QUASHED_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_QUASHED_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_MLI_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_MLI_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_MLI_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_VOL_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_VOL_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_VOL_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_NGR_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_NGR_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_NGR_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_IVO_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_IVO_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_IVO_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_IAI_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_IAI_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_IAI_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_IAI_Terrorism_MLT_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_IAI_Terrorism_MLT_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_IAI_Terrorism_MLT_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
-  The_AQI_Terrorism = {#西非省暴乱
- 	name = "The_AQI_Terrorism"
- 	required_dlc = "Waking the Tiger"
- 	group = "RULE_GROUP_Western_Africa"
- 	default = {
- 		name = DEFAULT
- 		text = "RULE_OPTION_DEFAULT"
- 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
- 	}
- 	option = {
- 		name = The_AQI_Terrorism_NGA_win
- 		text = "The_AQI_Terrorism_NGA_win_TXT"
- 		desc = "The_AQI_Terrorism_NGA_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_AQI_Terrorism_AQI_win
- 		text = "The_AQI_Terrorism_AQI_win_TXT"
- 		desc = "The_AQI_Terrorism_AQI_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = The_AQI_Terrorism_CMR_win
- 		text = "The_AQI_Terrorism_CMR_win_TXT"
- 		desc = "The_AQI_Terrorism_CMR_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt:   The_AQI_Terrorism = {#西非省暴乱
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	name = "The_AQI_Terrorism"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	group = "RULE_GROUP_Western_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_AQI_Terrorism_NGA_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_AQI_Terrorism_NGA_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_AQI_Terrorism_NGA_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_AQI_Terrorism_AQI_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_AQI_Terrorism_AQI_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_AQI_Terrorism_AQI_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = The_AQI_Terrorism_CMR_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "The_AQI_Terrorism_CMR_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_AQI_Terrorism_CMR_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
 #Eastern Africa 东非
- The_ETH_TDF_war = {#Ethiopian Civil War Winner 埃塞俄比亚内战赢家
-	name = "The_ETH_TDF_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Eastern_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  The_ETH_TDF_war = {#Ethiopian Civil War Winner 埃塞俄比亚内战赢家
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_ETH_TDF_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Eastern_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_ETH_TDF_war_1
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "The_ETH_TDF_war_1_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_ETH_TDF_war_1_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = The_ETH_TDF_war_2
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "The_ETH_TDF_war_2_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "The_ETH_TDF_war_2_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
+
+# moved to zz_TFRNS_war_and_combat_rules.txt:  The_SOM_civil_war = {#Somalia Civil War Winner 索马里内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_SOM_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Eastern_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SOM_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SOM_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SOM_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = SHB_win
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "SHB_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "SHB_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
+
+
+# North Africa group anchor - keeps North Africa above Central Africa. Definition moved from zzz_TFRNS_maghreb_rules.txt.
+TFRNS_Maghreb_Mauritania_Pressure = {
+	name = "TFRNS_Maghreb_Mauritania_Pressure"
+	group = "RULE_GROUP_North_Africa"
+	icon = GFX_decision_generic_political_discussion
 	default = {
 		name = DEFAULT
 		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = The_ETH_TDF_war_1
-		text = "The_ETH_TDF_war_1_TXT"
-		desc = "The_ETH_TDF_war_1_TXT_DESC"
+		desc = "TFRNS_Maghreb_Mauritania_Pressure_DEFAULT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = The_ETH_TDF_war_2
-		text = "The_ETH_TDF_war_2_TXT"
-		desc = "The_ETH_TDF_war_2_TXT_DESC"
-		allow_achievements = yes
-	}
-}
-
- The_SOM_civil_war = {#Somalia Civil War Winner 索马里内战
-	name = "The_SOM_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Eastern_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = SOM_win
-		text = "SOM_win_TXT"
-		desc = "SOM_win_TXT_DESC"
+		name = TFRNS_Maghreb_Mauritania_Pressure_Yes
+		text = "TFRNS_Maghreb_Mauritania_Pressure_Yes_TXT"
+		desc = "TFRNS_Maghreb_Mauritania_Pressure_Yes_TXT_DESC"
 		allow_achievements = yes
 	}
 	option = {
-		name = SHB_win
-		text = "SHB_win_TXT"
-		desc = "SHB_win_TXT_DESC"
+		name = TFRNS_Maghreb_Mauritania_Pressure_No
+		text = "TFRNS_Maghreb_Mauritania_Pressure_No_TXT"
+		desc = "TFRNS_Maghreb_Mauritania_Pressure_No_TXT_DESC"
 		allow_achievements = yes
 	}
 }
-
 
 #Central Africa 中非
- CAR_civil_war = {#中非内战
-	name = "CAR_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Central_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = CAR_war
-		text = "CAR_war_TXT"
-		desc = "CAR_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CPC_war
-		text = "CPC_war_TXT"
-		desc = "CPC_war_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  CAR_civil_war = {#中非内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "CAR_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Central_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = CAR_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "CAR_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "CAR_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = CPC_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "CPC_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "CPC_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 CAR_and_Wagner = {#中非政府与瓦格纳
 	name = "CAR_and_Wagner"
@@ -5365,76 +5821,76 @@ CAR_Wagner_choose = {#非洲瓦格纳的抉择
 	}
 }
 
-The_COG_civil_war = {#刚果内战
-	name = "The_COG_civil_war"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_Central_Africa"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-	}
-	option = {
-		name = COG_civil_war
-		text = "COG_civil_war_TXT"
-		desc = "COG_civil_war_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = BDK_civil_war
-		text = "BDK_civil_war_TXT"
-		desc = "BDK_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = DRO_civil_war
-		text = "DRO_civil_war_TXT"
-		desc = "DRO_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = NDC_civil_war
-		text = "NDC_civil_war_TXT"
-		desc = "NDC_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = M23_civil_war
-		text = "M23_civil_war_TXT"
-		desc = "M23_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = MMK_civil_war
-		text = "MMK_civil_war_TXT"
-		desc = "MMK_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = RCO_civil_war
-		text = "RCO_civil_war_TXT"
-		desc = "RCO_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = RCG_civil_war
-		text = "RCG_civil_war_TXT"
-		desc = "RCG_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CAR_civil_war
-		text = "CAR_civil_war_TXT"
-		desc = "CAR_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = CPC_civil_war
-		text = "CPC_civil_war_TXT"
-		desc = "CPC_civil_war_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt: The_COG_civil_war = {#刚果内战
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "The_COG_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_Central_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RULE_OPTION_DEFAULT_AI_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = COG_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "COG_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "COG_civil_war_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = BDK_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "BDK_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "BDK_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = DRO_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "DRO_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "DRO_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = NDC_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "NDC_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "NDC_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = M23_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "M23_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "M23_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = MMK_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "MMK_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "MMK_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = RCO_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RCO_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RCO_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = RCG_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "RCG_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "RCG_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = CAR_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "CAR_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "CAR_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		name = CPC_civil_war
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		text = "CPC_civil_war_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		desc = "CPC_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt: 		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt: 	}
+# moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 
 #南非
@@ -5461,52 +5917,71 @@ The_2021_Zambia_Election = {#2021 Zambia Election 赞比亚2021年大选
 	}
 }
 
- The_SAF_civil_war = {#南非内战
- 	name = "The_SAF_civil_war"
- 	required_dlc = "Waking the Tiger"
- 	group = "RULE_GROUP_Southern_Africa"
- 	default = {
- 		name = DEFAULT
- 		text = "RULE_OPTION_DEFAULT"
- 		desc = "The_SAF_civil_war_TXT_DESC"
- 	}
- 	option = {
- 		name = SWZ_win
- 		text = "SWZ_win_TXT"
- 		desc = "SWZ_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = EFF_win
- 		text = "EFF_win_TXT"
- 		desc = "EFF_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = SAF_win
- 		text = "SAF_win_TXT"
- 		desc = "SAF_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = CFF_win
- 		text = "CFF_win_TXT"
- 		desc = "CFF_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- 	option = {
- 		name = LES_win
- 		text = "LES_win_TXT"
- 		desc = "LES_win_TXT_DESC"
- 		allow_achievements = yes
- 	}
- }
+# moved to zz_TFRNS_war_and_combat_rules.txt:  The_SAF_civil_war = {#南非内战
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	name = "The_SAF_civil_war"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	required_dlc = "Waking the Tiger"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	group = "RULE_GROUP_Southern_Africa"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	default = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = DEFAULT
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "RULE_OPTION_DEFAULT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "The_SAF_civil_war_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = SWZ_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "SWZ_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "SWZ_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = EFF_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "EFF_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "EFF_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = SAF_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "SAF_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "SAF_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = CFF_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "CFF_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "CFF_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	option = {
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		name = LES_win
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		text = "LES_win_TXT"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		desc = "LES_win_TXT_DESC"
+# moved to zz_TFRNS_war_and_combat_rules.txt:  		allow_achievements = yes
+# moved to zz_TFRNS_war_and_combat_rules.txt:  	}
+# moved to zz_TFRNS_war_and_combat_rules.txt:  }
 
 
 
 
 
 
+
+# War and Combat Settings group anchor - keeps the group directly below Southern Africa. Definition moved from zz_TFRNS_war_and_combat_rules.txt.
+TFRNS_Total_War = {
+	name = "TFRNS_Total_War"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_war_hawk
+	default = {
+		name = TFRNS_Total_War_OFF
+		text = "TFRNS_Total_War_OFF_TXT"
+		desc = "TFRNS_Total_War_OFF_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Total_War_ON
+		text = "TFRNS_Total_War_ON_TXT"
+		desc = "TFRNS_Total_War_ON_DESC"
+		allow_achievements = yes
+	}
+}
 
 allow_wargoals = {
 	name = "RULE_ALLOW_WARGOALS"
@@ -5797,23 +6272,6 @@ russia_flag_change = {
 		name = FLAG_CHANGE_ENABLED
 		text = "RULE_OPTION_FLAG_CHANGE_ENABLED"
 		desc = "RULE_OPTION_FLAG_CHANGE_ENABLED_DESC"
-		allow_achievements = yes
-	}
-}
-
-prigozhin_content = {
-	name = "prigozhin_content"
-	group = "RULE_GROUP_SPECIAL_SETTINGS"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "RULE_OPTION_DEFAULT_AI_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = PRIGOZHIN_ENABLED
-		text = "RULE_OPTION_PRIGOZHIN_ENABLED"
-		desc = "RULE_OPTION_PRIGOZHIN_ENABLED_DESC"
 		allow_achievements = yes
 	}
 }
