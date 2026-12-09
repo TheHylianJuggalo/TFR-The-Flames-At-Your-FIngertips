@@ -1,28 +1,14 @@
 # TFR No Surrender - War and Combat Settings
 #
 # These rules are collected in one file so their display order in the new
-# "War and Combat Settings" group is stable: Total War first, then the war
-# rules in the requested order. The definitions are moved here from
-# 00_game_rules.txt and the zzz_TFRNS_* rule files; the group and the
-# requested default descriptions are changed as needed.
+# "War and Combat Settings" group is stable. TFRNS_Total_War is defined in
+# 00_game_rules.txt as the group-order anchor, so the group appears directly
+# below Southern Africa; the remaining war rules then follow in the requested
+# order. Definitions are moved here from 00_game_rules.txt and the
+# zzz_TFRNS_* rule files; the group and requested default descriptions are
+# changed as needed.
 
-TFRNS_Total_War = {
-	name = "TFRNS_Total_War"
-	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
-	icon = GFX_decision_generic_war_hawk
-	default = {
-		name = TFRNS_Total_War_OFF
-		text = "TFRNS_Total_War_OFF_TXT"
-		desc = "TFRNS_Total_War_OFF_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Total_War_ON
-		text = "TFRNS_Total_War_ON_TXT"
-		desc = "TFRNS_Total_War_ON_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to 00_game_rules.txt to position the War and Combat Settings group directly below Southern Africa: TFRNS_Total_War
 
 TFRNS_AFG_TAL_War_Winner = {
 	name = "TFRNS_AFG_TAL_War_Winner"
@@ -1138,6 +1124,30 @@ The_RAJ_PAK_war = {#Indo-Pakistani War Winner 印巴战争赢家
 	}
 }
 
+TFRNS_Indo_Pakistan_Nuclear_Agreement = {
+	name = "TFRNS_Indo_Pakistan_Nuclear_Agreement"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_make_nukes
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Indo_Pakistan_Nuclear_Agreement_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Indo_Pakistan_Nuclear_Agreement_SUCCEEDS
+		text = "TFRNS_Indo_Pakistan_Nuclear_Agreement_SUCCEEDS_TXT"
+		desc = "TFRNS_Indo_Pakistan_Nuclear_Agreement_SUCCEEDS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Indo_Pakistan_Nuclear_Agreement_FAILS
+		text = "TFRNS_Indo_Pakistan_Nuclear_Agreement_FAILS_TXT"
+		desc = "TFRNS_Indo_Pakistan_Nuclear_Agreement_FAILS_DESC"
+		allow_achievements = yes
+	}
+}
+
 TFRNS_Third_African_War_Outcome = {
 	name = "TFRNS_Third_African_War_Outcome"
 	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
@@ -1164,6 +1174,36 @@ TFRNS_Third_African_War_Outcome = {
 		name = TFRNS_Third_African_War_Outcome_STALEMATE
 		text = "TFRNS_Stalemate_TXT"
 		desc = "TFRNS_Third_African_War_Outcome_STALEMATE_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Egyptian_Civil_War_Winner = {
+	name = "TFRNS_Egyptian_Civil_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Egyptian_Civil_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Egyptian_Civil_War_Winner_EGY
+		text = "TFRNS_Egyptian_Civil_War_Winner_EGY_TXT"
+		desc = "TFRNS_Egyptian_Civil_War_Winner_EGY_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Egyptian_Civil_War_Winner_MUS
+		text = "TFRNS_Egyptian_Civil_War_Winner_MUS_TXT"
+		desc = "TFRNS_Egyptian_Civil_War_Winner_MUS_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Egyptian_Civil_War_Winner_MEK
+		text = "TFRNS_Egyptian_Civil_War_Winner_MEK_TXT"
+		desc = "TFRNS_Egyptian_Civil_War_Winner_MEK_DESC"
 		allow_achievements = yes
 	}
 }
@@ -1260,6 +1300,174 @@ NATO_ai_behavior = {#European War Outcome 欧陆战争结局
 		name = CSTO_VICTORY
 		text = "RULE_OPTION_CSTO_VICTORY"
 		desc = "RULE_OPTION_CSTO_VICTORY_AI_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Cobasna_Depot_Explosion = {
+	name = "TFRNS_Cobasna_Depot_Explosion"
+	required_dlc = "Waking the Tiger"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Cobasna_Depot_Explosion_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Cobasna_Depot_Explosion_YES
+		text = "TFRNS_Cobasna_Depot_Explosion_YES_TXT"
+		desc = "TFRNS_Cobasna_Depot_Explosion_YES_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Cobasna_Depot_Explosion_NO
+		text = "TFRNS_Cobasna_Depot_Explosion_NO_TXT"
+		desc = "TFRNS_Cobasna_Depot_Explosion_NO_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_French_Regionalist_War_Winner = {
+	name = "TFRNS_French_Regionalist_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_French_Regionalist_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_French_Regionalist_War_Winner_FRA
+		text = "TFRNS_French_Regionalist_War_Winner_FRA_TXT"
+		desc = "TFRNS_French_Regionalist_War_Winner_FRA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_French_Regionalist_War_Winner_REGIONS
+		text = "TFRNS_French_Regionalist_War_Winner_REGIONS_TXT"
+		desc = "TFRNS_French_Regionalist_War_Winner_REGIONS_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_British_Civil_War_Winner = {
+	name = "TFRNS_British_Civil_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_British_Civil_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_British_Civil_War_Winner_ENG
+		text = "TFRNS_British_Civil_War_Winner_ENG_TXT"
+		desc = "TFRNS_British_Civil_War_Winner_ENG_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_British_Civil_War_Winner_UK2
+		text = "TFRNS_British_Civil_War_Winner_UK2_TXT"
+		desc = "TFRNS_British_Civil_War_Winner_UK2_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_British_Civil_War_Winner_SCO
+		text = "TFRNS_British_Civil_War_Winner_SCO_TXT"
+		desc = "TFRNS_British_Civil_War_Winner_SCO_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Troubles_Winner = {
+	name = "TFRNS_Troubles_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Troubles_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Troubles_Winner_NIR
+		text = "TFRNS_Troubles_Winner_NIR_TXT"
+		desc = "TFRNS_Troubles_Winner_NIR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Troubles_Winner_IRA
+		text = "TFRNS_Troubles_Winner_IRA_TXT"
+		desc = "TFRNS_Troubles_Winner_IRA_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Troubles_Winner_IRE
+		text = "TFRNS_Troubles_Winner_IRE_TXT"
+		desc = "TFRNS_Troubles_Winner_IRE_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Spanish_Civil_War_Winner = {
+	name = "TFRNS_Spanish_Civil_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Spanish_Civil_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Spanish_Civil_War_Winner_SPR
+		text = "TFRNS_Spanish_Civil_War_Winner_SPR_TXT"
+		desc = "TFRNS_Spanish_Civil_War_Winner_SPR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Spanish_Civil_War_Winner_RSR
+		text = "TFRNS_Spanish_Civil_War_Winner_RSR_TXT"
+		desc = "TFRNS_Spanish_Civil_War_Winner_RSR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Spanish_Civil_War_Winner_SNS
+		text = "TFRNS_Spanish_Civil_War_Winner_SNS_TXT"
+		desc = "TFRNS_Spanish_Civil_War_Winner_SNS_DESC"
+		allow_achievements = yes
+	}
+}
+
+TFRNS_Portuguese_Civil_War_Winner = {
+	name = "TFRNS_Portuguese_Civil_War_Winner"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_civil_war
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Portuguese_Civil_War_Winner_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Portuguese_Civil_War_Winner_POR
+		text = "TFRNS_Portuguese_Civil_War_Winner_POR_TXT"
+		desc = "TFRNS_Portuguese_Civil_War_Winner_POR_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Portuguese_Civil_War_Winner_PRP
+		text = "TFRNS_Portuguese_Civil_War_Winner_PRP_TXT"
+		desc = "TFRNS_Portuguese_Civil_War_Winner_PRP_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Portuguese_Civil_War_Winner_GOD
+		text = "TFRNS_Portuguese_Civil_War_Winner_GOD_TXT"
+		desc = "TFRNS_Portuguese_Civil_War_Winner_GOD_DESC"
 		allow_achievements = yes
 	}
 }

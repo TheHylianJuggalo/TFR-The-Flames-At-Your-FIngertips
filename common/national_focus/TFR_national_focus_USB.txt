@@ -10245,6 +10245,13 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		prerequisite = {
 			focus = USB_rebirth
@@ -10357,6 +10364,13 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
+			modifier = {
+				factor = 1000
+				has_game_rule = {
+					rule = The_Biden_Resign
+					option = The_Biden_Resign_Caligula
+				}
+			}
 		}
 		prerequisite = {
 			focus = USB_voices_from_above
@@ -10629,13 +10643,6 @@ focus_tree = {
 		relative_position_id = USB_rebirth
 		ai_will_do = {
 			base = 50
-			modifier = {
-				factor = 1000
-				has_game_rule = {
-					rule = The_Biden_Resign
-					option = The_Biden_Resign_Caligula
-				}
-			}
 			modifier = {
 			    factor = 0
 			    OR = {

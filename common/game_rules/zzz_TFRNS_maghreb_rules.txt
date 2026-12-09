@@ -1,26 +1,4 @@
-TFRNS_Maghreb_Mauritania_Pressure = {
-	name = "TFRNS_Maghreb_Mauritania_Pressure"
-	group = "RULE_GROUP_North_Africa"
-	icon = GFX_decision_generic_political_discussion
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "TFRNS_Maghreb_Mauritania_Pressure_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Maghreb_Mauritania_Pressure_Yes
-		text = "TFRNS_Maghreb_Mauritania_Pressure_Yes_TXT"
-		desc = "TFRNS_Maghreb_Mauritania_Pressure_Yes_TXT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Maghreb_Mauritania_Pressure_No
-		text = "TFRNS_Maghreb_Mauritania_Pressure_No_TXT"
-		desc = "TFRNS_Maghreb_Mauritania_Pressure_No_TXT_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to 00_game_rules.txt to position the North Africa group above Central Africa: TFRNS_Maghreb_Mauritania_Pressure
 # moved to zz_TFRNS_war_and_combat_rules.txt: TFRNS_Maghreb_War_Winner = {
 # moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "TFRNS_Maghreb_War_Winner"
 # moved to zz_TFRNS_war_and_combat_rules.txt: 	group = "RULE_GROUP_North_Africa"
@@ -147,58 +125,8 @@ TFRNS_LBA_PostWar_Election = {
 # moved to zz_TFRNS_war_and_combat_rules.txt: 	}
 # moved to zz_TFRNS_war_and_combat_rules.txt: }
 
-TFRNS_Egyptian_Civil_War_Winner = {
-	name = "TFRNS_Egyptian_Civil_War_Winner"
-	group = "RULE_GROUP_North_Africa"
-	icon = GFX_decision_generic_civil_war
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "TFRNS_Egyptian_Civil_War_Winner_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Egyptian_Civil_War_Winner_EGY
-		text = "TFRNS_Egyptian_Civil_War_Winner_EGY_TXT"
-		desc = "TFRNS_Egyptian_Civil_War_Winner_EGY_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Egyptian_Civil_War_Winner_MUS
-		text = "TFRNS_Egyptian_Civil_War_Winner_MUS_TXT"
-		desc = "TFRNS_Egyptian_Civil_War_Winner_MUS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Egyptian_Civil_War_Winner_MEK
-		text = "TFRNS_Egyptian_Civil_War_Winner_MEK_TXT"
-		desc = "TFRNS_Egyptian_Civil_War_Winner_MEK_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt (War and Combat Settings, under the Third African War Outcome rule): TFRNS_Egyptian_Civil_War_Winner
 
-TFRNS_Indo_Pakistan_Nuclear_Agreement = {
-	name = "TFRNS_Indo_Pakistan_Nuclear_Agreement"
-	group = "RULE_GROUP_South_Asia"
-	icon = GFX_decision_generic_make_nukes
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "TFRNS_Indo_Pakistan_Nuclear_Agreement_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Indo_Pakistan_Nuclear_Agreement_SUCCEEDS
-		text = "TFRNS_Indo_Pakistan_Nuclear_Agreement_SUCCEEDS_TXT"
-		desc = "TFRNS_Indo_Pakistan_Nuclear_Agreement_SUCCEEDS_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Indo_Pakistan_Nuclear_Agreement_FAILS
-		text = "TFRNS_Indo_Pakistan_Nuclear_Agreement_FAILS_TXT"
-		desc = "TFRNS_Indo_Pakistan_Nuclear_Agreement_FAILS_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt (War and Combat Settings, under the Indo-Pakistani War Winner rule): TFRNS_Indo_Pakistan_Nuclear_Agreement
 
 

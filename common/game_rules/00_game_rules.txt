@@ -3537,29 +3537,7 @@ Second_European_War_Outcome = {#Second European War Outcome 第二次欧陆战�
 	}
 }
 
-TFRNS_Cobasna_Depot_Explosion = {
-	name = "TFRNS_Cobasna_Depot_Explosion"
-	required_dlc = "Waking the Tiger"
-	group = "RULE_GROUP_EUROPE"
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "TFRNS_Cobasna_Depot_Explosion_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Cobasna_Depot_Explosion_YES
-		text = "TFRNS_Cobasna_Depot_Explosion_YES_TXT"
-		desc = "TFRNS_Cobasna_Depot_Explosion_YES_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Cobasna_Depot_Explosion_NO
-		text = "TFRNS_Cobasna_Depot_Explosion_NO_TXT"
-		desc = "TFRNS_Cobasna_Depot_Explosion_NO_DESC"
-		allow_achievements = yes
-	}
-}
+# moved to zz_TFRNS_war_and_combat_rules.txt (War and Combat Settings, under the European War rule): TFRNS_Cobasna_Depot_Explosion
 
 #Europe - Russia 欧洲 - 俄罗斯
 TFRNS_Dummy_Russia_Pre_Emergency_Election = {
@@ -5725,6 +5703,31 @@ Milei_2023_reform = {#米莱改革成效
 # moved to zz_TFRNS_war_and_combat_rules.txt: }
 
 
+# North Africa group anchor - keeps North Africa above Central Africa. Definition moved from zzz_TFRNS_maghreb_rules.txt.
+TFRNS_Maghreb_Mauritania_Pressure = {
+	name = "TFRNS_Maghreb_Mauritania_Pressure"
+	group = "RULE_GROUP_North_Africa"
+	icon = GFX_decision_generic_political_discussion
+	default = {
+		name = DEFAULT
+		text = "RULE_OPTION_DEFAULT"
+		desc = "TFRNS_Maghreb_Mauritania_Pressure_DEFAULT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Maghreb_Mauritania_Pressure_Yes
+		text = "TFRNS_Maghreb_Mauritania_Pressure_Yes_TXT"
+		desc = "TFRNS_Maghreb_Mauritania_Pressure_Yes_TXT_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Maghreb_Mauritania_Pressure_No
+		text = "TFRNS_Maghreb_Mauritania_Pressure_No_TXT"
+		desc = "TFRNS_Maghreb_Mauritania_Pressure_No_TXT_DESC"
+		allow_achievements = yes
+	}
+}
+
 #Central Africa 中非
 # moved to zz_TFRNS_war_and_combat_rules.txt:  CAR_civil_war = {#中非内战
 # moved to zz_TFRNS_war_and_combat_rules.txt: 	name = "CAR_civil_war"
@@ -5960,6 +5963,25 @@ The_2021_Zambia_Election = {#2021 Zambia Election 赞比亚2021年大选
 
 
 
+
+# War and Combat Settings group anchor - keeps the group directly below Southern Africa. Definition moved from zz_TFRNS_war_and_combat_rules.txt.
+TFRNS_Total_War = {
+	name = "TFRNS_Total_War"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	icon = GFX_decision_generic_war_hawk
+	default = {
+		name = TFRNS_Total_War_OFF
+		text = "TFRNS_Total_War_OFF_TXT"
+		desc = "TFRNS_Total_War_OFF_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = TFRNS_Total_War_ON
+		text = "TFRNS_Total_War_ON_TXT"
+		desc = "TFRNS_Total_War_ON_DESC"
+		allow_achievements = yes
+	}
+}
 
 allow_wargoals = {
 	name = "RULE_ALLOW_WARGOALS"

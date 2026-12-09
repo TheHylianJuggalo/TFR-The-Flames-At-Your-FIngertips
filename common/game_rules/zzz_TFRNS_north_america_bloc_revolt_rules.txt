@@ -33,26 +33,28 @@ TFRNS_Joining_a_Global_Bloc = {
 # apla.61 (the Portland revolt). SPIRAL locks the mission out so it must time
 # out, while QUASHED forces it to complete immediately. The AI election override
 # restricts non-default games to the two focuses that actually activate it.
-TFRNS_Anarchist_Revolt = {
-	name = "TFRNS_Anarchist_Revolt"
-	group = "RULE_GROUP_North_America"
-	icon = GFX_decision_generic_civil_war
-	default = {
-		name = DEFAULT
-		text = "RULE_OPTION_DEFAULT"
-		desc = "TFRNS_Anarchist_Revolt_DEFAULT_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Anarchist_Revolt_SPIRAL
-		text = "TFRNS_Anarchist_Revolt_SPIRAL_TXT"
-		desc = "TFRNS_Anarchist_Revolt_SPIRAL_DESC"
-		allow_achievements = yes
-	}
-	option = {
-		name = TFRNS_Anarchist_Revolt_QUASHED
-		text = "TFRNS_Anarchist_Revolt_QUASHED_TXT"
-		desc = "TFRNS_Anarchist_Revolt_QUASHED_DESC"
-		allow_achievements = yes
-	}
-}
+# NEEDS TESTING - temporarily disabled so players cannot see or change this rule.
+# It is commented out, not deleted; re-enable it after it has been tested.
+# TFRNS_Anarchist_Revolt = {
+# 	name = "TFRNS_Anarchist_Revolt"
+# 	group = "RULE_GROUP_North_America"
+# 	icon = GFX_decision_generic_civil_war
+# 	default = {
+# 		name = DEFAULT
+# 		text = "RULE_OPTION_DEFAULT"
+# 		desc = "TFRNS_Anarchist_Revolt_DEFAULT_DESC"
+# 		allow_achievements = yes
+# 	}
+# 	option = {
+# 		name = TFRNS_Anarchist_Revolt_SPIRAL
+# 		text = "TFRNS_Anarchist_Revolt_SPIRAL_TXT"
+# 		desc = "TFRNS_Anarchist_Revolt_SPIRAL_DESC"
+# 		allow_achievements = yes
+# 	}
+# 	option = {
+# 		name = TFRNS_Anarchist_Revolt_QUASHED
+# 		text = "TFRNS_Anarchist_Revolt_QUASHED_TXT"
+# 		desc = "TFRNS_Anarchist_Revolt_QUASHED_DESC"
+# 		allow_achievements = yes
+# 	}
+# }
