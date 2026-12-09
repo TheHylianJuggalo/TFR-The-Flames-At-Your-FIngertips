@@ -22267,15 +22267,12 @@ GER_NATO_war_category = {
 				has_war = no
 				is_in_faction = no
 			}
-<<<<<<< Updated upstream
-=======
 			NOT = {
 				has_game_rule = {
 					rule = firstEW_Instant_Capitulation
 					option = 1EW_Instant_Capitulation_disabled
 				}
 			}
->>>>>>> Stashed changes
 		}
 		icon = GFX_SOV_decision_vdv_training
 		fire_only_once = yes

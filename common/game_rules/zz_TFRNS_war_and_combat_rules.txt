@@ -1304,6 +1304,23 @@ NATO_ai_behavior = {#European War Outcome 欧陆战争结局
 	}
 }
 
+firstEW_Instant_Capitulation = {
+	name = "1EW_Instant_Capitulation"
+	group = "TFRNS_RULE_GROUP_WAR_AND_COMBAT_SETTINGS"
+	default = {
+		name = DEFAULT
+		text = "1EW_Instant_Capitulation_TXT"
+		desc = "1EW_Instant_Capitulation_DESC"
+		allow_achievements = yes
+	}
+	option = {
+		name = 1EW_Instant_Capitulation_disabled
+		text = "1EW_Instant_Capitulation_disabled_TXT"
+		desc = "1EW_Instant_Capitulation_disabled_DESC"
+		allow_achievements = yes
+	}
+}
+
 TFRNS_Cobasna_Depot_Explosion = {
 	name = "TFRNS_Cobasna_Depot_Explosion"
 	required_dlc = "Waking the Tiger"

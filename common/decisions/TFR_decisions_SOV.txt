@@ -54274,8 +54274,6 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
-<<<<<<< Updated upstream
-=======
 		ai_will_do = {
 			factor = 100
 			modifier = {
@@ -54304,17 +54302,12 @@ SOV_medvedev_elections_balance_category = {
 				}
 			}
 		}
->>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = -0.45
 			}
-<<<<<<< Updated upstream
-			country_event = { id = russia.454 days = 30 }
-=======
 			country_event = { id = russia.454 days = 45 }
->>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54331,8 +54324,6 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
-<<<<<<< Updated upstream
-=======
 		ai_will_do = {
 			factor = 100
 			modifier = {
@@ -54361,17 +54352,12 @@ SOV_medvedev_elections_balance_category = {
 				}
 			}
 		}
->>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = 0.45
 			}
-<<<<<<< Updated upstream
-			country_event = { id = russia.454 days = 30 }
-=======
 			country_event = { id = russia.454 days = 45 }
->>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54388,8 +54374,6 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
-<<<<<<< Updated upstream
-=======
 		ai_will_do = {
 			factor = 100
 			modifier = {
@@ -54418,17 +54402,12 @@ SOV_medvedev_elections_balance_category = {
 				}
 			}
 		}
->>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = -0.99
 			}
-<<<<<<< Updated upstream
-			country_event = { id = russia.454 days = 30 }
-=======
 			country_event = { id = russia.454 days = 45 }
->>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
@@ -54445,8 +54424,6 @@ SOV_medvedev_elections_balance_category = {
 				has_country_flag = SOV_election_over
 			}
 		}
-<<<<<<< Updated upstream
-=======
 		ai_will_do = {
 			factor = 100
 			modifier = {
@@ -54479,17 +54456,12 @@ SOV_medvedev_elections_balance_category = {
 				}
 			}
 		}
->>>>>>> Stashed changes
 		complete_effect = {
 			add_power_balance_value = {
 				id = SOV_medvedev_elections_balance
 				value = 0.99
 			}
-<<<<<<< Updated upstream
-			country_event = { id = russia.454 days = 30 }
-=======
 			country_event = { id = russia.454 days = 45 }
->>>>>>> Stashed changes
 			set_country_flag = SOV_election_over
 		}
 	}
